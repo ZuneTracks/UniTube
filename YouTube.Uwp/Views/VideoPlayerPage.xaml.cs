@@ -43,7 +43,7 @@ namespace YouTube.Uwp.Views
             "if(window.__utErr&&window.__utErr.length){s.js=window.__utErr.slice(-3);}" +
             "if(location.hostname.indexOf('youtube.com')>=0){" +
             "var u=window.unhandledErrorMessages?Object.keys(window.unhandledErrorMessages):[];if(u.length){s.ytJs=u.slice(-3).map(function(m){return m.substring(0,150);});}" +
-            "s.we=typeof window.writeEmbed;s.yt=typeof window.yt;s.cfg=!!window.ytcfg;var p=document.getElementById('player');s.pl=p?p.childElementCount:-1;" +
+            "s.we=typeof window.writeEmbed;s.boot=window.__utBoot;s.yt=typeof window.yt;s.cfg=!!window.ytcfg;var p=document.getElementById('player');s.pl=p?p.childElementCount:-1;" +
             "var miss=[];var f={IO:window.IntersectionObserver,RO:window.ResizeObserver,CE:window.customElements,QM:window.queueMicrotask," +
             "GT:typeof globalThis!=='undefined'?1:0,AC:window.AbortController,TE:window.TextEncoder,FE:Object.fromEntries,MS:window.MediaSource," +
             "RS:window.ReadableStream,RIC:window.requestIdleCallback,PF:window.Promise&&Promise.prototype['finally'],SD:document.head&&document.head.attachShadow};" +
@@ -58,6 +58,32 @@ namespace YouTube.Uwp.Views
 
         // Polls without a <video> element before the embed is treated as stalled (blank player).
         private const int StallPollLimit = 4;
+
+        // EdgeHTML lacks APIs YouTube's embed player now assumes, and the embed page calls writeEmbed()
+        // before its script has loaded. Add minimal stand-ins, then start the player once it is defined.
+        private const string EmbedBootScript =
+            "(function(){if(window.__utBoot){return window.__utBoot;}window.__utBoot='waiting';var w=window;" +
+            "if(!w.queueMicrotask){w.queueMicrotask=function(cb){Promise.resolve().then(cb)['catch'](function(e){setTimeout(function(){throw e;},0);});};}" +
+            "if(!w.requestIdleCallback){w.requestIdleCallback=function(cb){var s=Date.now();return setTimeout(function(){cb({didTimeout:false,timeRemaining:function(){return Math.max(0,50-(Date.now()-s));}});},1);};w.cancelIdleCallback=function(id){clearTimeout(id);};}" +
+            "if(!w.TextEncoder){w.TextEncoder=function(){};w.TextEncoder.prototype.encoding='utf-8';" +
+            "w.TextEncoder.prototype.encode=function(s){var b=unescape(encodeURIComponent(String(s===undefined?'':s)));var a=new Uint8Array(b.length);for(var i=0;i<b.length;i++){a[i]=b.charCodeAt(i);}return a;};" +
+            "w.TextEncoder.prototype.encodeInto=function(s,d){var a=this.encode(s);var n=Math.min(a.length,d.length);d.set(a.subarray(0,n));return{read:String(s).length,written:n};};}" +
+            "if(!w.TextDecoder){w.TextDecoder=function(l){this.encoding=l||'utf-8';};w.TextDecoder.prototype.decode=function(v){if(!v){return '';}" +
+            "var a=v instanceof Uint8Array?v:new Uint8Array(v.buffer||v,v.byteOffset||0,v.byteLength);var s='';for(var i=0;i<a.length;i+=8192){s+=String.fromCharCode.apply(null,a.subarray(i,i+8192));}" +
+            "try{return decodeURIComponent(escape(s));}catch(x){return s;}};}" +
+            "if(!w.ResizeObserver){w.ResizeObserver=function(cb){this.cb=cb;this.items=[];this.timer=0;};" +
+            "w.ResizeObserver.prototype.observe=function(el){for(var i=0;i<this.items.length;i++){if(this.items[i].el===el){return;}}this.items.push({el:el,w:-1,h:-1});var self=this;" +
+            "if(!this.timer){this.timer=setInterval(function(){self.check();},250);}setTimeout(function(){self.check();},0);};" +
+            "w.ResizeObserver.prototype.unobserve=function(el){this.items=this.items.filter(function(i){return i.el!==el;});};" +
+            "w.ResizeObserver.prototype.disconnect=function(){this.items=[];clearInterval(this.timer);this.timer=0;};" +
+            "w.ResizeObserver.prototype.check=function(){var changed=[];for(var i=0;i<this.items.length;i++){var it=this.items[i];var r=it.el.getBoundingClientRect();" +
+            "if(r.width!==it.w||r.height!==it.h){it.w=r.width;it.h=r.height;var box={width:r.width,height:r.height,top:0,left:0,right:r.width,bottom:r.height,x:0,y:0};" +
+            "changed.push({target:it.el,contentRect:box,contentBoxSize:[{inlineSize:r.width,blockSize:r.height}],borderBoxSize:[{inlineSize:r.width,blockSize:r.height}]});}}" +
+            "if(changed.length){try{this.cb(changed,this);}catch(x){setTimeout(function(){throw x;},0);}}};}" +
+            "var tries=0;var t=setInterval(function(){tries++;if(document.querySelector('.html5-video-player')){clearInterval(t);window.__utBoot='player already built';return;}" +
+            "if(typeof window.writeEmbed==='function'){clearInterval(t);try{window.writeEmbed();window.__utBoot='started';}catch(x){window.__utBoot='start threw '+x.name+': '+String(x.message).substring(0,150);}return;}" +
+            "if(tries>100){clearInterval(t);window.__utBoot='writeEmbed never defined';}},100);" +
+            "return window.__utBoot;})()";
 
         private readonly DispatcherTimer pollTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(5) };
         private string videoId;
@@ -97,6 +123,12 @@ namespace YouTube.Uwp.Views
         {
             try { await sender.InvokeScriptAsync("eval", new[] { ErrorHookScript }); }
             catch (Exception exception) { Log("Error hook failed: " + exception.Message); }
+
+            if (args.Uri != null && args.Uri.Host == "www.youtube.com" && args.Uri.AbsolutePath.StartsWith("/embed/", StringComparison.Ordinal))
+            {
+                try { Log("Embed boot: " + await sender.InvokeScriptAsync("eval", new[] { EmbedBootScript })); }
+                catch (Exception exception) { Log("Embed boot failed: " + exception.Message); }
+            }
         }
 
         private async Task LogSnapshotAsync(string reason)
@@ -237,6 +269,7 @@ namespace YouTube.Uwp.Views
             {
                 lastPollKind = kind;
                 await LogSnapshotAsync("State " + kind + ":");
+                if (kind == "video" && !usingFallback) { StatusText.Text = string.Empty; }
             }
 
             if (result == "error")
