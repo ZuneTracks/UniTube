@@ -116,21 +116,46 @@ namespace YouTube.Uwp.Views
         // "time,duration,ended,paused,captions,muted" where captions is 1 on, 0 off, -1 unavailable.
         private const string ControlsStateScript =
             "(function(){var v=document.querySelector('video');if(!v){return 'none';}var p=document.getElementById('movie_player');var cc=-1;" +
-            "try{if(p&&p.getOption){var r=p.getPlayerResponse?p.getPlayerResponse():null;var c=r&&r.captions&&r.captions.playerCaptionsTracklistRenderer;" +
-            "if(!r||(c&&c.captionTracks&&c.captionTracks.length)){var tr=null;try{tr=p.getOption('captions','track');}catch(x){}cc=tr&&tr.languageCode?1:0;}}}catch(x){}" +
+            "try{if(p){var r=null;try{r=p.getPlayerResponse?p.getPlayerResponse():null;}catch(x){}var c=r&&r.captions&&r.captions.playerCaptionsTracklistRenderer;" +
+            "if(!r||(c&&c.captionTracks&&c.captionTracks.length)){var on=false;try{if(p.isSubtitlesOn){on=!!p.isSubtitlesOn();}" +
+            "else{var tr=p.getOption('captions','track');on=!!(tr&&tr.languageCode);}}catch(x){}cc=on?1:0;}}}catch(x){}" +
             "return [v.currentTime,v.duration,v.ended?1:0,v.paused?1:0,cc,(p&&p.isMuted?p.isMuted():v.muted)?1:0].join(',');})()";
 
         private const string ToggleMuteScript =
             "(function(){var v=document.querySelector('video');var p=document.getElementById('movie_player');if(!v){return '';}" +
             "try{if(p.isMuted()){p.unMute();return 'ok';}p.mute();return 'muted';}catch(x){v.muted=!v.muted;return v.muted?'muted':'ok';}})()";
 
+        // Returns "state|details": state is 1 on, 0 off, -1 unavailable; details are logged to diagnose the player API.
         private const string ToggleCaptionsScript =
-            "(function(){var p=document.getElementById('movie_player');if(!p||!p.getOption){return '-1';}var on=false;" +
-            "try{var tr=p.getOption('captions','track');on=!!(tr&&tr.languageCode);}catch(x){}" +
-            "try{if(on){if(p.unloadModule){p.unloadModule('captions');}else{p.toggleSubtitles();}return '0';}" +
-            "if(p.loadModule){p.loadModule('captions');}else{p.toggleSubtitles();}" +
-            "setTimeout(function(){try{var t=p.getOption('captions','track');if(!t||!t.languageCode){var l=p.getOption('captions','tracklist');" +
-            "if(l&&l.length){p.setOption('captions','track',l[0]);}}}catch(x){}},800);return '1';}catch(x){return on?'1':'0';}})()";
+            "(function(){var p=document.getElementById('movie_player');if(!p){return '-1|no player';}" +
+            "var has=function(n){return typeof p[n]==='function';};" +
+            "var info='m='+['isSubtitlesOn','toggleSubtitles','toggleSubtitlesOn','loadModule','unloadModule','getOption','setOption','getPlayerResponse'].filter(has).join('+');" +
+            "var on=false;try{if(has('isSubtitlesOn')){on=!!p.isSubtitlesOn();}else{var tr=p.getOption('captions','track');on=!!(tr&&tr.languageCode);}}catch(x){}" +
+            "var tracks=[];try{tracks=p.getPlayerResponse().captions.playerCaptionsTracklistRenderer.captionTracks||[];}catch(x){}" +
+            "info+=' on='+on+' tracks='+tracks.length;" +
+            "try{if(on){if(has('unloadModule')){p.unloadModule('captions');}" +
+            "if(has('isSubtitlesOn')&&p.isSubtitlesOn()&&has('toggleSubtitles')){p.toggleSubtitles();}return '0|'+info;}" +
+            "if(has('toggleSubtitlesOn')){p.toggleSubtitlesOn();}else if(has('toggleSubtitles')){p.toggleSubtitles();}" +
+            "if(has('loadModule')){p.loadModule('captions');}" +
+            "if(tracks.length&&has('setOption')){var lang=(navigator.language||'en').split('-')[0];var pick=tracks[0];" +
+            "for(var i=0;i<tracks.length;i++){if(tracks[i].languageCode&&tracks[i].languageCode.indexOf(lang)===0&&!tracks[i].kind){pick=tracks[i];break;}}" +
+            "try{p.setOption('captions','track',{languageCode:pick.languageCode});info+=' set='+pick.languageCode;}catch(x){info+=' setErr='+x.message;}}" +
+            "return '1|'+info;}catch(x){return (on?'1':'0')+'|err='+x.message+' '+info;}})()";
+
+        // Reported after a captions toggle: what the player says and whether caption text is in the page.
+        private const string CaptionsProbeScript =
+            "(function(){var p=document.getElementById('movie_player');var o={};if(!p){return '{}';}" +
+            "try{o.isOn=p.isSubtitlesOn?p.isSubtitlesOn():null;}catch(x){o.isOnErr=x.message;}" +
+            "try{o.track=p.getOption('captions','track');}catch(x){o.trackErr=x.message;}" +
+            "try{var l=p.getOption('captions','tracklist');o.list=l?l.length:null;}catch(x){o.listErr=x.message;}" +
+            "o.windows=document.querySelectorAll('.caption-window').length;o.segments=document.querySelectorAll('.ytp-caption-segment').length;" +
+            "return JSON.stringify(o);})()";
+
+        // Names the elements in the top-left corner of the player, which YouTube draws even with controls=0.
+        private const string CornerProbeScript =
+            "(function(){var d=document;var at=function(x,y){var e=d.elementFromPoint(x,y);var a=[];" +
+            "while(e&&a.length<4){a.push(e.tagName.toLowerCase()+(e.className&&e.className.baseVal===undefined?'.'+String(e.className).split(' ').join('.'):''));e=e.parentElement;}" +
+            "return a.join(' < ');};return '(3,3) '+at(3,3)+' | (40,40) '+at(40,40);})()";
 
         // JSON describing the current and available playback speeds and qualities.
         private const string PlayerSettingsInfoScript =
@@ -420,7 +445,12 @@ namespace YouTube.Uwp.Views
             if (!log) { return; }
             Log("Layout fix applied; sizes before: " + before);
             await Task.Delay(TimeSpan.FromSeconds(2));
-            if (pageActive && !usingFallback) { await LogSnapshotAsync("After layout:"); }
+            if (pageActive && !usingFallback)
+            {
+                await LogSnapshotAsync("After layout:");
+                try { Log("Corner: " + await PlayerWebView.InvokeScriptAsync("eval", new[] { CornerProbeScript })); }
+                catch (Exception exception) { Log("Corner probe failed: " + exception.Message); }
+            }
         }
 
         private async void ControlsTimer_Tick(object sender, object e)
@@ -466,7 +496,7 @@ namespace YouTube.Uwp.Views
                 if (parts[4] == "1" && !captionsTouched && ticksSinceShown <= CaptionsEnforceTicks && CaptionsOffPreferred)
                 {
                     captionsTouched = true;
-                    UpdateCaptionsButton(await PlayerWebView.InvokeScriptAsync("eval", new[] { ToggleCaptionsScript }));
+                    UpdateCaptionsButton(await ToggleCaptionsAsync());
                     Log("Captions turned off (saved preference)");
                 }
 
@@ -655,15 +685,28 @@ namespace YouTube.Uwp.Views
         {
             try
             {
-                string state = await PlayerWebView.InvokeScriptAsync("eval", new[] { ToggleCaptionsScript });
+                string state = await ToggleCaptionsAsync();
                 captionsTouched = true;
                 UpdateCaptionsButton(state);
                 if (state == "1" || state == "0") { CaptionsOffPreferred = state == "0"; }
+                await Task.Delay(TimeSpan.FromSeconds(2));
+                if (pageActive && !usingFallback)
+                {
+                    Log("Captions after toggle: " + await PlayerWebView.InvokeScriptAsync("eval", new[] { CaptionsProbeScript }));
+                }
             }
             catch (Exception exception)
             {
                 Log("Captions toggle failed: " + exception.Message);
             }
+        }
+
+        private async Task<string> ToggleCaptionsAsync()
+        {
+            string result = await PlayerWebView.InvokeScriptAsync("eval", new[] { ToggleCaptionsScript }) ?? string.Empty;
+            int bar = result.IndexOf('|');
+            Log("Captions toggle: " + result);
+            return bar < 0 ? result : result.Substring(0, bar);
         }
 
         private void UpdateTimeText(double seconds, double duration)

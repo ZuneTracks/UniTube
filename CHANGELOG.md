@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.0.8.0 - Captions fix attempt
+
+- The captions button tries more of the player's caption controls and picks a
+  caption track in your language when turning captions on.
+- Diagnostics log what the player reports after each captions toggle and what
+  is drawn in the top-left corner of the player.
+
 ## v2.0.7.0 - Our own player controls only
 
 - YouTube's own buttons are no longer shown over the video; the app's control
