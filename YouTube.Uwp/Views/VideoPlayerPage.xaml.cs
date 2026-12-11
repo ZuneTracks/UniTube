@@ -41,7 +41,20 @@ namespace YouTube.Uwp.Views
             "s.t=Math.round(v.currentTime);s.d=v.duration;s.paused=v.paused;}" +
             "if(e){s.ytErr=(e.innerText||'').replace(/\\s+/g,' ').substring(0,120);}" +
             "if(window.__utErr&&window.__utErr.length){s.js=window.__utErr.slice(-3);}" +
+            "if(location.hostname.indexOf('youtube.com')>=0){" +
+            "var u=window.unhandledErrorMessages?Object.keys(window.unhandledErrorMessages):[];if(u.length){s.ytJs=u.slice(-3).map(function(m){return m.substring(0,150);});}" +
+            "s.we=typeof window.writeEmbed;s.yt=typeof window.yt;s.cfg=!!window.ytcfg;var p=document.getElementById('player');s.pl=p?p.childElementCount:-1;" +
+            "var miss=[];var f={IO:window.IntersectionObserver,RO:window.ResizeObserver,CE:window.customElements,QM:window.queueMicrotask," +
+            "GT:typeof globalThis!=='undefined'?1:0,AC:window.AbortController,TE:window.TextEncoder,FE:Object.fromEntries,MS:window.MediaSource," +
+            "RS:window.ReadableStream,RIC:window.requestIdleCallback,PF:window.Promise&&Promise.prototype['finally'],SD:document.head&&document.head.attachShadow};" +
+            "for(var k in f){if(!f[k]){miss.push(k);}}s.missing=miss.join(' ');}" +
             "return JSON.stringify(s);}catch(x){return 'snapshot failed: '+x.message;}})()";
+
+        // Re-runs the embed page's own start-up call to surface the exception that left the player blank.
+        private const string ProbeScript =
+            "(function(){try{if(typeof window.writeEmbed!=='function'){return 'writeEmbed is '+typeof window.writeEmbed;}" +
+            "window.writeEmbed();return 'writeEmbed returned; player='+!!document.querySelector('.html5-video-player');}" +
+            "catch(x){return 'writeEmbed threw '+x.name+': '+String(x.message).substring(0,200)+' | '+String(x.stack||'').replace(/\\s+/g,' ').substring(0,400);}})()";
 
         // Polls without a <video> element before the embed is treated as stalled (blank player).
         private const int StallPollLimit = 4;
@@ -56,6 +69,7 @@ namespace YouTube.Uwp.Views
         private string lastPollKind;
         private int emptyPolls;
         private bool scriptErrorLogged;
+        private bool pageActive;
 
         public VideoPlayerPage()
         {
@@ -96,6 +110,7 @@ namespace YouTube.Uwp.Views
         protected override async void OnNavigatedTo(NavigationEventArgs e)
         {
             base.OnNavigatedTo(e);
+            pageActive = true;
             string parameter = e.Parameter as string ?? string.Empty;
             queueMode = parameter.StartsWith(QueuePrefix, StringComparison.Ordinal);
             videoId = queueMode ? parameter.Substring(QueuePrefix.Length) : parameter;
@@ -123,6 +138,7 @@ namespace YouTube.Uwp.Views
         protected override async void OnNavigatedFrom(NavigationEventArgs e)
         {
             base.OnNavigatedFrom(e);
+            pageActive = false;
             Application.Current.Suspending -= App_Suspending;
             pollTimer.Stop();
             await PollAsync(false);
@@ -157,7 +173,7 @@ namespace YouTube.Uwp.Views
 
         private void PlayFallback(string reason)
         {
-            if (usingFallback) { return; }
+            if (usingFallback || !pageActive) { return; }
             Log("Fallback to mobile site: " + reason);
             usingFallback = true;
             lastPollKind = null;
@@ -172,9 +188,34 @@ namespace YouTube.Uwp.Views
             await PollAsync(true);
         }
 
+        // Returns true when re-running the embed start-up produced a video, so the stall is cleared.
+        private async Task<bool> ProbeEmbedAsync()
+        {
+            pollTimer.Stop();
+            string probe;
+            try { probe = await PlayerWebView.InvokeScriptAsync("eval", new[] { ProbeScript }); }
+            catch (Exception exception) { probe = "probe failed: " + exception.Message; }
+            Log("Probe: " + probe);
+            await Task.Delay(TimeSpan.FromSeconds(3));
+            if (!pageActive || usingFallback) { return true; }
+            string result;
+            try { result = await PlayerWebView.InvokeScriptAsync("eval", new[] { PollScript }); }
+            catch (Exception) { result = "none"; }
+            if (result != "none" && result != "error")
+            {
+                Log("Embed recovered after probe");
+                emptyPolls = 0;
+                pollTimer.Start();
+                return true;
+            }
+            await LogSnapshotAsync("After probe:");
+            return false;
+        }
+
         private async Task PollAsync(bool allowActions)
         {
             if (string.IsNullOrWhiteSpace(videoId)) { return; }
+            allowActions = allowActions && pageActive;
             string result;
             try
             {
@@ -209,6 +250,7 @@ namespace YouTube.Uwp.Views
                 if (allowActions && !usingFallback && ++emptyPolls >= StallPollLimit)
                 {
                     await LogSnapshotAsync("Stalled:");
+                    if (await ProbeEmbedAsync()) { return; }
                     PlayFallback("no video element after " + (StallPollLimit * pollTimer.Interval.TotalSeconds).ToString(CultureInfo.InvariantCulture) + "s");
                 }
                 return;
@@ -278,6 +320,7 @@ namespace YouTube.Uwp.Views
         private void PlayerWebView_NavigationCompleted(WebView sender, WebViewNavigationCompletedEventArgs args)
         {
             Log("Navigation " + (args.IsSuccess ? "completed " : "failed status=" + args.WebErrorStatus + " ") + Describe(args.Uri));
+            if (!pageActive) { return; }
             if (!args.IsSuccess)
             {
                 if (!usingFallback) { PlayFallback("navigation failed " + args.WebErrorStatus); }
@@ -291,6 +334,7 @@ namespace YouTube.Uwp.Views
         private void PlayerWebView_NavigationFailed(object sender, WebViewNavigationFailedEventArgs e)
         {
             Log("NavigationFailed status=" + e.WebErrorStatus + " " + Describe(e.Uri));
+            if (!pageActive) { return; }
             if (!usingFallback) { PlayFallback("navigation failed " + e.WebErrorStatus); }
             else { StatusText.Text = Localizer.Get("Player.LoadFailed"); }
         }
