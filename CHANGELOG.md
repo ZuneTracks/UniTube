@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.0.1.0 - Player diagnostics
+
+- The embedded player now writes navigation events, page snapshots and page
+  script errors to the diagnostics log (Settings → View diagnostics).
+- If no video appears within about 20 seconds, the player logs a snapshot and
+  switches to the mobile site instead of staying blank.
+
 ## v2.0.0.0 - Library, playlists, feed and new player
 
 - Added search filters for content type (videos, channels, playlists), upload
