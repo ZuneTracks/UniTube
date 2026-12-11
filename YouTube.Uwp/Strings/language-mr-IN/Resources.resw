@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 प्लेलिस्ट तयार करण्यासाठी आणि त्यात व्हिडिओ जोडण्यासाठी, तसेच तुमचे प्रोफाइल वाचण्यासाठी आणि अपलोड करण्यासाठी YouTube खाते व्यवस्थापन प्रवेश मागते. तुम्ही आधीच्या आवृत्तीसह साइन इन केले असल्यास, प्लेलिस्टमध्ये जतन करण्यापूर्वी साइन आउट करा आणि पुन्हा साइन इन करा.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>प्ले करा किंवा विराम द्या</value>
+  </data>
 </root>

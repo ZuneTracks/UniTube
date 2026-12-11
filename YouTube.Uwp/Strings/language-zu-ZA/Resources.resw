@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>I-UniTube 2.0 icela ukufinyelela kokuphatha i-akhawunti ye-YouTube ukuze ikwazi ukudala uhlu lwadlalwayo futhi yengeze amavidiyo kulo, kanye nokufunda iphrofayela yakho nokulayisha. Uma ungene ngemvume ngenguqulo yangaphambilini, phuma bese ungena ngemvume futhi ngaphambi kokulondoloza kuhlu lwadlalwayo.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Dlala noma misa okwesikhashana</value>
+  </data>
 </root>

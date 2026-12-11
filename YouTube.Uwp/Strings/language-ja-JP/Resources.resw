@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 は、プレイリストの作成とビデオの追加、およびプロフィールの読み取りとアップロードを行うために、YouTube アカウントの管理アクセスを要求します。以前のバージョンでサインインした場合は、プレイリストに保存する前にサインアウトしてから再度サインインしてください。</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>再生または一時停止</value>
+  </data>
 </root>

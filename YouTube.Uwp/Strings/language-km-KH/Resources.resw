@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ស្នើសុំសិទ្ធិគ្រប់គ្រងគណនី YouTube ដើម្បីឱ្យវាអាចបង្កើតបញ្ជីចាក់ និងបន្ថែមវីដេអូទៅក្នុងនោះ ព្រមទាំងអានប្រវត្តិរូបរបស់អ្នក និងបង្ហោះ។ ប្រសិនបើអ្នកបានចូលជាមួយកំណែមុន សូមចេញ ហើយចូលម្តងទៀត មុនពេលរក្សាទុកទៅបញ្ជីចាក់។</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ចាក់ ឬផ្អាក</value>
+  </data>
 </root>

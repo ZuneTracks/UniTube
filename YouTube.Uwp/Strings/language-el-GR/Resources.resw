@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>Το UniTube 2.0 ζητά πρόσβαση διαχείρισης λογαριασμού YouTube, ώστε να μπορεί να δημιουργεί λίστες αναπαραγωγής και να προσθέτει βίντεο σε αυτές, καθώς και να διαβάζει το προφίλ σας και να ανεβάζει βίντεο. Αν συνδεθήκατε με προηγούμενη έκδοση, αποσυνδεθείτε και συνδεθείτε ξανά πριν από την αποθήκευση σε λίστες αναπαραγωγής.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Αναπαραγωγή ή παύση</value>
+  </data>
 </root>

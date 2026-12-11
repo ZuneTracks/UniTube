@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0-ը խնդրում է YouTube հաշվի կառավարման թույլտվություն, որպեսզի կարողանա ստեղծել տեսացանկեր և դրանցում ավելացնել տեսանյութեր, ինչպես նաև կարդալ ձեր պրոֆիլը և վերբեռնել։ Եթե մուտք եք գործել ավելի վաղ տարբերակով, դուրս եկեք և նորից մուտք գործեք՝ նախքան տեսացանկերում պահելը։</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Նվագարկել կամ դադարեցնել</value>
+  </data>
 </root>

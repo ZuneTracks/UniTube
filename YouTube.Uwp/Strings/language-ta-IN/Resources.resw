@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>பிளேலிஸ்ட்களை உருவாக்கி அவற்றில் வீடியோக்களைச் சேர்க்கவும், உங்கள் சுயவிவரத்தைப் படிக்கவும் பதிவேற்றவும் UniTube 2.0 YouTube கணக்கு நிர்வாக அணுகலைக் கோருகிறது. முந்தைய பதிப்பில் உள்நுழைந்திருந்தால், பிளேலிஸ்ட்களில் சேமிக்கும் முன் வெளியேறி மீண்டும் உள்நுழையவும்.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>இயக்கு அல்லது இடைநிறுத்து</value>
+  </data>
 </root>

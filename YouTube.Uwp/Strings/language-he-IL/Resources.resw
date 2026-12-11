@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 מבקש גישה לניהול חשבון YouTube כדי שיוכל ליצור רשימות השמעה ולהוסיף אליהן סרטונים, וכן לקרוא את הפרופיל שלך ולהעלות סרטונים. אם נכנסת באמצעות גרסה קודמת, צא והיכנס שוב לפני השמירה ברשימות השמעה.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>הפעלה או השהיה</value>
+  </data>
 </root>

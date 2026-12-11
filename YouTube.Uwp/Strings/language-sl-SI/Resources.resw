@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 zahteva dostop za upravljanje računa YouTube, da lahko ustvarja sezname predvajanja in vanje dodaja videoposnetke ter bere vaš profil in nalaga. Če ste se prijavili s starejšo različico, se pred shranjevanjem na sezname predvajanja odjavite in znova prijavite.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Predvajaj ali začasno ustavi</value>
+  </data>
 </root>

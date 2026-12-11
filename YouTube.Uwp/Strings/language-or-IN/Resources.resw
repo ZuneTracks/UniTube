@@ -1019,4 +1019,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ପ୍ଲେଲିଷ୍ଟ ସୃଷ୍ଟି କରିବା ଏବଂ ସେଥିରେ ଭିଡିଓ ଯୋଡିବା, ତଥା ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ୍ ପଢିବା ଏବଂ ଅପଲୋଡ୍ କରିବା ପାଇଁ YouTube ଆକାଉଣ୍ଟ ପରିଚାଳନା ଆକ୍ସେସ୍ ମାଗେ। ଯଦି ଆପଣ ପୂର୍ବ ସଂସ୍କରଣରେ ସାଇନ୍ ଇନ୍ କରିଥିଲେ, ପ୍ଲେଲିଷ୍ଟରେ ସଞ୍ଚୟ କରିବା ପୂର୍ବରୁ ସାଇନ୍ ଆଉଟ୍ କରି ପୁନର୍ବାର ସାଇନ୍ ଇନ୍ କରନ୍ତୁ।</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ଚଲାନ୍ତୁ କିମ୍ବା ବିରତି ଦିଅନ୍ତୁ</value>
+  </data>
 </root>

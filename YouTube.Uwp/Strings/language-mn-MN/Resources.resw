@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 нь тоглуулах жагсаалт үүсгэж, түүнд видео нэмэх, мөн таны профайлыг унших болон байршуулахын тулд YouTube бүртгэлийг удирдах эрх хүсдэг. Хэрэв та өмнөх хувилбараар нэвтэрсэн бол тоглуулах жагсаалтад хадгалахаас өмнө гараад дахин нэвтэрнэ үү.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Тоглуулах эсвэл түр зогсоох</value>
+  </data>
 </root>

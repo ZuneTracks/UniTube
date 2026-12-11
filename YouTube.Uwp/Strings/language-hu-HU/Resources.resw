@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>A UniTube 2.0 YouTube-fiókkezelési hozzáférést kér, hogy lejátszási listákat hozhasson létre és videókat adhasson hozzájuk, valamint beolvashassa a profilját és feltölthessen. Ha egy korábbi verzióval jelentkezett be, a lejátszási listákba mentés előtt jelentkezzen ki, majd jelentkezzen be újra.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Lejátszás vagy szünet</value>
+  </data>
 </root>

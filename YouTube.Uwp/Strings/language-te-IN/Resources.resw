@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>ప్లేజాబితాలను సృష్టించడానికి, వాటికి వీడియోలను జోడించడానికి, అలాగే మీ ప్రొఫైల్‌ను చదవడానికి మరియు అప్‌లోడ్ చేయడానికి UniTube 2.0 YouTube ఖాతా నిర్వహణ యాక్సెస్‌ను అడుగుతుంది. మీరు మునుపటి వెర్షన్‌తో సైన్ ఇన్ చేసి ఉంటే, ప్లేజాబితాలకు సేవ్ చేసే ముందు సైన్ అవుట్ చేసి మళ్లీ సైన్ ఇన్ చేయండి.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ప్లే చేయండి లేదా పాజ్ చేయండి</value>
+  </data>
 </root>

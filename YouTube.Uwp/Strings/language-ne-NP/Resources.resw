@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ले प्लेलिस्टहरू सिर्जना गर्न र तिनमा भिडियोहरू थप्न, साथै तपाईंको प्रोफाइल पढ्न र अपलोड गर्न YouTube खाता व्यवस्थापन पहुँच माग्छ। यदि तपाईंले पहिलेको संस्करणमा साइन इन गर्नुभएको थियो भने, प्लेलिस्टहरूमा सुरक्षित गर्नुअघि साइन आउट गरेर फेरि साइन इन गर्नुहोस्।</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>प्ले गर्नुहोस् वा पज गर्नुहोस्</value>
+  </data>
 </root>

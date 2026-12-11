@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ითხოვს YouTube ანგარიშის მართვის წვდომას, რათა შეძლოს დასაკრავი სიების შექმნა და მათში ვიდეოების დამატება, ასევე თქვენი პროფილის წაკითხვა და ატვირთვა. თუ ადრინდელი ვერსიით შეხვედით, დასაკრავ სიებში შენახვამდე გამოდით და ხელახლა შედით.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>დაკვრა ან პაუზა</value>
+  </data>
 </root>

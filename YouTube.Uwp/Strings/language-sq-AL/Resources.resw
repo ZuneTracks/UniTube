@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 kërkon qasje për menaxhimin e llogarisë YouTube që të mund të krijojë lista luajtjeje dhe të shtojë video në to, si dhe të lexojë profilin tënd dhe të ngarkojë. Nëse je identifikuar me një version të mëparshëm, dil dhe identifikohu përsëri përpara se të ruash në listat e luajtjes.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Luaj ose ndalo përkohësisht</value>
+  </data>
 </root>

@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 meminta akses pengelolaan akun YouTube agar dapat membuat daftar putar dan menambahkan video ke dalamnya, serta membaca profil Anda dan mengunggah. Jika Anda masuk dengan versi sebelumnya, keluar lalu masuk lagi sebelum menyimpan ke daftar putar.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Putar atau jeda</value>
+  </data>
 </root>

@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 vraagt toegang tot het beheer van uw YouTube-account, zodat het afspeellijsten kan maken en er video&apos;s aan kan toevoegen, en ook uw profiel kan lezen en kan uploaden. Als u zich met een eerdere versie hebt aangemeld, meld u dan af en opnieuw aan voordat u in afspeellijsten opslaat.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Afspelen of pauzeren</value>
+  </data>
 </root>

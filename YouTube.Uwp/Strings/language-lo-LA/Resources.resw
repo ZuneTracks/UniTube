@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ຂໍສິດເຂົ້າເຖິງການຈັດການບັນຊີ YouTube ເພື່ອໃຫ້ສາມາດສ້າງລາຍການຫຼິ້ນ ແລະ ເພີ່ມວິດີໂອໃສ່ໄດ້, ພ້ອມທັງອ່ານໂປຣໄຟລ໌ຂອງທ່ານ ແລະ ອັບໂຫຼດ. ຖ້າທ່ານເຂົ້າສູ່ລະບົບດ້ວຍເວີຊັນກ່ອນໜ້າ, ໃຫ້ອອກຈາກລະບົບ ແລະ ເຂົ້າສູ່ລະບົບອີກຄັ້ງກ່ອນບັນທຶກໃສ່ລາຍການຫຼິ້ນ.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ຫຼິ້ນ ຫຼື ຢຸດຊົ່ວຄາວ</value>
+  </data>
 </root>

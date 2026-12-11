@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 traži pristup za upravljanje YouTube računom kako bi mogao stvarati popise za reprodukciju i dodavati im videozapise te čitati vaš profil i učitavati videozapise. Ako ste se prijavili starijom verzijom, odjavite se i ponovno prijavite prije spremanja na popise za reprodukciju.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Reproduciraj ili pauziraj</value>
+  </data>
 </root>

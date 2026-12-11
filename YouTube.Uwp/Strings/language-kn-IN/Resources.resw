@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ಪ್ಲೇಪಟ್ಟಿಗಳನ್ನು ರಚಿಸಲು ಮತ್ತು ಅವುಗಳಿಗೆ ವೀಡಿಯೊಗಳನ್ನು ಸೇರಿಸಲು, ಹಾಗೆಯೇ ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಓದಲು ಮತ್ತು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು YouTube ಖಾತೆ ನಿರ್ವಹಣಾ ಪ್ರವೇಶವನ್ನು ಕೇಳುತ್ತದೆ. ನೀವು ಹಿಂದಿನ ಆವೃತ್ತಿಯೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿದ್ದರೆ, ಪ್ಲೇಪಟ್ಟಿಗಳಿಗೆ ಉಳಿಸುವ ಮೊದಲು ಸೈನ್ ಔಟ್ ಮಾಡಿ ಮತ್ತು ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ಪ್ಲೇ ಮಾಡಿ ಅಥವಾ ವಿರಾಮಗೊಳಿಸಿ</value>
+  </data>
 </root>

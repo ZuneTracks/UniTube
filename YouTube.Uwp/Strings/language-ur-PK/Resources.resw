@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 YouTube اکاؤنٹ کے انتظام تک رسائی مانگتا ہے تاکہ یہ پلے لسٹس بنا سکے اور ان میں ویڈیوز شامل کر سکے، نیز آپ کی پروفائل پڑھ سکے اور اپ لوڈ کر سکے۔ اگر آپ نے پرانے ورژن کے ساتھ سائن ان کیا تھا تو پلے لسٹس میں محفوظ کرنے سے پہلے سائن آؤٹ کر کے دوبارہ سائن ان کریں۔</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>چلائیں یا موقوف کریں</value>
+  </data>
 </root>

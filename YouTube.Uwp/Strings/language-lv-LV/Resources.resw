@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 pieprasa YouTube konta pārvaldības piekļuvi, lai varētu izveidot atskaņošanas sarakstus un pievienot tiem videoklipus, kā arī lasīt jūsu profilu un augšupielādēt. Ja pierakstījāties ar agrāku versiju, pirms saglabāšanas atskaņošanas sarakstos izrakstieties un pierakstieties vēlreiz.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Atskaņot vai pauzēt</value>
+  </data>
 </root>

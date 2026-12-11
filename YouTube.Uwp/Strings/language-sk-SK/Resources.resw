@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 žiada o prístup na správu účtu YouTube, aby mohol vytvárať zoznamy skladieb a pridávať do nich videá, ako aj čítať váš profil a nahrávať. Ak ste sa prihlásili v staršej verzii, pred ukladaním do zoznamov skladieb sa odhláste a znova prihláste.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Prehrať alebo pozastaviť</value>
+  </data>
 </root>

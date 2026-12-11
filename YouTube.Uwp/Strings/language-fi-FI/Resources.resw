@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 pyytää YouTube-tilin hallintaoikeutta, jotta se voi luoda soittolistoja ja lisätä niihin videoita sekä lukea profiilisi ja ladata videoita. Jos kirjauduit sisään aiemmalla versiolla, kirjaudu ulos ja uudelleen sisään ennen kuin tallennat soittolistoihin.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Toista tai keskeytä</value>
+  </data>
 </root>

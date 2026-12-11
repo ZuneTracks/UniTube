@@ -202,8 +202,8 @@ elseif (Test-Path -LiteralPath $defaultEntry.FullPath -PathType Leaf) {
                 Add-ValidationError "Resource '$($defaultEntry.Include)' contains an empty value for key '$name'."
             }
         }
-        if ($defaultKeys.Count -ne 338) {
-            Add-ValidationError "Resource '$($defaultEntry.Include)' must contain exactly 338 keys; found $($defaultKeys.Count)."
+        if ($defaultKeys.Count -ne 339) {
+            Add-ValidationError "Resource '$($defaultEntry.Include)' must contain exactly 339 keys; found $($defaultKeys.Count)."
         }
     }
     catch {
@@ -254,4 +254,4 @@ if ($errors.Count -gt 0) {
     exit 1
 }
 
-Write-Host "Validated $($resourceEntries.Count) PRI resources for $($youtubeLocaleMap.Count) YouTube codes (one has no Store-supported package locale) with unique specific Windows BCP-47 qualifiers and 338 nonempty keys matching en-US."
+Write-Host "Validated $($resourceEntries.Count) PRI resources for $($youtubeLocaleMap.Count) YouTube codes (one has no Store-supported package locale) with unique specific Windows BCP-47 qualifiers and 339 nonempty keys matching en-US."

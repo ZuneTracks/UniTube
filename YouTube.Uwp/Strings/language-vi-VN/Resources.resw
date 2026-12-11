@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 yêu cầu quyền quản lý tài khoản YouTube để có thể tạo danh sách phát và thêm video vào đó, cũng như đọc hồ sơ của bạn và tải video lên. Nếu bạn đã đăng nhập bằng phiên bản cũ hơn, hãy đăng xuất và đăng nhập lại trước khi lưu vào danh sách phát.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Phát hoặc tạm dừng</value>
+  </data>
 </root>

@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 запитує доступ до керування обліковим записом YouTube, щоб створювати списки відтворення й додавати до них відео, а також читати ваш профіль і завантажувати відео. Якщо ви ввійшли в попередній версії, вийдіть і ввійдіть знову, перш ніж зберігати в списки відтворення.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Відтворити або призупинити</value>
+  </data>
 </root>

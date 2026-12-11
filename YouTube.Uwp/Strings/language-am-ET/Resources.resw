@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 አጫዋች ዝርዝሮችን ለመፍጠርና ቪዲዮዎችን ወደ እነሱ ለማከል፣ እንዲሁም መገለጫዎን ለማንበብና ለመስቀል የYouTube መለያ አስተዳደር መዳረሻ ይጠይቃል። በቀድሞ ስሪት ገብተው ከሆነ፣ ወደ አጫዋች ዝርዝሮች ከማስቀመጥዎ በፊት ዘግተው ይውጡና እንደገና ይግቡ።</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>አጫውት ወይም ለአፍታ አቁም</value>
+  </data>
 </root>

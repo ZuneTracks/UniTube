@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>يطلب UniTube 2.0 الوصول إلى إدارة حساب YouTube حتى يتمكن من إنشاء قوائم التشغيل وإضافة مقاطع الفيديو إليها، بالإضافة إلى قراءة ملفك الشخصي والتحميل. إذا سجّلت الدخول باستخدام إصدار سابق، فسجّل الخروج ثم سجّل الدخول مرة أخرى قبل الحفظ في قوائم التشغيل.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>تشغيل أو إيقاف مؤقت</value>
+  </data>
 </root>

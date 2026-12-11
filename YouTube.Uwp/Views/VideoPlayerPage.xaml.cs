@@ -44,6 +44,8 @@ namespace YouTube.Uwp.Views
             "if(location.hostname.indexOf('youtube.com')>=0){" +
             "var u=window.unhandledErrorMessages?Object.keys(window.unhandledErrorMessages):[];if(u.length){s.ytJs=u.slice(-3).map(function(m){return m.substring(0,150);});}" +
             "s.we=typeof window.writeEmbed;s.boot=window.__utBoot;s.yt=typeof window.yt;s.cfg=!!window.ytcfg;var p=document.getElementById('player');s.pl=p?p.childElementCount:-1;" +
+            "var z=function(el){if(!el){return '-';}var r=el.getBoundingClientRect();return Math.round(r.width)+'x'+Math.round(r.height);};" +
+            "s.sz='win '+window.innerWidth+'x'+window.innerHeight+' pl '+z(document.getElementById('movie_player'))+' v '+z(v)+' bar '+z(document.querySelector('.ytp-chrome-bottom'))+' prog '+z(document.querySelector('.ytp-progress-bar'));" +
             "var miss=[];var f={IO:window.IntersectionObserver,RO:window.ResizeObserver,CE:window.customElements,QM:window.queueMicrotask," +
             "GT:typeof globalThis!=='undefined'?1:0,AC:window.AbortController,TE:window.TextEncoder,FE:Object.fromEntries,MS:window.MediaSource," +
             "RS:window.ReadableStream,RIC:window.requestIdleCallback,PF:window.Promise&&Promise.prototype['finally'],SD:document.head&&document.head.attachShadow};" +
@@ -85,7 +87,35 @@ namespace YouTube.Uwp.Views
             "if(tries>100){clearInterval(t);window.__utBoot='writeEmbed never defined';}},100);" +
             "return window.__utBoot;})()";
 
+        // On EdgeHTML the player measures itself too small, leaving a black video and a squeezed control bar
+        // in the corner. Pin the player to the frame, ask it to re-measure, and report the sizes it had before.
+        private const string LayoutScript =
+            "(function(){var d=document;var z=function(el){if(!el){return '-';}var r=el.getBoundingClientRect();return Math.round(r.width)+'x'+Math.round(r.height);};" +
+            "var p=d.getElementById('movie_player');var before='win '+window.innerWidth+'x'+window.innerHeight+' pl '+z(p)+' v '+z(d.querySelector('video'))+' bar '+z(d.querySelector('.ytp-chrome-bottom'));" +
+            "if(!d.getElementById('__utCss')){var s=d.createElement('style');s.id='__utCss';" +
+            "s.textContent='html,body{width:100%;height:100%}#player,#movie_player,.html5-video-player,.html5-video-container{position:absolute!important;top:0!important;left:0!important;width:100%!important;height:100%!important}" +
+            "video.html5-main-video{top:0!important;left:0!important;width:100%!important;height:100%!important}.ytp-chrome-bottom{left:12px!important;width:calc(100% - 24px)!important}';" +
+            "(d.head||d.documentElement).appendChild(s);}" +
+            "var e;try{e=new Event('resize');}catch(x){e=d.createEvent('UIEvents');e.initUIEvent('resize',true,false,window,0);}window.dispatchEvent(e);" +
+            "try{if(p&&p.setSize){p.setSize();}}catch(x){}return before;})()";
+
+        private const string TogglePlayScript =
+            "(function(){var v=document.querySelector('video');if(!v){return '';}var p=document.getElementById('movie_player');var play=v.paused;" +
+            "try{if(play){if(p&&p.playVideo){p.playVideo();}else{v.play();}}else{if(p&&p.pauseVideo){p.pauseVideo();}else{v.pause();}}}" +
+            "catch(x){if(play){v.play();}else{v.pause();}}return play?'playing':'paused';})()";
+
+        private const string SeekScriptStart =
+            "(function(s){var v=document.querySelector('video');if(!v){return '';}var p=document.getElementById('movie_player');" +
+            "try{if(p&&p.seekTo){p.seekTo(s,true);}else{v.currentTime=s;}}catch(x){v.currentTime=s;}return 'ok';})(";
+
+        private const string PlayGlyph = "\uE768";
+        private const string PauseGlyph = "\uE769";
+
         private readonly DispatcherTimer pollTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(5) };
+        private readonly DispatcherTimer controlsTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(500) };
+        private bool updatingSeek;
+        private double? pendingSeek;
+        private bool controlsBusy;
         private string videoId;
         private bool queueMode;
         private bool usingFallback;
@@ -101,6 +131,8 @@ namespace YouTube.Uwp.Views
         {
             InitializeComponent();
             pollTimer.Tick += PollTimer_Tick;
+            controlsTimer.Tick += ControlsTimer_Tick;
+            PlayerWebView.SizeChanged += async (s, a) => { if (lastPollKind == "video" && !usingFallback) { await ApplyEmbedLayoutAsync(false); } };
             PlayerWebView.NavigationStarting += (s, a) => Log("Navigating " + Describe(a.Uri));
             PlayerWebView.DOMContentLoaded += PlayerWebView_DOMContentLoaded;
             PlayerWebView.UnviewableContentIdentified += (s, a) => Log("Unviewable content " + a.MediaType + " " + Describe(a.Uri));
@@ -173,6 +205,7 @@ namespace YouTube.Uwp.Views
             pageActive = false;
             Application.Current.Suspending -= App_Suspending;
             pollTimer.Stop();
+            controlsTimer.Stop();
             await PollAsync(false);
             // Unload the page so audio stops when leaving the player.
             PlayerWebView.NavigateToString(string.Empty);
@@ -186,6 +219,8 @@ namespace YouTube.Uwp.Views
             lastPollKind = null;
             emptyPolls = 0;
             scriptErrorLogged = false;
+            pendingSeek = null;
+            TransportBar.Visibility = Visibility.Collapsed;
             int resume = libraryAvailable ? (int)VideoLibrary.Current.GetResumeSeconds(videoId) : 0;
             StatusText.Text = resume > 0
                 ? Localizer.Format("V2.Resuming", FormatTime(resume))
@@ -209,6 +244,8 @@ namespace YouTube.Uwp.Views
             Log("Fallback to mobile site: " + reason);
             usingFallback = true;
             lastPollKind = null;
+            controlsTimer.Stop();
+            TransportBar.Visibility = Visibility.Collapsed;
             int resume = libraryAvailable ? (int)VideoLibrary.Current.GetResumeSeconds(videoId) : 0;
             StatusText.Text = Localizer.Get("V2.PlayerFallback");
             PlayerWebView.Navigate(new Uri("https://m.youtube.com/watch?v=" + Uri.EscapeDataString(videoId)
@@ -269,7 +306,13 @@ namespace YouTube.Uwp.Views
             {
                 lastPollKind = kind;
                 await LogSnapshotAsync("State " + kind + ":");
-                if (kind == "video" && !usingFallback) { StatusText.Text = string.Empty; }
+                if (kind == "video" && !usingFallback)
+                {
+                    StatusText.Text = string.Empty;
+                    TransportBar.Visibility = Visibility.Visible;
+                    controlsTimer.Start();
+                    await ApplyEmbedLayoutAsync(true);
+                }
             }
 
             if (result == "error")
@@ -303,6 +346,90 @@ namespace YouTube.Uwp.Views
             bool ended = parts[2] == "1" || seconds >= duration - EndThresholdSeconds;
             await SavePositionAsync(seconds, ended);
             if (allowActions && parts[2] == "1" && queueMode) { await AdvanceQueueAsync(); }
+        }
+
+        private async Task ApplyEmbedLayoutAsync(bool log)
+        {
+            string before;
+            try { before = await PlayerWebView.InvokeScriptAsync("eval", new[] { LayoutScript }); }
+            catch (Exception exception) { before = "failed: " + exception.Message; }
+            if (!log) { return; }
+            Log("Layout fix applied; sizes before: " + before);
+            await Task.Delay(TimeSpan.FromSeconds(2));
+            if (pageActive && !usingFallback) { await LogSnapshotAsync("After layout:"); }
+        }
+
+        private async void ControlsTimer_Tick(object sender, object e)
+        {
+            if (controlsBusy) { return; }
+            if (!pageActive || usingFallback)
+            {
+                controlsTimer.Stop();
+                return;
+            }
+            controlsBusy = true;
+            try
+            {
+                if (pendingSeek.HasValue)
+                {
+                    double target = pendingSeek.Value;
+                    pendingSeek = null;
+                    await PlayerWebView.InvokeScriptAsync("eval", new[] { SeekScriptStart + target.ToString("0.###", CultureInfo.InvariantCulture) + ")" });
+                }
+
+                string[] parts = (await PlayerWebView.InvokeScriptAsync("eval", new[] { PollScript }) ?? string.Empty).Split(',');
+                double seconds, duration;
+                if (parts.Length != 4
+                    || !double.TryParse(parts[0], NumberStyles.Float, CultureInfo.InvariantCulture, out seconds)
+                    || !double.TryParse(parts[1], NumberStyles.Float, CultureInfo.InvariantCulture, out duration)
+                    || double.IsNaN(seconds) || double.IsNaN(duration) || double.IsInfinity(duration) || duration <= 0)
+                {
+                    return;
+                }
+
+                PlayPauseGlyph.Text = parts[3] == "1" ? PlayGlyph : PauseGlyph;
+                if (pendingSeek.HasValue) { return; }
+                updatingSeek = true;
+                SeekSlider.Maximum = Math.Floor(duration);
+                SeekSlider.Value = Math.Min(Math.Floor(seconds), SeekSlider.Maximum);
+                updatingSeek = false;
+                UpdateTimeText(seconds, duration);
+            }
+            catch (Exception)
+            {
+                // The page may be navigating; the next tick retries.
+            }
+            finally
+            {
+                updatingSeek = false;
+                controlsBusy = false;
+            }
+        }
+
+        private void UpdateTimeText(double seconds, double duration)
+        {
+            TimeText.Text = FormatTime((int)seconds) + " / " + FormatTime((int)duration);
+        }
+
+        private async void PlayPauseButton_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                string state = await PlayerWebView.InvokeScriptAsync("eval", new[] { TogglePlayScript });
+                if (state == "playing") { PlayPauseGlyph.Text = PauseGlyph; }
+                else if (state == "paused") { PlayPauseGlyph.Text = PlayGlyph; }
+            }
+            catch (Exception exception)
+            {
+                Log("Play/pause failed: " + exception.Message);
+            }
+        }
+
+        private void SeekSlider_ValueChanged(object sender, Windows.UI.Xaml.Controls.Primitives.RangeBaseValueChangedEventArgs e)
+        {
+            if (updatingSeek) { return; }
+            pendingSeek = e.NewValue;
+            UpdateTimeText(e.NewValue, SeekSlider.Maximum);
         }
 
         private async Task SavePositionAsync(double seconds, bool ended)

@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 beder om adgang til administration af din YouTube-konto, så appen kan oprette afspilningslister og føje videoer til dem samt læse din profil og uploade. Hvis du loggede ind med en tidligere version, skal du logge ud og logge ind igen, før du gemmer på afspilningslister.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Afspil eller sæt på pause</value>
+  </data>
 </root>

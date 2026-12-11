@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 solicita acceso de administración de la cuenta de YouTube para poder crear listas de reproducción y añadirles vídeos, así como leer su perfil y subir contenido. Si inició sesión con una versión anterior, cierre sesión y vuelva a iniciarla antes de guardar en listas de reproducción.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Reproducir o pausar</value>
+  </data>
 </root>

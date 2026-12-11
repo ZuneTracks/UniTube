@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 solicită acces de gestionare a contului YouTube pentru a putea crea liste de redare și a adăuga videoclipuri în ele, precum și pentru a vă citi profilul și a încărca videoclipuri. Dacă v-ați conectat cu o versiune anterioară, deconectați-vă și conectați-vă din nou înainte de a salva în listele de redare.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Redare sau pauză</value>
+  </data>
 </root>

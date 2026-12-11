@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 запрашивает доступ к управлению аккаунтом YouTube, чтобы создавать плейлисты и добавлять в них видео, а также читать ваш профиль и загружать видео. Если вы вошли в более ранней версии, выйдите и войдите снова, прежде чем сохранять видео в плейлисты.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Воспроизвести или приостановить</value>
+  </data>
 </root>

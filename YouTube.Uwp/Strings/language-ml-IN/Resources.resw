@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>പ്ലേലിസ്റ്റുകൾ സൃഷ്ടിക്കാനും അവയിലേക്ക് വീഡിയോകൾ ചേർക്കാനും നിങ്ങളുടെ പ്രൊഫൈൽ വായിക്കാനും അപ്ലോഡ് ചെയ്യാനും UniTube 2.0 YouTube അക്കൗണ്ട് മാനേജ്മെന്റ് ആക്സസ് ആവശ്യപ്പെടുന്നു. മുമ്പത്തെ പതിപ്പിൽ നിങ്ങൾ സൈൻ ഇൻ ചെയ്തിട്ടുണ്ടെങ്കിൽ, പ്ലേലിസ്റ്റുകളിലേക്ക് സംരക്ഷിക്കുന്നതിന് മുമ്പ് സൈൻ ഔട്ട് ചെയ്ത് വീണ്ടും സൈൻ ഇൻ ചെയ്യുക.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>പ്ലേ ചെയ്യുക അല്ലെങ്കിൽ താൽക്കാലികമായി നിർത്തുക</value>
+  </data>
 </root>

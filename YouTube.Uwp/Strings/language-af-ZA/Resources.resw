@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 vra toegang tot YouTube-rekeningbestuur sodat dit snitlyste kan skep en video&apos;s daarby kan voeg, asook jou profiel kan lees en kan oplaai. As jy met &apos;n vroeër weergawe aangemeld het, teken uit en meld weer aan voordat jy in snitlyste stoor.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Speel of onderbreek</value>
+  </data>
 </root>

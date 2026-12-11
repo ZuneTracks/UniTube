@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>Humihingi ang UniTube 2.0 ng access sa pamamahala ng YouTube account para makagawa ito ng mga playlist at makapagdagdag ng mga video sa mga ito, pati na rin mabasa ang iyong profile at makapag-upload. Kung nag-sign in ka gamit ang naunang bersyon, mag-sign out at mag-sign in muli bago mag-save sa mga playlist.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>I-play o i-pause</value>
+  </data>
 </root>

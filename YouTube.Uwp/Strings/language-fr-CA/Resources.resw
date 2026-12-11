@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 demande l&apos;accès à la gestion du compte YouTube afin de pouvoir créer des listes de lecture et y ajouter des vidéos, ainsi que lire votre profil et télécharger des vidéos. Si vous vous êtes connecté avec une version antérieure, déconnectez-vous et reconnectez-vous avant d&apos;enregistrer dans des listes de lecture.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Lire ou mettre en pause</value>
+  </data>
 </root>

@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 prosi o dostęp do zarządzania kontem YouTube, aby móc tworzyć listy odtwarzania i dodawać do nich filmy, a także odczytywać Twój profil i przesyłać filmy. Jeśli zalogowano się we wcześniejszej wersji, przed zapisywaniem na listach odtwarzania wyloguj się i zaloguj ponownie.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Odtwórz lub wstrzymaj</value>
+  </data>
 </root>

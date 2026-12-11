@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ධාවන ලැයිස්තු සෑදීමට සහ ඒවාට වීඩියෝ එක් කිරීමට මෙන්ම ඔබේ පැතිකඩ කියවීමට සහ උඩුගත කිරීමට YouTube ගිණුම් කළමනාකරණ ප්‍රවේශය ඉල්ලා සිටී. ඔබ පෙර අනුවාදයකින් පුරනය වී ඇත්නම්, ධාවන ලැයිස්තුවලට සුරැකීමට පෙර Sign Out කර නැවත පුරනය වන්න.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>වාදනය කරන්න හෝ විරාම කරන්න</value>
+  </data>
 </root>

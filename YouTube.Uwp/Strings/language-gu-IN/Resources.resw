@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 YouTube એકાઉન્ટ સંચાલન ઍક્સેસ માંગે છે જેથી તે પ્લેલિસ્ટ બનાવી શકે અને તેમાં વીડિયો ઉમેરી શકે, તેમજ તમારી પ્રોફાઇલ વાંચી શકે અને અપલોડ કરી શકે. જો તમે પહેલાંના સંસ્કરણથી સાઇન ઇન કર્યું હોય, તો પ્લેલિસ્ટમાં સાચવતા પહેલાં સાઇન આઉટ કરો અને ફરીથી સાઇન ઇન કરો.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ચલાવો અથવા થોભાવો</value>
+  </data>
 </root>

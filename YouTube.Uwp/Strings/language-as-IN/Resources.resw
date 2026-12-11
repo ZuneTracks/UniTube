@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0এ YouTube একাউণ্ট পৰিচালনাৰ এক্সেছ বিচাৰে যাতে ই প্লেলিষ্ট সৃষ্টি কৰিব পাৰে আৰু সেইবোৰত ভিডিঅ&apos; যোগ কৰিব পাৰে, লগতে আপোনাৰ প্ৰ&apos;ফাইল পঢ়িব আৰু আপলোড কৰিব পাৰে। যদি আপুনি আগৰ সংস্কৰণৰে চাইন ইন কৰিছিল, প্লেলিষ্টত ছেভ কৰাৰ আগতে চাইন আউট কৰি আকৌ চাইন ইন কৰক।</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>চলাওক বা পজ কৰক</value>
+  </data>
 </root>

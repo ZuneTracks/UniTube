@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 YouTube ਖਾਤਾ ਪ੍ਰਬੰਧਨ ਪਹੁੰਚ ਮੰਗਦਾ ਹੈ ਤਾਂ ਜੋ ਇਹ ਪਲੇਲਿਸਟਾਂ ਬਣਾ ਸਕੇ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ ਵੀਡੀਓ ਸ਼ਾਮਲ ਕਰ ਸਕੇ, ਨਾਲ ਹੀ ਤੁਹਾਡੀ ਪ੍ਰੋਫਾਈਲ ਪੜ੍ਹ ਸਕੇ ਅਤੇ ਅੱਪਲੋਡ ਕਰ ਸਕੇ। ਜੇਕਰ ਤੁਸੀਂ ਪੁਰਾਣੇ ਸੰਸਕਰਣ ਨਾਲ ਸਾਈਨ ਇਨ ਕੀਤਾ ਸੀ, ਤਾਂ ਪਲੇਲਿਸਟਾਂ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸਾਈਨ ਆਊਟ ਕਰਕੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ।</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ਚਲਾਓ ਜਾਂ ਰੋਕੋ</value>
+  </data>
 </root>

@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 برای ایجاد لیست‌های پخش و افزودن ویدیو به آن‌ها، و همچنین خواندن نمایه شما و آپلود، درخواست دسترسی مدیریت حساب YouTube می‌کند. اگر با نسخه قبلی وارد شده‌اید، پیش از ذخیره در لیست‌های پخش، از سیستم خارج شوید و دوباره وارد شوید.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>پخش یا توقف موقت</value>
+  </data>
 </root>

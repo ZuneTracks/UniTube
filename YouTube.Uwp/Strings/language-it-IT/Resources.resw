@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 richiede l&apos;accesso alla gestione dell&apos;account YouTube per poter creare playlist e aggiungervi video, oltre a leggere il tuo profilo e caricare video. Se hai effettuato l&apos;accesso con una versione precedente, esci e accedi di nuovo prima di salvare nelle playlist.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Riproduci o metti in pausa</value>
+  </data>
 </root>

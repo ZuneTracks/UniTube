@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ขอสิทธิ์เข้าถึงการจัดการบัญชี YouTube เพื่อให้สามารถสร้างเพลย์ลิสต์และเพิ่มวิดีโอลงในเพลย์ลิสต์ได้ รวมถึงอ่านโปรไฟล์ของคุณและอัปโหลด หากคุณลงชื่อเข้าใช้ด้วยเวอร์ชันก่อนหน้า ให้ออกจากระบบแล้วลงชื่อเข้าใช้อีกครั้งก่อนบันทึกลงในเพลย์ลิสต์</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>เล่นหรือหยุดชั่วคราว</value>
+  </data>
 </root>

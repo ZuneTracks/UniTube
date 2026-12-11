@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 会请求 YouTube 账号管理权限，以便创建播放列表并向其中添加视频，以及读取你的个人资料和上传视频。如果你曾使用早期版本登录，请先退出登录并重新登录，然后再保存到播放列表。</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>播放或暂停</value>
+  </data>
 </root>

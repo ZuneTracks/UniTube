@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ойноо тизмелерин түзүп, аларга видео кошуу, ошондой эле профилиңизди окуу жана жүктөө үчүн YouTube аккаунтун башкаруу мүмкүнчүлүгүн сурайт. Эгер мурунку версия менен кирген болсоңуз, ойноо тизмелерине сактоодон мурун чыгып, кайра кириңиз.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ойнотуу же тындыруу</value>
+  </data>
 </root>

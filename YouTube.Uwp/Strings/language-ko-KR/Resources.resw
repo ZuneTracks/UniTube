@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0은 재생목록을 만들고 동영상을 추가하며 프로필을 읽고 업로드할 수 있도록 YouTube 계정 관리 액세스 권한을 요청합니다. 이전 버전으로 로그인한 경우 재생목록에 저장하기 전에 로그아웃했다가 다시 로그인하세요.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>재생 또는 일시 중지</value>
+  </data>
 </root>

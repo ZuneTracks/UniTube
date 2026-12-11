@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 pleylistlar yaratish va ularga video qo‘shish, shuningdek profilingizni o‘qish va video yuklash uchun YouTube hisobini boshqarish ruxsatini so‘raydi. Agar avvalgi versiyada kirgan bo‘lsangiz, pleylistlarga saqlashdan oldin hisobdan chiqib, qaytadan kiring.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ijro etish yoki pauza</value>
+  </data>
 </root>

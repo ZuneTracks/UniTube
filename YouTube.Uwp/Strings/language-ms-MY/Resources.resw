@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 meminta akses pengurusan akaun YouTube supaya ia boleh mencipta senarai main dan menambah video ke dalamnya, serta membaca profil anda dan memuat naik. Jika anda log masuk dengan versi terdahulu, daftar keluar dan log masuk semula sebelum menyimpan ke senarai main.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Main atau jeda</value>
+  </data>
 </root>

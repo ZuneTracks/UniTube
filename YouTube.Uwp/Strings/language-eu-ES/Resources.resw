@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0-k YouTube kontua kudeatzeko sarbidea eskatzen du, erreprodukzio-zerrendak sortu eta haietan bideoak gehitzeko, baita zure profila irakurri eta igotzeko ere. Aurreko bertsio batekin hasi bazenuen saioa, amaitu saioa eta hasi berriro erreprodukzio-zerrendetan gorde aurretik.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Erreproduzitu edo pausatu</value>
+  </data>
 </root>

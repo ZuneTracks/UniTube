@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 biður um aðgang að umsjón YouTube-reiknings svo það geti búið til spilunarlista og bætt myndböndum við þá, auk þess að lesa prófílinn þinn og hlaða upp. Ef þú skráðir þig inn með eldri útgáfu skaltu skrá þig út og inn aftur áður en þú vistar á spilunarlista.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Spila eða gera hlé</value>
+  </data>
 </root>

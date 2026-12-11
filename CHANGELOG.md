@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.0.4.0 - Player controls
+
+- Added play/pause, a seek bar and elapsed/total time below the embedded
+  player, so playback is easy to control on PC and phone.
+- The embedded player is now pinned to the full frame and asked to re-measure,
+  fixing the black video area and the squeezed YouTube control bar in the corner.
+- The diagnostics log records the player, video and control bar sizes.
+
 ## v2.0.3.0 - Embedded player fix
 
 - Fixed the blank embedded player in the Windows WebView (EdgeHTML): the app

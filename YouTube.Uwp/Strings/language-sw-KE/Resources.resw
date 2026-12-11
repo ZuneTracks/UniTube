@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 inaomba ruhusa ya kudhibiti akaunti ya YouTube ili iweze kuunda orodha za kucheza na kuongeza video ndani yake, pamoja na kusoma wasifu wako na kupakia. Ikiwa uliingia kwa toleo la awali, ondoka na uingie tena kabla ya kuhifadhi kwenye orodha za kucheza.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Cheza au sitisha</value>
+  </data>
 </root>

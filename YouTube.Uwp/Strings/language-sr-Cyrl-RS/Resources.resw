@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 тражи приступ за управљање YouTube налогом како би могао да прави плејлисте и додаје видео снимке у њих, као и да чита ваш профил и отпрема. Ако сте се пријавили старијом верзијом, одјавите се и поново се пријавите пре чувања у плејлисте.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Пусти или паузирај</value>
+  </data>
 </root>

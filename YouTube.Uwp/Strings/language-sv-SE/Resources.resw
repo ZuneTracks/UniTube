@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 begär åtkomst för hantering av YouTube-kontot så att appen kan skapa spellistor och lägga till videor i dem, samt läsa din profil och ladda upp. Om du loggade in med en tidigare version loggar du ut och loggar in igen innan du sparar i spellistor.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Spela upp eller pausa</value>
+  </data>
 </root>

@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 會要求 YouTube 帳戶管理存取權，以便建立播放清單並在其中加入影片，以及讀取您的個人資料和上傳影片。如果您曾使用舊版登入，請先登出並重新登入，再儲存到播放清單。</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>播放或暫停</value>
+  </data>
 </root>

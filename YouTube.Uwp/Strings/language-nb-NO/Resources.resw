@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 ber om tilgang til å administrere YouTube-kontoen slik at den kan opprette spillelister og legge til videoer i dem, samt lese profilen din og laste opp. Hvis du logget inn med en tidligere versjon, må du logge ut og logge inn igjen før du lagrer i spillelister.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Spill av eller sett på pause</value>
+  </data>
 </root>

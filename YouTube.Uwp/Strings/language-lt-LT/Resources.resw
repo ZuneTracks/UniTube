@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 prašo YouTube paskyros valdymo prieigos, kad galėtų kurti grojaraščius ir į juos pridėti vaizdo įrašų, taip pat skaityti jūsų profilį ir įkelti. Jei prisijungėte naudodami ankstesnę versiją, prieš išsaugodami į grojaraščius atsijunkite ir vėl prisijunkite.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Leisti arba pristabdyti</value>
+  </data>
 </root>

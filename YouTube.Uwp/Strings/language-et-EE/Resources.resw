@@ -1014,4 +1014,7 @@
   <data name="V2ScopeNote.Text" xml:space="preserve">
     <value>UniTube 2.0 taotleb YouTube&apos;i konto haldamise juurdepääsu, et saaks luua esitusloendeid ja lisada neisse videoid ning lugeda teie profiili ja üles laadida. Kui logisite sisse varasema versiooniga, logige enne esitusloenditesse salvestamist välja ja uuesti sisse.</value>
   </data>
+  <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Esita või peata</value>
+  </data>
 </root>
