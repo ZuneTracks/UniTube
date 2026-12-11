@@ -94,7 +94,8 @@ namespace YouTube.Uwp.Views
             "var p=d.getElementById('movie_player');var before='win '+window.innerWidth+'x'+window.innerHeight+' pl '+z(p)+' v '+z(d.querySelector('video'))+' bar '+z(d.querySelector('.ytp-chrome-bottom'));" +
             "if(!d.getElementById('__utCss')){var s=d.createElement('style');s.id='__utCss';" +
             "s.textContent='html,body{width:100%;height:100%}#player,#movie_player,.html5-video-player,.html5-video-container{position:absolute!important;top:0!important;left:0!important;width:100%!important;height:100%!important}" +
-            "video.html5-main-video{top:0!important;left:0!important;width:100%!important;height:100%!important}.ytp-chrome-bottom{left:12px!important;width:calc(100% - 24px)!important}';" +
+            "video.html5-main-video{top:0!important;left:0!important;width:100%!important;height:100%!important}.ytp-chrome-bottom{position:absolute!important;top:auto!important;bottom:0!important;left:12px!important;width:calc(100% - 24px)!important}" +
+            ".ytp-chrome-controls{width:100%!important}.ytp-left-controls{-ms-flex:1 1 auto!important;flex:1 1 auto!important}.ytp-progress-bar-container{left:0!important;width:100%!important}';" +
             "(d.head||d.documentElement).appendChild(s);}" +
             "var e;try{e=new Event('resize');}catch(x){e=d.createEvent('UIEvents');e.initUIEvent('resize',true,false,window,0);}window.dispatchEvent(e);" +
             "try{if(p&&p.setSize){p.setSize();}}catch(x){}return before;})()";

@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.0.5.0 - Player controls fix
+
+- The new play/pause, seek and time bar is now visible (it was hidden behind
+  the bottom buttons).
+- YouTube's own control bar is pinned to the bottom of the player at full width
+  instead of being squeezed into a corner.
+
 ## v2.0.4.0 - Player controls
 
 - Added play/pause, a seek bar and elapsed/total time below the embedded
