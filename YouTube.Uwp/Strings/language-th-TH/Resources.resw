@@ -1017,4 +1017,16 @@
   <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>เล่นหรือหยุดชั่วคราว</value>
   </data>
+  <data name="V2CaptionsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>คำบรรยาย</value>
+  </data>
+  <data name="V2MuteButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ปิดเสียง</value>
+  </data>
+  <data name="V2PlayerSettingsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>การตั้งค่า</value>
+  </data>
+  <data name="V2FullScreenButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>เต็มหน้าจอ</value>
+  </data>
 </root>

@@ -1017,4 +1017,16 @@
   <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Oxut və ya fasilə ver</value>
   </data>
+  <data name="V2CaptionsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Subtitrlər</value>
+  </data>
+  <data name="V2MuteButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Səssiz et</value>
+  </data>
+  <data name="V2PlayerSettingsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Parametrlər</value>
+  </data>
+  <data name="V2FullScreenButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Tam ekran</value>
+  </data>
 </root>

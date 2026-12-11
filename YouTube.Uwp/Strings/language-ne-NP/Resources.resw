@@ -1017,4 +1017,16 @@
   <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>प्ले गर्नुहोस् वा पज गर्नुहोस्</value>
   </data>
+  <data name="V2CaptionsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>क्याप्सन</value>
+  </data>
+  <data name="V2MuteButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>म्युट गर्नुहोस्</value>
+  </data>
+  <data name="V2PlayerSettingsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>सेटिङहरू</value>
+  </data>
+  <data name="V2FullScreenButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>पूर्ण स्क्रिन</value>
+  </data>
 </root>

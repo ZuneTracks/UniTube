@@ -1017,4 +1017,16 @@
   <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Afspelen of pauzeren</value>
   </data>
+  <data name="V2CaptionsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ondertiteling</value>
+  </data>
+  <data name="V2MuteButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Dempen</value>
+  </data>
+  <data name="V2PlayerSettingsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="V2FullScreenButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Volledig scherm</value>
+  </data>
 </root>

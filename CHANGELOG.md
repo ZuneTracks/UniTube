@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.0.6.0 - Player buttons
+
+- The control bar now appears as soon as the video starts, instead of after a
+  few seconds.
+- Added a captions (CC) button. Turning captions off is remembered for later
+  videos.
+- Added mute, settings (YouTube's quality, speed and caption menu) and full
+  screen buttons. Full screen hides the app's header and footer; press Esc or
+  the button again to exit. YouTube's own full-screen button does the same.
+
 ## v2.0.5.0 - Player controls fix
 
 - The new play/pause, seek and time bar is now visible (it was hidden behind

@@ -1022,4 +1022,16 @@
   <data name="V2PlayPauseButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>ଚଲାନ୍ତୁ କିମ୍ବା ବିରତି ଦିଅନ୍ତୁ</value>
   </data>
+  <data name="V2CaptionsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>କ୍ୟାପସନ୍</value>
+  </data>
+  <data name="V2MuteButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ମ୍ୟୁଟ୍ କରନ୍ତୁ</value>
+  </data>
+  <data name="V2PlayerSettingsButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ସେଟିଂସ୍</value>
+  </data>
+  <data name="V2FullScreenButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ୍</value>
+  </data>
 </root>

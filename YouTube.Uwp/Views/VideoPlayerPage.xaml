@@ -11,7 +11,7 @@
             <RowDefinition Height="Auto" />
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
-        <Border Background="{StaticResource PhoneHeaderBrush}">
+        <Border x:Name="HeaderBar" Background="{StaticResource PhoneHeaderBrush}">
             <Grid Margin="12,0">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto" />
@@ -21,22 +21,38 @@
                 <TextBlock x:Uid="PlayerTitle" Grid.Column="1" Text="player" Style="{StaticResource PhoneSectionTitleStyle}" VerticalAlignment="Center" HorizontalAlignment="Right" />
             </Grid>
         </Border>
-        <Border Grid.Row="1" Background="{StaticResource PhoneAccentBrush}" />
+        <Border x:Name="AccentBar" Grid.Row="1" Background="{StaticResource PhoneAccentBrush}" />
         <TextBlock x:Name="StatusText" Grid.Row="2" Style="{StaticResource PhoneMetadataStyle}" Margin="16,10,16,10" TextWrapping="Wrap" />
-        <WebView x:Name="PlayerWebView" Grid.Row="3" NavigationCompleted="PlayerWebView_NavigationCompleted" NavigationFailed="PlayerWebView_NavigationFailed" />
-        <Grid x:Name="TransportBar" Grid.Row="4" Background="{StaticResource PhoneHeaderBrush}" Padding="12,8,16,0" Visibility="Collapsed">
+        <WebView x:Name="PlayerWebView" Grid.Row="3" ContainsFullScreenElementChanged="PlayerWebView_ContainsFullScreenElementChanged" NavigationCompleted="PlayerWebView_NavigationCompleted" NavigationFailed="PlayerWebView_NavigationFailed" />
+        <Grid x:Name="TransportBar" Grid.Row="4" Background="{StaticResource PhoneHeaderBrush}" Padding="12,8,12,0" Visibility="Collapsed">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="Auto" />
             </Grid.ColumnDefinitions>
             <Button x:Uid="V2PlayPauseButton" Style="{StaticResource PhoneOutlineButtonStyle}" Click="PlayPauseButton_Click" MinWidth="56" MinHeight="40" VerticalAlignment="Center">
                 <TextBlock x:Name="PlayPauseGlyph" FontFamily="Segoe MDL2 Assets" FontSize="20" Text="&#xE769;" />
             </Button>
             <Slider x:Name="SeekSlider" Grid.Column="1" Margin="16,0" Minimum="0" Maximum="1" StepFrequency="1" IsThumbToolTipEnabled="False" VerticalAlignment="Center" ValueChanged="SeekSlider_ValueChanged" AutomationProperties.LabeledBy="{Binding ElementName=TimeText}" />
-            <TextBlock x:Name="TimeText" Grid.Column="2" Style="{StaticResource PhoneMetadataStyle}" VerticalAlignment="Center" Text="0:00 / 0:00" />
+            <TextBlock x:Name="TimeText" Grid.Column="2" Style="{StaticResource PhoneMetadataStyle}" VerticalAlignment="Center" Text="0:00 / 0:00" Margin="0,0,8,0" />
+            <Button x:Uid="V2MuteButton" Grid.Column="3" Style="{StaticResource PhoneOutlineButtonStyle}" Click="MuteButton_Click" MinWidth="48" MinHeight="40" Margin="4,0,0,0" VerticalAlignment="Center">
+                <TextBlock x:Name="MuteGlyph" FontFamily="Segoe MDL2 Assets" FontSize="18" Text="&#xE767;" />
+            </Button>
+            <Button x:Uid="V2CaptionsButton" x:Name="CaptionsButton" Grid.Column="4" Style="{StaticResource PhoneOutlineButtonStyle}" Click="CaptionsButton_Click" MinWidth="48" MinHeight="40" Margin="4,0,0,0" VerticalAlignment="Center" Visibility="Collapsed">
+                <TextBlock x:Name="CaptionsGlyph" FontFamily="Segoe MDL2 Assets" FontSize="18" Text="&#xE7F0;" />
+            </Button>
+            <Button x:Uid="V2PlayerSettingsButton" Grid.Column="5" Style="{StaticResource PhoneOutlineButtonStyle}" Click="PlayerSettingsButton_Click" MinWidth="48" MinHeight="40" Margin="4,0,0,0" VerticalAlignment="Center">
+                <TextBlock FontFamily="Segoe MDL2 Assets" FontSize="18" Text="&#xE713;" />
+            </Button>
+            <Button x:Uid="V2FullScreenButton" Grid.Column="6" Style="{StaticResource PhoneOutlineButtonStyle}" Click="FullScreenButton_Click" MinWidth="48" MinHeight="40" Margin="4,0,0,0" VerticalAlignment="Center">
+                <TextBlock x:Name="FullScreenGlyph" FontFamily="Segoe MDL2 Assets" FontSize="18" Text="&#xE740;" />
+            </Button>
         </Grid>
-        <Border Grid.Row="5" Background="{StaticResource PhoneHeaderBrush}" Padding="12,8">
+        <Border x:Name="FooterBar" Grid.Row="5" Background="{StaticResource PhoneHeaderBrush}" Padding="12,8">
             <ScrollViewer HorizontalScrollBarVisibility="Hidden" HorizontalScrollMode="Auto" VerticalScrollBarVisibility="Disabled" VerticalScrollMode="Disabled">
                 <StackPanel Orientation="Horizontal">
                     <Button x:Uid="V2NextButton" x:Name="NextButton" Content="NEXT" Style="{StaticResource PhoneActionButtonStyle}" Click="NextButton_Click" Visibility="Collapsed" Margin="0,0,8,0" />

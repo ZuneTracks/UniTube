@@ -2,7 +2,10 @@ using System;
 using System.Globalization;
 using System.Threading.Tasks;
 using Windows.ApplicationModel;
+using Windows.Foundation;
 using Windows.System;
+using Windows.UI.Core;
+using Windows.UI.ViewManagement;
 using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Windows.UI.Xaml.Navigation;
@@ -109,6 +112,36 @@ namespace YouTube.Uwp.Views
             "(function(s){var v=document.querySelector('video');if(!v){return '';}var p=document.getElementById('movie_player');" +
             "try{if(p&&p.seekTo){p.seekTo(s,true);}else{v.currentTime=s;}}catch(x){v.currentTime=s;}return 'ok';})(";
 
+        // "time,duration,ended,paused,captions,muted" where captions is 1 on, 0 off, -1 unavailable.
+        private const string ControlsStateScript =
+            "(function(){var v=document.querySelector('video');if(!v){return 'none';}var b=document.querySelector('.ytp-subtitles-button');" +
+            "var cc=!b||window.getComputedStyle(b).display==='none'?-1:(b.getAttribute('aria-pressed')==='true'?1:0);" +
+            "return [v.currentTime,v.duration,v.ended?1:0,v.paused?1:0,cc,v.muted?1:0].join(',');})()";
+
+        // Clicks one of YouTube's own player buttons; the player chrome is woken first so menus open visibly.
+        private const string ClickPlayerButtonScriptStart =
+            "(function(sel){var p=document.getElementById('movie_player');try{if(p){p.dispatchEvent(new MouseEvent('mousemove',{bubbles:true}));}}catch(x){}" +
+            "var b=document.querySelector(sel);if(!b){return 'missing';}b.click();var v=document.querySelector('video');return v&&v.muted?'muted':'ok';})('";
+
+        private const string ToggleMuteFallbackScript =
+            "(function(){var v=document.querySelector('video');if(!v){return '';}v.muted=!v.muted;return v.muted?'muted':'ok';})()";
+
+        private const string ToggleCaptionsScript =
+            "(function(){var b=document.querySelector('.ytp-subtitles-button');var p=document.getElementById('movie_player');" +
+            "if(b&&window.getComputedStyle(b).display!=='none'){b.click();}else if(p&&p.toggleSubtitles){p.toggleSubtitles();}else{return '-1';}" +
+            "b=document.querySelector('.ytp-subtitles-button');return b?(b.getAttribute('aria-pressed')==='true'?'1':'0'):'-1';})()";
+
+        private const string CaptionsOffSetting = "V2.Player.CaptionsOff";
+        private const int CaptionsEnforceTicks = 20;
+
+        private const string ExitElementFullScreenScript =
+            "(function(){var d=document;var f=d.exitFullscreen||d.webkitExitFullscreen||d.msExitFullscreen;" +
+            "if(f&&(d.fullscreenElement||d.webkitFullscreenElement||d.msFullscreenElement)){f.call(d);}return 'ok';})()";
+
+        private const string MutedGlyph = "\uE74F";
+        private const string VolumeGlyph = "\uE767";
+        private const string FullScreenGlyphText = "\uE740";
+        private const string ExitFullScreenGlyphText = "\uE73F";
         private const string PlayGlyph = "\uE768";
         private const string PauseGlyph = "\uE769";
 
@@ -117,6 +150,11 @@ namespace YouTube.Uwp.Views
         private bool updatingSeek;
         private double? pendingSeek;
         private bool controlsBusy;
+        private bool videoShown;
+        private int ticksSinceShown;
+        private bool captionsTouched;
+        private bool fullScreen;
+        private bool systemFullScreen;
         private string videoId;
         private bool queueMode;
         private bool usingFallback;
@@ -133,7 +171,12 @@ namespace YouTube.Uwp.Views
             InitializeComponent();
             pollTimer.Tick += PollTimer_Tick;
             controlsTimer.Tick += ControlsTimer_Tick;
-            PlayerWebView.SizeChanged += async (s, a) => { if (lastPollKind == "video" && !usingFallback) { await ApplyEmbedLayoutAsync(false); } };
+            PlayerWebView.SizeChanged += async (s, a) =>
+            {
+                // The user may leave full screen with the system controls (e.g. Shift+Win+Enter).
+                if (fullScreen && systemFullScreen && !ApplicationView.GetForCurrentView().IsFullScreenMode) { SetFullScreen(false); }
+                if (videoShown && !usingFallback) { await ApplyEmbedLayoutAsync(false); }
+            };
             PlayerWebView.NavigationStarting += (s, a) => Log("Navigating " + Describe(a.Uri));
             PlayerWebView.DOMContentLoaded += PlayerWebView_DOMContentLoaded;
             PlayerWebView.UnviewableContentIdentified += (s, a) => Log("Unviewable content " + a.MediaType + " " + Describe(a.Uri));
@@ -186,6 +229,7 @@ namespace YouTube.Uwp.Views
             }
 
             NextButton.Visibility = queueMode ? Visibility.Visible : Visibility.Collapsed;
+            Window.Current.CoreWindow.Dispatcher.AcceleratorKeyActivated += Dispatcher_AcceleratorKeyActivated;
             Application.Current.Suspending += App_Suspending;
             try
             {
@@ -204,6 +248,8 @@ namespace YouTube.Uwp.Views
         {
             base.OnNavigatedFrom(e);
             pageActive = false;
+            Window.Current.CoreWindow.Dispatcher.AcceleratorKeyActivated -= Dispatcher_AcceleratorKeyActivated;
+            SetFullScreen(false);
             Application.Current.Suspending -= App_Suspending;
             pollTimer.Stop();
             controlsTimer.Stop();
@@ -221,7 +267,11 @@ namespace YouTube.Uwp.Views
             emptyPolls = 0;
             scriptErrorLogged = false;
             pendingSeek = null;
+            videoShown = false;
+            ticksSinceShown = 0;
+            captionsTouched = false;
             TransportBar.Visibility = Visibility.Collapsed;
+            CaptionsButton.Visibility = Visibility.Collapsed;
             int resume = libraryAvailable ? (int)VideoLibrary.Current.GetResumeSeconds(videoId) : 0;
             StatusText.Text = resume > 0
                 ? Localizer.Format("V2.Resuming", FormatTime(resume))
@@ -237,6 +287,7 @@ namespace YouTube.Uwp.Views
             PlayerWebView.NavigateWithHttpRequestMessage(request);
             // Poll from the start so a load that never completes is still detected as a stall.
             pollTimer.Start();
+            controlsTimer.Start();
         }
 
         private void PlayFallback(string reason)
@@ -307,13 +358,7 @@ namespace YouTube.Uwp.Views
             {
                 lastPollKind = kind;
                 await LogSnapshotAsync("State " + kind + ":");
-                if (kind == "video" && !usingFallback)
-                {
-                    StatusText.Text = string.Empty;
-                    TransportBar.Visibility = Visibility.Visible;
-                    controlsTimer.Start();
-                    await ApplyEmbedLayoutAsync(true);
-                }
+                if (kind == "video" && !usingFallback) { StatusText.Text = string.Empty; }
             }
 
             if (result == "error")
@@ -378,14 +423,33 @@ namespace YouTube.Uwp.Views
                     await PlayerWebView.InvokeScriptAsync("eval", new[] { SeekScriptStart + target.ToString("0.###", CultureInfo.InvariantCulture) + ")" });
                 }
 
-                string[] parts = (await PlayerWebView.InvokeScriptAsync("eval", new[] { PollScript }) ?? string.Empty).Split(',');
+                string[] parts = (await PlayerWebView.InvokeScriptAsync("eval", new[] { ControlsStateScript }) ?? string.Empty).Split(',');
                 double seconds, duration;
-                if (parts.Length != 4
+                if (parts.Length != 6
                     || !double.TryParse(parts[0], NumberStyles.Float, CultureInfo.InvariantCulture, out seconds)
                     || !double.TryParse(parts[1], NumberStyles.Float, CultureInfo.InvariantCulture, out duration)
                     || double.IsNaN(seconds) || double.IsNaN(duration) || double.IsInfinity(duration) || duration <= 0)
                 {
                     return;
+                }
+
+                if (!videoShown)
+                {
+                    videoShown = true;
+                    StatusText.Text = string.Empty;
+                    TransportBar.Visibility = Visibility.Visible;
+                    Task layout = ApplyEmbedLayoutAsync(true);
+                }
+                ticksSinceShown++;
+
+                UpdateCaptionsButton(parts[4]);
+                MuteGlyph.Text = parts[5] == "1" ? MutedGlyph : VolumeGlyph;
+                // YouTube may switch captions on by itself shortly after the video starts; honour the user's choice.
+                if (parts[4] == "1" && !captionsTouched && ticksSinceShown <= CaptionsEnforceTicks && CaptionsOffPreferred)
+                {
+                    captionsTouched = true;
+                    UpdateCaptionsButton(await PlayerWebView.InvokeScriptAsync("eval", new[] { ToggleCaptionsScript }));
+                    Log("Captions turned off (saved preference)");
                 }
 
                 PlayPauseGlyph.Text = parts[3] == "1" ? PlayGlyph : PauseGlyph;
@@ -404,6 +468,105 @@ namespace YouTube.Uwp.Views
             {
                 updatingSeek = false;
                 controlsBusy = false;
+            }
+        }
+
+        private async void MuteButton_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                string state = await PlayerWebView.InvokeScriptAsync("eval", new[] { ClickPlayerButtonScriptStart + ".ytp-mute-button')" });
+                if (state == "missing") { state = await PlayerWebView.InvokeScriptAsync("eval", new[] { ToggleMuteFallbackScript }); }
+                MuteGlyph.Text = state == "muted" ? MutedGlyph : VolumeGlyph;
+            }
+            catch (Exception exception)
+            {
+                Log("Mute toggle failed: " + exception.Message);
+            }
+        }
+
+        private async void PlayerSettingsButton_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                string state = await PlayerWebView.InvokeScriptAsync("eval", new[] { ClickPlayerButtonScriptStart + ".ytp-settings-button')" });
+                if (state == "missing") { Log("YouTube settings button not found"); }
+            }
+            catch (Exception exception)
+            {
+                Log("Settings button failed: " + exception.Message);
+            }
+        }
+
+        private void FullScreenButton_Click(object sender, RoutedEventArgs e)
+        {
+            SetFullScreen(!fullScreen);
+        }
+
+        // YouTube's own full-screen button only fills the WebView; mirror it with app full screen.
+        private void PlayerWebView_ContainsFullScreenElementChanged(WebView sender, object args)
+        {
+            SetFullScreen(sender.ContainsFullScreenElement);
+        }
+
+        private void SetFullScreen(bool on)
+        {
+            ApplicationView view = ApplicationView.GetForCurrentView();
+            if (on && !fullScreen)
+            {
+                systemFullScreen = view.TryEnterFullScreenMode();
+            }
+            else if (!on && fullScreen)
+            {
+                if (view.IsFullScreenMode) { view.ExitFullScreenMode(); }
+                systemFullScreen = false;
+                if (PlayerWebView.ContainsFullScreenElement)
+                {
+                    IAsyncOperation<string> exit = PlayerWebView.InvokeScriptAsync("eval", new[] { ExitElementFullScreenScript });
+                }
+            }
+            fullScreen = on;
+            Visibility chrome = on ? Visibility.Collapsed : Visibility.Visible;
+            HeaderBar.Visibility = chrome;
+            AccentBar.Visibility = chrome;
+            StatusText.Visibility = chrome;
+            FooterBar.Visibility = chrome;
+            FullScreenGlyph.Text = on ? ExitFullScreenGlyphText : FullScreenGlyphText;
+        }
+
+        private void Dispatcher_AcceleratorKeyActivated(CoreDispatcher sender, AcceleratorKeyEventArgs args)
+        {
+            if (fullScreen && args.EventType == CoreAcceleratorKeyEventType.KeyDown && args.VirtualKey == VirtualKey.Escape)
+            {
+                args.Handled = true;
+                SetFullScreen(false);
+            }
+        }
+
+        private static bool CaptionsOffPreferred
+        {
+            get { return Windows.Storage.ApplicationData.Current.LocalSettings.Values[CaptionsOffSetting] as bool? == true; }
+            set { Windows.Storage.ApplicationData.Current.LocalSettings.Values[CaptionsOffSetting] = value; }
+        }
+
+        private void UpdateCaptionsButton(string state)
+        {
+            CaptionsButton.Visibility = state == "1" || state == "0" ? Visibility.Visible : Visibility.Collapsed;
+            CaptionsGlyph.Opacity = state == "1" ? 1.0 : 0.4;
+        }
+
+        private async void CaptionsButton_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                string state = await PlayerWebView.InvokeScriptAsync("eval", new[] { ToggleCaptionsScript });
+                captionsTouched = true;
+                UpdateCaptionsButton(state);
+                if (state == "1" || state == "0") { CaptionsOffPreferred = state == "0"; }
+            }
+            catch (Exception exception)
+            {
+                Log("Captions toggle failed: " + exception.Message);
             }
         }
 
