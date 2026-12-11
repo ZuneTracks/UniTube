@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.0.2.0 - Player probe
+
+- When the embedded player stays blank, the diagnostics log now records
+  YouTube's own script errors, missing browser features and the result of
+  re-running the embed start-up. If that brings the video up, the embed is kept.
+- Leaving the player page no longer loads the mobile site in the background.
+
 ## v2.0.1.0 - Player diagnostics
 
 - The embedded player now writes navigation events, page snapshots and page
