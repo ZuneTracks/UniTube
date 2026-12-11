@@ -1034,4 +1034,13 @@
   <data name="V2FullScreenButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ୍</value>
   </data>
+  <data name="V2.PlayerSpeed" xml:space="preserve">
+    <value>ସ୍ପିଡ୍</value>
+  </data>
+  <data name="V2.PlayerQuality" xml:space="preserve">
+    <value>ଗୁଣବତ୍ତା</value>
+  </data>
+  <data name="V2.PlayerQualityAuto" xml:space="preserve">
+    <value>ସ୍ୱଚାଳିତ</value>
+  </data>
 </root>

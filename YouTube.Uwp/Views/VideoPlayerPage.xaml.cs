@@ -2,6 +2,7 @@ using System;
 using System.Globalization;
 using System.Threading.Tasks;
 using Windows.ApplicationModel;
+using Windows.Data.Json;
 using Windows.Foundation;
 using Windows.System;
 using Windows.UI.Core;
@@ -114,22 +115,37 @@ namespace YouTube.Uwp.Views
 
         // "time,duration,ended,paused,captions,muted" where captions is 1 on, 0 off, -1 unavailable.
         private const string ControlsStateScript =
-            "(function(){var v=document.querySelector('video');if(!v){return 'none';}var b=document.querySelector('.ytp-subtitles-button');" +
-            "var cc=!b||window.getComputedStyle(b).display==='none'?-1:(b.getAttribute('aria-pressed')==='true'?1:0);" +
-            "return [v.currentTime,v.duration,v.ended?1:0,v.paused?1:0,cc,v.muted?1:0].join(',');})()";
+            "(function(){var v=document.querySelector('video');if(!v){return 'none';}var p=document.getElementById('movie_player');var cc=-1;" +
+            "try{if(p&&p.getOption){var r=p.getPlayerResponse?p.getPlayerResponse():null;var c=r&&r.captions&&r.captions.playerCaptionsTracklistRenderer;" +
+            "if(!r||(c&&c.captionTracks&&c.captionTracks.length)){var tr=null;try{tr=p.getOption('captions','track');}catch(x){}cc=tr&&tr.languageCode?1:0;}}}catch(x){}" +
+            "return [v.currentTime,v.duration,v.ended?1:0,v.paused?1:0,cc,(p&&p.isMuted?p.isMuted():v.muted)?1:0].join(',');})()";
 
-        // Clicks one of YouTube's own player buttons; the player chrome is woken first so menus open visibly.
-        private const string ClickPlayerButtonScriptStart =
-            "(function(sel){var p=document.getElementById('movie_player');try{if(p){p.dispatchEvent(new MouseEvent('mousemove',{bubbles:true}));}}catch(x){}" +
-            "var b=document.querySelector(sel);if(!b){return 'missing';}b.click();var v=document.querySelector('video');return v&&v.muted?'muted':'ok';})('";
-
-        private const string ToggleMuteFallbackScript =
-            "(function(){var v=document.querySelector('video');if(!v){return '';}v.muted=!v.muted;return v.muted?'muted':'ok';})()";
+        private const string ToggleMuteScript =
+            "(function(){var v=document.querySelector('video');var p=document.getElementById('movie_player');if(!v){return '';}" +
+            "try{if(p.isMuted()){p.unMute();return 'ok';}p.mute();return 'muted';}catch(x){v.muted=!v.muted;return v.muted?'muted':'ok';}})()";
 
         private const string ToggleCaptionsScript =
-            "(function(){var b=document.querySelector('.ytp-subtitles-button');var p=document.getElementById('movie_player');" +
-            "if(b&&window.getComputedStyle(b).display!=='none'){b.click();}else if(p&&p.toggleSubtitles){p.toggleSubtitles();}else{return '-1';}" +
-            "b=document.querySelector('.ytp-subtitles-button');return b?(b.getAttribute('aria-pressed')==='true'?'1':'0'):'-1';})()";
+            "(function(){var p=document.getElementById('movie_player');if(!p||!p.getOption){return '-1';}var on=false;" +
+            "try{var tr=p.getOption('captions','track');on=!!(tr&&tr.languageCode);}catch(x){}" +
+            "try{if(on){if(p.unloadModule){p.unloadModule('captions');}else{p.toggleSubtitles();}return '0';}" +
+            "if(p.loadModule){p.loadModule('captions');}else{p.toggleSubtitles();}" +
+            "setTimeout(function(){try{var t=p.getOption('captions','track');if(!t||!t.languageCode){var l=p.getOption('captions','tracklist');" +
+            "if(l&&l.length){p.setOption('captions','track',l[0]);}}}catch(x){}},800);return '1';}catch(x){return on?'1':'0';}})()";
+
+        // JSON describing the current and available playback speeds and qualities.
+        private const string PlayerSettingsInfoScript =
+            "(function(){var p=document.getElementById('movie_player');var o={};if(!p){return '{}';}" +
+            "try{o.rate=p.getPlaybackRate();o.rates=p.getAvailablePlaybackRates();}catch(x){}" +
+            "try{o.q=p.getPlaybackQuality();o.qs=p.getAvailableQualityLevels();}catch(x){}return JSON.stringify(o);})()";
+
+        private const string SetRateScriptStart =
+            "(function(r){var p=document.getElementById('movie_player');try{p.setPlaybackRate(r);}" +
+            "catch(x){var v=document.querySelector('video');if(v){v.playbackRate=r;}}return 'ok';})(";
+
+        private const string SetQualityScriptStart =
+            "(function(q){var p=document.getElementById('movie_player');if(!p){return '';}" +
+            "try{if(p.setPlaybackQualityRange){p.setPlaybackQualityRange(q,q);}}catch(x){}" +
+            "try{if(p.setPlaybackQuality){p.setPlaybackQuality(q);}}catch(x){}return 'ok';})('";
 
         private const string CaptionsOffSetting = "V2.Player.CaptionsOff";
         private const int CaptionsEnforceTicks = 20;
@@ -154,6 +170,7 @@ namespace YouTube.Uwp.Views
         private int ticksSinceShown;
         private bool captionsTouched;
         private bool fullScreen;
+        private string chosenQuality;
         private bool systemFullScreen;
         private string videoId;
         private bool queueMode;
@@ -270,6 +287,7 @@ namespace YouTube.Uwp.Views
             videoShown = false;
             ticksSinceShown = 0;
             captionsTouched = false;
+            chosenQuality = null;
             TransportBar.Visibility = Visibility.Collapsed;
             CaptionsButton.Visibility = Visibility.Collapsed;
             int resume = libraryAvailable ? (int)VideoLibrary.Current.GetResumeSeconds(videoId) : 0;
@@ -278,7 +296,7 @@ namespace YouTube.Uwp.Views
                 : Localizer.Get("Player.Loading");
 
             Uri embed = new Uri("https://www.youtube.com/embed/" + Uri.EscapeDataString(videoId)
-                + "?autoplay=1&playsinline=1&rel=0" + (resume > 0 ? "&start=" + resume.ToString(CultureInfo.InvariantCulture) : string.Empty));
+                + "?autoplay=1&playsinline=1&rel=0&controls=0&iv_load_policy=3" + (resume > 0 ? "&start=" + resume.ToString(CultureInfo.InvariantCulture) : string.Empty));
             HttpRequestMessage request = new HttpRequestMessage(HttpMethod.Get, embed);
             // YouTube requires embedded-player clients to identify themselves; for apps this is https://<app id>.
             request.Headers.Referer = new Uri("https://" + Package.Current.Id.Name.ToLowerInvariant());
@@ -475,8 +493,7 @@ namespace YouTube.Uwp.Views
         {
             try
             {
-                string state = await PlayerWebView.InvokeScriptAsync("eval", new[] { ClickPlayerButtonScriptStart + ".ytp-mute-button')" });
-                if (state == "missing") { state = await PlayerWebView.InvokeScriptAsync("eval", new[] { ToggleMuteFallbackScript }); }
+                string state = await PlayerWebView.InvokeScriptAsync("eval", new[] { ToggleMuteScript });
                 MuteGlyph.Text = state == "muted" ? MutedGlyph : VolumeGlyph;
             }
             catch (Exception exception)
@@ -485,17 +502,96 @@ namespace YouTube.Uwp.Views
             }
         }
 
+        // YouTube's own controls are turned off (controls=0), so speed and quality are offered in a native menu.
         private async void PlayerSettingsButton_Click(object sender, RoutedEventArgs e)
         {
+            JsonObject info;
             try
             {
-                string state = await PlayerWebView.InvokeScriptAsync("eval", new[] { ClickPlayerButtonScriptStart + ".ytp-settings-button')" });
-                if (state == "missing") { Log("YouTube settings button not found"); }
+                string json = await PlayerWebView.InvokeScriptAsync("eval", new[] { PlayerSettingsInfoScript });
+                if (!JsonObject.TryParse(json ?? string.Empty, out info)) { info = new JsonObject(); }
+                Log("Settings: " + json);
             }
             catch (Exception exception)
             {
-                Log("Settings button failed: " + exception.Message);
+                Log("Settings info failed: " + exception.Message);
+                return;
             }
+
+            MenuFlyout flyout = new MenuFlyout();
+
+            JsonArray rates = info.GetNamedArray("rates", null);
+            if (rates != null && rates.Count > 1)
+            {
+                double current = info.GetNamedNumber("rate", 1);
+                MenuFlyoutSubItem speed = new MenuFlyoutSubItem { Text = Localizer.Get("V2.PlayerSpeed") };
+                foreach (IJsonValue value in rates)
+                {
+                    if (value.ValueType != JsonValueType.Number) { continue; }
+                    double rate = value.GetNumber();
+                    ToggleMenuFlyoutItem item = new ToggleMenuFlyoutItem
+                    {
+                        Text = rate.ToString("0.##", CultureInfo.CurrentCulture) + "×",
+                        IsChecked = Math.Abs(rate - current) < 0.001
+                    };
+                    item.Click += async (s, a) => await RunPlayerScriptAsync(SetRateScriptStart + rate.ToString("0.###", CultureInfo.InvariantCulture) + ")");
+                    speed.Items.Add(item);
+                }
+                flyout.Items.Add(speed);
+            }
+
+            JsonArray qualities = info.GetNamedArray("qs", null);
+            if (qualities != null && qualities.Count > 1)
+            {
+                MenuFlyoutSubItem quality = new MenuFlyoutSubItem { Text = Localizer.Get("V2.PlayerQuality") };
+                foreach (IJsonValue value in qualities)
+                {
+                    if (value.ValueType != JsonValueType.String) { continue; }
+                    string level = value.GetString();
+                    string label = QualityLabel(level);
+                    if (label == null) { continue; }
+                    ToggleMenuFlyoutItem item = new ToggleMenuFlyoutItem
+                    {
+                        Text = label,
+                        IsChecked = level == (chosenQuality ?? "auto")
+                    };
+                    item.Click += async (s, a) =>
+                    {
+                        chosenQuality = level == "auto" ? null : level;
+                        await RunPlayerScriptAsync(SetQualityScriptStart + level + "')");
+                    };
+                    quality.Items.Add(item);
+                }
+                flyout.Items.Add(quality);
+            }
+
+            if (flyout.Items.Count == 0) { return; }
+            flyout.ShowAt((FrameworkElement)sender);
+        }
+
+        private static string QualityLabel(string level)
+        {
+            switch (level)
+            {
+                case "auto": return Localizer.Get("V2.PlayerQualityAuto");
+                case "highres": return "4320p";
+                case "hd2880": return "2880p";
+                case "hd2160": return "2160p";
+                case "hd1440": return "1440p";
+                case "hd1080": return "1080p";
+                case "hd720": return "720p";
+                case "large": return "480p";
+                case "medium": return "360p";
+                case "small": return "240p";
+                case "tiny": return "144p";
+                default: return null;
+            }
+        }
+
+        private async Task RunPlayerScriptAsync(string script)
+        {
+            try { await PlayerWebView.InvokeScriptAsync("eval", new[] { script }); }
+            catch (Exception exception) { Log("Player script failed: " + exception.Message); }
         }
 
         private void FullScreenButton_Click(object sender, RoutedEventArgs e)

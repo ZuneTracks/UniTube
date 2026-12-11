@@ -1029,4 +1029,13 @@
   <data name="V2FullScreenButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Tam ekran</value>
   </data>
+  <data name="V2.PlayerSpeed" xml:space="preserve">
+    <value>Sürət</value>
+  </data>
+  <data name="V2.PlayerQuality" xml:space="preserve">
+    <value>Keyfiyyət</value>
+  </data>
+  <data name="V2.PlayerQualityAuto" xml:space="preserve">
+    <value>Avtomatik</value>
+  </data>
 </root>

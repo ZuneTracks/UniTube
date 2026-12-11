@@ -1029,4 +1029,13 @@
   <data name="V2FullScreenButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>全画面表示</value>
   </data>
+  <data name="V2.PlayerSpeed" xml:space="preserve">
+    <value>再生速度</value>
+  </data>
+  <data name="V2.PlayerQuality" xml:space="preserve">
+    <value>画質</value>
+  </data>
+  <data name="V2.PlayerQualityAuto" xml:space="preserve">
+    <value>自動</value>
+  </data>
 </root>

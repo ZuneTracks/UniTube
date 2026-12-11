@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.7.0 - Our own player controls only
+
+- YouTube's own buttons are no longer shown over the video; the app's control
+  bar is the only set of controls.
+- The captions button now appears for videos that have captions and works
+  through the player directly.
+- The settings button opens the app's own menu with playback speed and
+  quality.
+
 ## v2.0.6.0 - Player buttons
 
 - The control bar now appears as soon as the video starts, instead of after a

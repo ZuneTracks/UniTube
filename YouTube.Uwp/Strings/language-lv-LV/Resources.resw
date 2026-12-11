@@ -1029,4 +1029,13 @@
   <data name="V2FullScreenButton.[using:Windows.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
     <value>Pilnekrāns</value>
   </data>
+  <data name="V2.PlayerSpeed" xml:space="preserve">
+    <value>Ātrums</value>
+  </data>
+  <data name="V2.PlayerQuality" xml:space="preserve">
+    <value>Kvalitāte</value>
+  </data>
+  <data name="V2.PlayerQualityAuto" xml:space="preserve">
+    <value>Automātiski</value>
+  </data>
 </root>
