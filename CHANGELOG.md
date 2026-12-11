@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.0.9.0 - Player corner cleanup
+
+- Captions on/off through the app's CC button is confirmed working.
+- Hid a leftover YouTube play button that showed as a small white triangle in
+  the top-left corner of the video.
+
 ## v2.0.8.0 - Captions fix attempt
 
 - The captions button tries more of the player's caption controls and picks a
