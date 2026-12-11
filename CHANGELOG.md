@@ -1,15 +1,19 @@
 # Changelog
 
+## v2.0.3.0 - Embedded player fix
+
+- Fixed the blank embedded player in the Windows WebView (EdgeHTML): the app
+  now supplies `queueMicrotask`, `ResizeObserver`, `TextEncoder`/`TextDecoder`
+  and `requestIdleCallback` stand-ins and starts YouTube's embed once its script
+  has loaded, so the player and its controls are built.
+- The "Resuming at…" message clears once the video starts playing.
+
 ## v2.0.2.0 - Player probe
 
 - When the embedded player stays blank, the diagnostics log now records
   YouTube's own script errors, missing browser features and the result of
   re-running the embed start-up. If that brings the video up, the embed is kept.
 - Leaving the player page no longer loads the mobile site in the background.
-- Fixed the blank embedded player in the Windows WebView (EdgeHTML): the app
-  now supplies `queueMicrotask`, `ResizeObserver`, `TextEncoder`/`TextDecoder`
-  and `requestIdleCallback` stand-ins and starts YouTube's embed once its script
-  has loaded, so the player and its controls are built.
 
 ## v2.0.1.0 - Player diagnostics
 
