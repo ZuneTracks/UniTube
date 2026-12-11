@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>특별한 감사</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>동영상</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>채널</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>재생목록</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>오늘</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>이번 주</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>이번 달</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>올해</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4분 미만</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4~20분</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20분 초과</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>실시간 스트리밍 중</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>예정됨</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>관련성</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>업로드 날짜</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>조회수</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>평점</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>작업에 실패했습니다(오류 {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>로컬 라이브러리를 아직 로드하는 중입니다. 잠시 후 다시 시도하세요.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>로컬 라이브러리 파일이 손상되었습니다. 다시 시작하려면 로컬 라이브러리를 지우세요.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube에서 재생목록 변경을 거부했습니다. 설정에서 로그아웃한 다음 다시 로그인하여 재생목록 권한을 부여하세요.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>재생목록 제목을 입력하세요.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>재생목록을 만들었습니다. 동영상을 추가하는 중...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>{0}에 저장했습니다.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>이 동영상은 이미 {0}에 저장되어 있습니다.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>나중에 보기 {0}개, 대기열 {1}개.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>동영상 {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>이 기기에서 저장된 모든 동영상, 대기열 및 이어보기 위치를 제거할까요?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>제거</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>저장됨에서 제거</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>나중에 보기에 저장</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>대기열에 추가했습니다.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>{0}부터 이어서 재생합니다.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>채널</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>재생목록</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>구독</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>구독 채널의 최근 업로드입니다. API 할당량을 절약하기 위해 한 번에 10개 채널씩 로드합니다. 더 많은 채널을 포함하려면 더 로드하세요.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>재생목록</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>로드 중...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>표시할 항목이 없습니다.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>동영상 {0}개</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>{0}부터 이어서 재생하는 중...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>이 동영상에서는 내장 플레이어를 사용할 수 없습니다. YouTube 모바일 사이트로 전환했습니다.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>대기열 재생이 끝났습니다.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>로컬 라이브러리</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>구독 피드</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>콘텐츠 유형</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>업로드 날짜</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>동영상 길이</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>실시간 상태</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>정렬 기준</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>더 로드</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>대기열에 추가</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>재생목록에 저장</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>나중에 보기에 저장</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>재생에는 YouTube 공식 플레이어를 사용하며, 필요하면 모바일 사이트로 대체합니다. 미디어 URL을 추출하거나 다운로드하지 않습니다.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>라이브러리</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>나중에 보기, 대기열 및 이어보기 위치는 이 기기에만 저장됩니다.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>나중에 보기</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>재생 대기열</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>제거</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>위로 이동</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>대기열 재생</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>로컬 라이브러리 지우기</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>재생목록에 저장</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube 재생목록을 변경하려면 재생목록 쓰기 권한으로 다시 로그인해야 합니다.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>새 재생목록 제목</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>비공개 재생목록 만들고 저장</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>정보</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>동영상</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>재생목록</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>다음</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>모바일 사이트</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0은 재생목록을 만들고 동영상을 추가하며 프로필을 읽고 업로드할 수 있도록 YouTube 계정 관리 액세스 권한을 요청합니다. 이전 버전으로 로그인한 경우 재생목록에 저장하기 전에 로그아웃했다가 다시 로그인하세요.</value>
+  </data>
 </root>

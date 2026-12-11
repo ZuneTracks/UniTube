@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>تشکر ویژه</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>ویدیوها</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>کانال‌ها</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>لیست‌های پخش</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>همه</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>امروز</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>این هفته</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>این ماه</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>امسال</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>کمتر از ۴ دقیقه</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>۴ تا ۲۰ دقیقه</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>بیش از ۲۰ دقیقه</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>اکنون زنده</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>به‌زودی</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>ارتباط</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>تاریخ آپلود</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>تعداد بازدید</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>امتیاز</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>عملیات ناموفق بود (خطای {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>کتابخانه محلی هنوز در حال بارگیری است. لحظاتی بعد دوباره امتحان کنید.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>فایل کتابخانه محلی آسیب دیده است. برای شروع دوباره، کتابخانه محلی را پاک کنید.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube تغییر لیست پخش را رد کرد. در تنظیمات از سیستم خارج شوید، سپس دوباره وارد شوید تا مجوز لیست پخش را اعطا کنید.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>عنوان لیست پخش را وارد کنید.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>لیست پخش ایجاد شد. در حال افزودن ویدیو...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>در {0} ذخیره شد.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>این ویدیو قبلاً در {0} ذخیره شده بود.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} ذخیره‌شده برای بعد، {1} در صف.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>ویدیو {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>همه ویدیوهای ذخیره‌شده، صف و موقعیت‌های ادامه پخش از این دستگاه حذف شوند؟</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>لغو</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>حذف از ذخیره‌شده‌ها</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>ذخیره برای بعد</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>به صف اضافه شد.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>پخش از {0} ادامه می‌یابد.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>کانال</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>لیست پخش</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>اشتراک‌ها</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>آپلودهای اخیر از اشتراک‌های شما که برای صرفه‌جویی در سهمیه API هر بار ۱۰ کانال بارگیری می‌شوند. برای افزودن کانال‌های بیشتر، موارد بیشتری بارگیری کنید.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>لیست پخش</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>در حال بارگیری...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>چیزی برای نمایش وجود ندارد.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} ویدیو</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>در حال ادامه از {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>پخش‌کننده جاسازی‌شده برای این ویدیو در دسترس نیست. به سایت موبایل YouTube تغییر داده شد.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>صف به پایان رسید.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>کتابخانه محلی</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>فید اشتراک‌ها</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>نوع محتوا</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>تاریخ آپلود</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>مدت ویدیو</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>وضعیت پخش زنده</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>ترتیب مرتب‌سازی</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>بارگیری بیشتر</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>افزودن به صف</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>ذخیره در لیست پخش</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>ذخیره برای بعد</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>پخش از پخش‌کننده رسمی YouTube استفاده می‌کند و در صورت نیاز از سایت موبایل. هیچ URL رسانه‌ای استخراج یا دانلود نمی‌شود.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>کتابخانه</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>موارد ذخیره‌شده برای بعد، صف و موقعیت‌های ادامه پخش فقط در این دستگاه ذخیره می‌شوند.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>ذخیره‌شده برای بعد</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>صف پخش</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>انتقال به بالا</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>پخش صف</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>پاک کردن کتابخانه محلی</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>ذخیره در لیست پخش</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>تغییر لیست‌های پخش YouTube نیاز به ورود مجدد با مجوز نوشتن در لیست پخش دارد.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>عنوان لیست پخش جدید</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>ایجاد لیست پخش خصوصی و ذخیره</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>درباره</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>ویدیوها</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>لیست‌های پخش</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>بعدی</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>سایت موبایل</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 برای ایجاد لیست‌های پخش و افزودن ویدیو به آن‌ها، و همچنین خواندن نمایه شما و آپلود، درخواست دسترسی مدیریت حساب YouTube می‌کند. اگر با نسخه قبلی وارد شده‌اید، پیش از ذخیره در لیست‌های پخش، از سیستم خارج شوید و دوباره وارد شوید.</value>
+  </data>
 </root>

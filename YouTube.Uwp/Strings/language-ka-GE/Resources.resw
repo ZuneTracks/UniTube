@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>განსაკუთრებული მადლობა</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>ვიდეოები</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>არხები</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>დასაკრავი სიები</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>ნებისმიერი</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>დღეს</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>ამ კვირაში</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>ამ თვეში</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>ამ წელს</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 წუთზე ნაკლები</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4-დან 20 წუთამდე</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 წუთზე მეტი</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>ახლა პირდაპირ ეთერში</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>მომავალი</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>შესაბამისობა</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>ატვირთვის თარიღი</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>ნახვების რაოდენობა</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>რეიტინგი</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>ოპერაცია ვერ შესრულდა (შეცდომა {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>ლოკალური ბიბლიოთეკა ჯერ კიდევ იტვირთება. სცადეთ ცოტა ხანში.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>ლოკალური ბიბლიოთეკის ფაილი დაზიანებულია. თავიდან დასაწყებად გაასუფთავეთ ლოკალური ბიბლიოთეკა.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube-მა უარყო დასაკრავი სიის ცვლილება. გამოდით პარამეტრებში, შემდეგ ხელახლა შედით დასაკრავი სიის ნებართვის მისაცემად.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>შეიყვანეთ დასაკრავი სიის სათაური.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>დასაკრავი სია შეიქმნა. ვიდეო ემატება...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>შენახულია: {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>ეს ვიდეო უკვე შენახულია: {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>მოგვიანებით სანახავად შენახულია {0}, რიგშია {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>ვიდეო {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>წაიშალოს ამ მოწყობილობიდან ყველა შენახული ვიდეო, რიგი და გაგრძელების პოზიციები?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>წაშლა</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>გაუქმება</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>შენახულებიდან წაშლა</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>შენახვა მოგვიანებით</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>დაემატა რიგს.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>დაკვრა გაგრძელდება {0}-დან.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>არხი</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>დასაკრავი სია</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>გამოწერები</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>ბოლო ატვირთვები თქვენი გამოწერებიდან, იტვირთება ერთდროულად 10 არხი API კვოტის დასაზოგად. ჩატვირთეთ მეტი, რომ მეტი არხი ჩაირთოს.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>დასაკრავი სია</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>იტვირთება...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>საჩვენებელი არაფერია.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} ვიდეო</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>გრძელდება {0}-დან...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>ჩაშენებული დამკვრელი ამ ვიდეოსთვის მიუწვდომელია. გადაირთო YouTube-ის მობილურ საიტზე.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>რიგი დასრულდა.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ლოკალური ბიბლიოთეკა</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>გამოწერების ლენტი</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>კონტენტის ტიპი</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>ატვირთვის თარიღი</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>ვიდეოს ხანგრძლივობა</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>პირდაპირი ეთერის სტატუსი</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>დალაგების წესი</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>მეტის ჩატვირთვა</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>რიგში დამატება</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>დასაკრავ სიაში შენახვა</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>შენახვა მოგვიანებით</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>დაკვრისთვის გამოიყენება YouTube-ის ოფიციალური დამკვრელი, სარეზერვოდ კი მობილური საიტი. მედია URL-ები არ ამოიღება და არ ჩამოიტვირთება.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>ბიბლიოთეკა</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>მოგვიანებით სანახავად შენახული ვიდეოები, რიგი და გაგრძელების პოზიციები ინახება მხოლოდ ამ მოწყობილობაზე.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>შენახული მოგვიანებით</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>დაკვრის რიგი</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>წაშლა</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ზემოთ გადატანა</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>რიგის დაკვრა</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ლოკალური ბიბლიოთეკის გასუფთავება</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>დასაკრავ სიაში შენახვა</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube-ის დასაკრავი სიების შესაცვლელად საჭიროა ხელახლა შესვლა დასაკრავ სიებში ჩაწერის ნებართვით.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>ახალი დასაკრავი სიის სათაური</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>პირადი დასაკრავი სიის შექმნა და შენახვა</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>შესახებ</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>ვიდეოები</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>დასაკრავი სიები</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>შემდეგი</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>მობილური საიტი</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 ითხოვს YouTube ანგარიშის მართვის წვდომას, რათა შეძლოს დასაკრავი სიების შექმნა და მათში ვიდეოების დამატება, ასევე თქვენი პროფილის წაკითხვა და ატვირთვა. თუ ადრინდელი ვერსიით შეხვედით, დასაკრავ სიებში შენახვამდე გამოდით და ხელახლა შედით.</value>
+  </data>
 </root>

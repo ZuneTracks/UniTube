@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Spesiale dank</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Video&apos;s</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanale</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Snitlyste</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Enige</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Vandag</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Hierdie week</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Hierdie maand</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Hierdie jaar</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Korter as 4 minute</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 tot 20 minute</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Langer as 20 minute</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Nou regstreeks</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Komende</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Relevansie</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Oplaaidatum</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Aantal kyke</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Gradering</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Die bewerking het misluk (fout {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Die plaaslike biblioteek laai nog. Probeer oor &apos;n oomblik weer.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Die plaaslike biblioteeklêer is beskadig. Maak die plaaslike biblioteek skoon om weer te begin.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube het die snitlysverandering verwerp. Teken uit in Instellings en meld dan weer aan om snitlystoestemming te verleen.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Voer &apos;n snitlystitel in.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Snitlys geskep. Voeg tans die video by...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Gestoor in {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Hierdie video is reeds in {0} gestoor.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} vir later gestoor, {1} in die waglys.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Verwyder alle gestoorde video&apos;s, die waglys en hervatposisies van hierdie toestel?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Verwyder</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Kanselleer</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>VERWYDER UIT GESTOORDE</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>STOOR VIR LATER</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>By die waglys gevoeg.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Terugspeel sal by {0} hervat.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANAAL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>SNITLYS</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>intekeninge</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Onlangse oplaaisels van jou intekeninge, 10 kanale op &apos;n slag gelaai om API-kwota te bespaar. Laai meer om meer kanale in te sluit.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>snitlys</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Laai tans...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Niks om te wys nie.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} video&apos;s</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Hervat tans by {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Die ingebedde speler is nie vir hierdie video beskikbaar nie. Oorgeskakel na die YouTube-mobielwerf.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Die waglys is klaar.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>PLAASLIKE BIBLIOTEEK</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>INTEKENINGSTROOM</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Inhoudtipe</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Oplaaidatum</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Videoduur</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Regstreekse status</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Sorteervolgorde</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>LAAI MEER</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>VOEG BY WAGLYS</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>STOOR IN SNITLYS</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>STOOR VIR LATER</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Terugspeel gebruik YouTube se amptelike speler, met die mobielwerf as rugsteun. Geen media-URL&apos;s word onttrek of afgelaai nie.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>biblioteek</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Vir later gestoor, waglys en hervatposisies word slegs op hierdie toestel gestoor.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>vir later gestoor</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>terugspeelwaglys</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>VERWYDER</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>SKUIF OP</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>SPEEL WAGLYS</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>MAAK PLAASLIKE BIBLIOTEEK SKOON</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>stoor in snitlys</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Veranderinge aan YouTube-snitlyste vereis dat jy weer aanmeld met toestemming om snitlyste te skryf.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Nuwe snitlystitel</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>SKEP PRIVAAT SNITLYS EN STOOR</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>oor</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>video&apos;s</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>snitlyste</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>VOLGENDE</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBIELWERF</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 vra toegang tot YouTube-rekeningbestuur sodat dit snitlyste kan skep en video&apos;s daarby kan voeg, asook jou profiel kan lees en kan oplaai. As jy met &apos;n vroeër weergawe aangemeld het, teken uit en meld weer aan voordat jy in snitlyste stoor.</value>
+  </data>
 </root>

@@ -30,11 +30,21 @@ namespace YouTube.Uwp
         private string uploadsPlaylistId;
         private string profileLoadStage;
         private string selectedRegionCode;
+        private string searchNextPage;
+        private string activeQuery;
+        private VideoSearchOptions activeSearch;
+        private bool searchBusy;
 
         public MainPage()
         {
             InitializeComponent();
             Results = new ObservableCollection<VideoSummary>();
+            TrendingResults = new ObservableCollection<VideoSummary>();
+            SetFilterOptions(SearchTypeBox, "video", "channel", "playlist");
+            SetFilterOptions(SearchDateBox, "any", "today", "week", "month", "year");
+            SetFilterOptions(SearchDurationBox, "any", "short", "medium", "long");
+            SetFilterOptions(SearchEventBox, "any", "live", "upcoming");
+            SetFilterOptions(SearchOrderBox, "relevance", "date", "viewCount", "rating");
             Categories = new ObservableCollection<VideoCategory>();
             Regions = new ObservableCollection<RegionOption>
             {
@@ -57,6 +67,7 @@ namespace YouTube.Uwp
         }
 
         public ObservableCollection<VideoSummary> Results { get; private set; }
+        public ObservableCollection<VideoSummary> TrendingResults { get; private set; }
 
         public ObservableCollection<VideoCategory> Categories { get; private set; }
 
@@ -89,11 +100,63 @@ namespace YouTube.Uwp
 
         private async void SearchButton_Click(object sender, RoutedEventArgs e)
         {
+            if (searchBusy) { return; }
+            activeQuery = SearchBox.Text;
+            DateTimeOffset now = DateTimeOffset.UtcNow;
+            string date = FilterValue(SearchDateBox);
+            activeSearch = new VideoSearchOptions
+            {
+                ContentType = FilterValue(SearchTypeBox),
+                Duration = FilterValue(SearchDurationBox),
+                EventType = FilterValue(SearchEventBox),
+                Order = FilterValue(SearchOrderBox),
+                PublishedAfter = date == "today" ? now.AddDays(-1)
+                    : date == "week" ? now.AddDays(-7) : date == "month" ? now.AddMonths(-1)
+                    : date == "year" ? now.AddYears(-1) : (DateTimeOffset?)null
+            };
+            searchNextPage = null;
+            Results.Clear();
+            await SearchAsync();
+        }
+
+        private static void SetFilterOptions(ComboBox box, params string[] values)
+        {
+            foreach (string value in values)
+            {
+                box.Items.Add(new ComboBoxItem { Tag = value, Content = Localizer.Get("V2.Filter." + value) });
+            }
+            box.SelectedIndex = 0;
+        }
+
+        private static string FilterValue(ComboBox box)
+        {
+            return (string)((ComboBoxItem)box.SelectedItem).Tag;
+        }
+
+        private void SearchType_Changed(object sender, SelectionChangedEventArgs e)
+        {
+            if (SearchDurationBox == null || SearchTypeBox.SelectedItem == null) { return; }
+            bool video = FilterValue(SearchTypeBox) == "video";
+            SearchDurationBox.IsEnabled = video;
+            SearchEventBox.IsEnabled = video;
+        }
+
+        private async void SearchMore_Click(object sender, RoutedEventArgs e)
+        {
+            if (!searchBusy && !string.IsNullOrEmpty(searchNextPage)) { await SearchAsync(); }
+        }
+
+        private async Task SearchAsync()
+        {
+            searchBusy = true;
+            SearchButton.IsEnabled = false;
+            SearchMoreButton.IsEnabled = false;
             try
             {
                 PublicStatusText.Text = Localizer.Get("Search.Loading");
-                DataPage<VideoSummary> page = await client.SearchVideosAsync(SearchBox.Text, null, 25);
-                ReplaceResults(page);
+                DataPage<VideoSummary> page = await client.SearchVideosAsync(activeQuery, activeSearch, searchNextPage, 25);
+                foreach (VideoSummary result in page.Items) { Results.Add(result); }
+                searchNextPage = page.NextPageToken;
                 PublicStatusText.Text = Localizer.Format("Search.Results", Results.Count);
             }
             catch (ArgumentException exception)
@@ -120,18 +183,36 @@ namespace YouTube.Uwp
             {
                 PublicStatusText.Text = Localizer.Get("Common.ApiNetworkFailure");
             }
+            finally
+            {
+                searchBusy = false;
+                SearchButton.IsEnabled = true;
+                SearchMoreButton.IsEnabled = !string.IsNullOrEmpty(searchNextPage);
+            }
         }
 
         private async void PopularButton_Click(object sender, RoutedEventArgs e)
         {
+            if (searchBusy) { return; }
+            searchBusy = true;
+            SearchButton.IsEnabled = false;
+            SearchMoreButton.IsEnabled = false;
             try
             {
                 PublicStatusText.Text = Localizer.Get("Popular.Loading");
                 HomeStatusText.Text = Localizer.Get("Popular.Loading");
                 DataPage<VideoSummary> page = await client.GetMostPopularVideosAsync(GetSelectedRegionCode(), null, 25);
-                ReplaceResults(page);
-                PublicStatusText.Text = Localizer.Format("Popular.Results", Results.Count);
-                HomeStatusText.Text = Localizer.Format("Popular.Results", Results.Count);
+                // Popular results replace both lists, as before search paging was added.
+                searchNextPage = null;
+                TrendingResults.Clear();
+                Results.Clear();
+                foreach (VideoSummary item in page.Items)
+                {
+                    TrendingResults.Add(item);
+                    Results.Add(item);
+                }
+                PublicStatusText.Text = Localizer.Format("Popular.Results", TrendingResults.Count);
+                HomeStatusText.Text = Localizer.Format("Popular.Results", TrendingResults.Count);
                 UpdateTrendingTile(page);
             }
             catch (InvalidOperationException exception)
@@ -159,6 +240,12 @@ namespace YouTube.Uwp
                 PublicStatusText.Text = Localizer.Get("Common.ApiNetworkFailure");
                 HomeStatusText.Text = PublicStatusText.Text;
             }
+            finally
+            {
+                searchBusy = false;
+                SearchButton.IsEnabled = true;
+                SearchMoreButton.IsEnabled = !string.IsNullOrEmpty(searchNextPage);
+            }
         }
 
         private void UpdateTrendingTile(DataPage<VideoSummary> page)
@@ -171,15 +258,15 @@ namespace YouTube.Uwp
             try
             {
                 trendingTileService.Update(page.Items[0], GetSelectedRegionCode());
-                HomeStatusText.Text = Localizer.Format("Popular.TileUpdated", Results.Count);
+                HomeStatusText.Text = Localizer.Format("Popular.TileUpdated", TrendingResults.Count);
             }
             catch (UnauthorizedAccessException)
             {
-                HomeStatusText.Text = Localizer.Format("Popular.TilePermissionFailure", Results.Count);
+                HomeStatusText.Text = Localizer.Format("Popular.TilePermissionFailure", TrendingResults.Count);
             }
             catch (COMException)
             {
-                HomeStatusText.Text = Localizer.Format("Popular.TileUpdateFailure", Results.Count);
+                HomeStatusText.Text = Localizer.Format("Popular.TileUpdateFailure", TrendingResults.Count);
             }
         }
 
@@ -191,6 +278,22 @@ namespace YouTube.Uwp
         private void ShowUploadButton_Click(object sender, RoutedEventArgs e)
         {
             Frame.Navigate(typeof(UploadVideoPage));
+        }
+
+        private void Library_Click(object sender, RoutedEventArgs e)
+        {
+            Frame.Navigate(typeof(LibraryPage));
+        }
+
+        private void Feed_Click(object sender, RoutedEventArgs e)
+        {
+            Frame.Navigate(typeof(VideoCollectionPage), "subscriptions");
+        }
+
+        private void Subscription_Tapped(object sender, TappedRoutedEventArgs e)
+        {
+            SubscriptionSummary subscription = ((FrameworkElement)sender).DataContext as SubscriptionSummary;
+            if (subscription != null) { Frame.Navigate(typeof(ChannelDetailsPage), subscription.ChannelId); }
         }
 
         private async void MainPivot_SelectionChanged(object sender, SelectionChangedEventArgs e)
@@ -962,16 +1065,9 @@ namespace YouTube.Uwp
         {
             if (video != null)
             {
-                Frame.Navigate(typeof(VideoDetailsPage), video.Id);
-            }
-        }
-
-        private void ReplaceResults(DataPage<VideoSummary> page)
-        {
-            Results.Clear();
-            foreach (VideoSummary video in page.Items)
-            {
-                Results.Add(video);
+                if (video.ResourceKind == "channel") { Frame.Navigate(typeof(ChannelDetailsPage), video.Id); }
+                else if (video.ResourceKind == "playlist") { Frame.Navigate(typeof(VideoCollectionPage), "playlist:" + video.Id); }
+                else { Frame.Navigate(typeof(VideoDetailsPage), video.Id); }
             }
         }
 

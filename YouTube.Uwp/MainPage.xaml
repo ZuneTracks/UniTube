@@ -20,6 +20,7 @@
                         <Button Content="{Binding ExpandGlyph}" Style="{StaticResource PhoneActionButtonStyle}" Click="VideoCardExpandButton_Click" Tapped="VideoCardExpandButton_Tapped" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="8" MinWidth="36" Padding="8,2,8,2" Tag="{Binding}" />
                     </Grid>
                     <StackPanel Grid.Row="1" Margin="10,8,10,10">
+                        <TextBlock Text="{Binding KindLabel}" Visibility="{Binding KindVisibility}" Style="{StaticResource PhoneMetadataStyle}" Foreground="{StaticResource PhoneAccentBrush}" Margin="0,0,0,3" />
                         <TextBlock Text="{Binding ChannelTitle}" Foreground="{StaticResource PhoneHighlightBrush}" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" />
                         <TextBlock Text="{Binding PublishedAt}" Style="{StaticResource PhoneMetadataStyle}" Margin="0,3,0,0" />
                         <TextBlock Text="{Binding Description}" Style="{StaticResource PhoneMetadataStyle}" Margin="0,6,0,0" TextWrapping="Wrap" Visibility="{Binding DescriptionVisibility}" />
@@ -62,7 +63,7 @@
             </Border>
         </DataTemplate>
         <DataTemplate x:Key="SubscriptionTemplate">
-            <Border Background="{StaticResource PhoneCardBrush}" Padding="12" Margin="0,0,0,8">
+            <Border Background="{StaticResource PhoneCardBrush}" Padding="12" Margin="0,0,0,8" Tapped="Subscription_Tapped">
                 <StackPanel>
                     <TextBlock Text="{Binding ChannelTitle}" Style="{StaticResource PhoneCardTitleStyle}" TextWrapping="Wrap" />
                     <TextBlock Text="{Binding Description}" Style="{StaticResource PhoneMetadataStyle}" Margin="0,4,0,0" TextWrapping="Wrap" MaxLines="2" />
@@ -133,8 +134,10 @@
                         </Button>
 
                         <TextBlock x:Uid="PopularVideosTitle" Text="popular videos" Style="{StaticResource PhoneSectionTitleStyle}" />
+                        <Button x:Uid="V2LibraryButton" Content="LOCAL LIBRARY" Style="{StaticResource PhoneOutlineButtonStyle}" Click="Library_Click" HorizontalAlignment="Left" />
+                        <Button x:Uid="V2FeedButton" Content="SUBSCRIPTIONS FEED" Style="{StaticResource PhoneOutlineButtonStyle}" Click="Feed_Click" HorizontalAlignment="Left" />
                         <TextBlock x:Uid="HomeStatusText" x:Name="HomeStatusText" Style="{StaticResource PhoneMetadataStyle}" Text="Choose Trending Now to load public results." Margin="0,3,0,12" TextWrapping="Wrap" />
-                        <ListView ItemsSource="{Binding Results}" ItemTemplate="{StaticResource VideoCardTemplate}" ItemContainerStyle="{StaticResource PhoneListItemStyle}" SelectionMode="None" />
+                        <ListView ItemsSource="{Binding TrendingResults}" ItemTemplate="{StaticResource VideoCardTemplate}" ItemContainerStyle="{StaticResource PhoneListItemStyle}" SelectionMode="None" />
                     </StackPanel>
                 </ScrollViewer>
             </PivotItem>
@@ -148,8 +151,13 @@
                         <TextBlock x:Uid="SearchTitle" Text="search" Style="{StaticResource PhonePageTitleStyle}" />
                         <TextBlock x:Uid="SearchDescription" Text="Find public YouTube videos with your user-supplied API key." Style="{StaticResource PhoneMetadataStyle}" Margin="0,2,0,16" />
                         <TextBox x:Uid="SearchBox" x:Name="SearchBox" Style="{StaticResource PhoneTextBoxStyle}" Header="Search terms" PlaceholderText="Search YouTube" />
+                        <ComboBox x:Uid="V2SearchType" x:Name="SearchTypeBox" Header="Content type" SelectionChanged="SearchType_Changed" HorizontalAlignment="Stretch" />
+                        <ComboBox x:Uid="V2SearchDate" x:Name="SearchDateBox" Header="Upload date" HorizontalAlignment="Stretch" />
+                        <ComboBox x:Uid="V2SearchDuration" x:Name="SearchDurationBox" Header="Video duration" HorizontalAlignment="Stretch" />
+                        <ComboBox x:Uid="V2SearchEvent" x:Name="SearchEventBox" Header="Live status" HorizontalAlignment="Stretch" />
+                        <ComboBox x:Uid="V2SearchOrder" x:Name="SearchOrderBox" Header="Sort order" HorizontalAlignment="Stretch" />
                         <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
-                            <Button x:Uid="SearchButton" Content="SEARCH" Style="{StaticResource PhoneActionButtonStyle}" Click="SearchButton_Click" />
+                            <Button x:Uid="SearchButton" x:Name="SearchButton" Content="SEARCH" Style="{StaticResource PhoneActionButtonStyle}" Click="SearchButton_Click" />
                             <Button x:Uid="PopularButton" Content="POPULAR" Style="{StaticResource PhoneOutlineButtonStyle}" Click="PopularButton_Click" />
                         </StackPanel>
                         <TextBlock x:Uid="RegionLabel" Text="REGION" Style="{StaticResource PhoneMetadataStyle}" />
@@ -157,6 +165,7 @@
                         <TextBlock x:Name="RegionStatusText" Style="{StaticResource PhoneMetadataStyle}" Margin="0,4,0,0" TextWrapping="Wrap" />
                         <TextBlock x:Name="PublicStatusText" Style="{StaticResource PhoneMetadataStyle}" Margin="0,4,0,12" TextWrapping="Wrap" />
                         <ListView ItemsSource="{Binding Results}" ItemTemplate="{StaticResource VideoCardTemplate}" ItemContainerStyle="{StaticResource PhoneListItemStyle}" SelectionMode="None" />
+                        <Button x:Uid="V2MoreButton" x:Name="SearchMoreButton" Content="LOAD MORE" Style="{StaticResource PhoneOutlineButtonStyle}" Click="SearchMore_Click" IsEnabled="False" />
                     </StackPanel>
                 </ScrollViewer>
             </PivotItem>

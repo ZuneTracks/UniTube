@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Falënderime të veçanta</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanale</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Listat e luajtjes</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Të gjitha</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Sot</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Këtë javë</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Këtë muaj</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Këtë vit</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Nën 4 minuta</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 deri në 20 minuta</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Mbi 20 minuta</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Drejtpërdrejt tani</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Të ardhshme</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Rëndësia</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Data e ngarkimit</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Numri i shikimeve</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Vlerësimi</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Veprimi dështoi (gabimi {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Biblioteka lokale po ngarkohet ende. Provo përsëri pas pak.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Skedari i bibliotekës lokale është i dëmtuar. Pastro bibliotekën lokale për të filluar nga e para.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube e refuzoi ndryshimin e listës së luajtjes. Dil te Cilësimet, pastaj identifikohu përsëri për të dhënë lejen për listat e luajtjes.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Fut një titull për listën e luajtjes.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Lista e luajtjes u krijua. Po shtohet videoja...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>U ruajt në {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Kjo video ishte ruajtur tashmë në {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} të ruajtura për më vonë, {1} në radhë.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Të hiqen nga kjo pajisje të gjitha videot e ruajtura, radha dhe pozicionet e vazhdimit?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Hiq</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Anulo</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>HIQ NGA TË RUAJTURAT</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>RUAJ PËR MË VONË</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>U shtua në radhë.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Luajtja do të vazhdojë nga {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANAL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>LISTA E LUAJTJES</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>abonimet</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Ngarkimet e fundit nga abonimet e tua, të ngarkuara nga 10 kanale njëherësh për të kursyer kuotën e API. Ngarko më shumë për të përfshirë më shumë kanale.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>lista e luajtjes</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Po ngarkohet...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Nuk ka asgjë për të shfaqur.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} video</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Po vazhdon nga {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Luajtësi i integruar nuk është i disponueshëm për këtë video. U kalua te sajti celular i YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Radha përfundoi.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>BIBLIOTEKA LOKALE</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>BURIMI I ABONIMEVE</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Lloji i përmbajtjes</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Data e ngarkimit</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Kohëzgjatja e videos</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Statusi i transmetimit të drejtpërdrejtë</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Renditja</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>NGARKO MË SHUMË</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>SHTO NË RADHË</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>RUAJ NË LISTËN E LUAJTJES</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>RUAJ PËR MË VONË</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Luajtja përdor luajtësin zyrtar të YouTube, me sajtin celular si alternativë. Asnjë URL mediash nuk nxirret ose shkarkohet.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>biblioteka</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Videot e ruajtura për më vonë, radha dhe pozicionet e vazhdimit ruhen vetëm në këtë pajisje.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>të ruajtura për më vonë</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>radha e luajtjes</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>HIQ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>LËVIZ LART</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>LUAJ RADHËN</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>PASTRO BIBLIOTEKËN LOKALE</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>ruaj në listën e luajtjes</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Ndryshimet e listave të luajtjes në YouTube kërkojnë identifikim përsëri me lejen për shkrim në listat e luajtjes.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Titulli i listës së re të luajtjes</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>KRIJO LISTË PRIVATE LUAJTJEJE DHE RUAJ</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>rreth</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>listat e luajtjes</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>TJETRA</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>SAJTI CELULAR</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 kërkon qasje për menaxhimin e llogarisë YouTube që të mund të krijojë lista luajtjeje dhe të shtojë video në to, si dhe të lexojë profilin tënd dhe të ngarkojë. Nëse je identifikuar me një version të mëparshëm, dil dhe identifikohu përsëri përpara se të ruash në listat e luajtjes.</value>
+  </data>
 </root>

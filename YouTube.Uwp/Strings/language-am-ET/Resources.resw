@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>ልዩ ምስጋና</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>ቪዲዮዎች</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>ቻናሎች</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>አጫዋች ዝርዝሮች</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>ማንኛውም</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>ዛሬ</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>በዚህ ሳምንት</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>በዚህ ወር</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>በዚህ ዓመት</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>ከ4 ደቂቃ በታች</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>ከ4 እስከ 20 ደቂቃ</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>ከ20 ደቂቃ በላይ</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>አሁን በቀጥታ</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>መጪ</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>ተዛማጅነት</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>የተሰቀለበት ቀን</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>የእይታ ብዛት</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>ደረጃ</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>ክዋኔው አልተሳካም (ስህተት {0})።</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>የአካባቢው ቤተ-መጽሐፍት አሁንም በመጫን ላይ ነው። ትንሽ ቆይተው እንደገና ይሞክሩ።</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>የአካባቢው ቤተ-መጽሐፍት ፋይል ተበላሽቷል። እንደገና ለመጀመር የአካባቢውን ቤተ-መጽሐፍት ያጽዱ።</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube የአጫዋች ዝርዝር ለውጡን አልተቀበለም። በቅንብሮች ውስጥ ዘግተው ይውጡ፣ ከዚያ የአጫዋች ዝርዝር ፈቃድ ለመስጠት እንደገና ይግቡ።</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>የአጫዋች ዝርዝር ርዕስ ያስገቡ።</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>አጫዋች ዝርዝር ተፈጥሯል። ቪዲዮውን በማከል ላይ...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>በ{0} ውስጥ ተቀምጧል።</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>ይህ ቪዲዮ አስቀድሞ በ{0} ውስጥ ተቀምጧል።</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} ለኋላ ተቀምጠዋል፣ {1} በወረፋው ውስጥ።</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>ቪዲዮ {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>ሁሉንም የተቀመጡ ቪዲዮዎች፣ ወረፋውን እና የመቀጠያ ቦታዎችን ከዚህ መሣሪያ ላይ ይወገዱ?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>አስወግድ</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>ሰርዝ</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ከተቀመጡት አስወግድ</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>ለኋላ አስቀምጥ</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>ወደ ወረፋው ታክሏል።</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>መልሶ ማጫወት ከ{0} ይቀጥላል።</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>ቻናል</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>አጫዋች ዝርዝር</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>የደንበኝነት ምዝገባዎች</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>ከደንበኝነት ምዝገባዎችዎ የቅርብ ጊዜ ሰቀላዎች፤ የAPI ኮታን ለመቆጠብ በአንድ ጊዜ 10 ቻናሎች ይጫናሉ። ተጨማሪ ቻናሎችን ለማካተት ተጨማሪ ይጫኑ።</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>አጫዋች ዝርዝር</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>በመጫን ላይ...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>የሚታይ ነገር የለም።</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} ቪዲዮዎች</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>ከ{0} በመቀጠል ላይ...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>የተከተተው ማጫወቻ ለዚህ ቪዲዮ አይገኝም። ወደ YouTube የሞባይል ጣቢያ ተቀይሯል።</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>ወረፋው አልቋል።</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>የአካባቢ ቤተ-መጽሐፍት</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>የደንበኝነት ምዝገባዎች ምግብ</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>የይዘት አይነት</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>የተሰቀለበት ቀን</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>የቪዲዮ ርዝመት</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>የቀጥታ ሁኔታ</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>የድርድር ቅደም ተከተል</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>ተጨማሪ ጫን</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ወደ ወረፋ አክል</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>ወደ አጫዋች ዝርዝር አስቀምጥ</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>ለኋላ አስቀምጥ</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>መልሶ ማጫወት የYouTube ይፋዊ ማጫወቻን ይጠቀማል፤ የሞባይል ጣቢያው እንደ ተለዋጭ ያገለግላል። ምንም የሚዲያ URLዎች አይወጡም ወይም አይወርዱም።</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>ቤተ-መጽሐፍት</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>ለኋላ የተቀመጡ፣ ወረፋ እና የመቀጠያ ቦታዎች በዚህ መሣሪያ ላይ ብቻ ይከማቻሉ።</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>ለኋላ የተቀመጡ</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>የማጫወቻ ወረፋ</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>አስወግድ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ወደ ላይ አንቀሳቅስ</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>ወረፋውን አጫውት</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>የአካባቢ ቤተ-መጽሐፍትን አጽዳ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>ወደ አጫዋች ዝርዝር አስቀምጥ</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>የYouTube አጫዋች ዝርዝር ለውጦች በአጫዋች ዝርዝር የመጻፍ ፈቃድ እንደገና መግባትን ይጠይቃሉ።</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>አዲስ የአጫዋች ዝርዝር ርዕስ</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>የግል አጫዋች ዝርዝር ፍጠር እና አስቀምጥ</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>ስለ</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>ቪዲዮዎች</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>አጫዋች ዝርዝሮች</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>ቀጣይ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>የሞባይል ጣቢያ</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 አጫዋች ዝርዝሮችን ለመፍጠርና ቪዲዮዎችን ወደ እነሱ ለማከል፣ እንዲሁም መገለጫዎን ለማንበብና ለመስቀል የYouTube መለያ አስተዳደር መዳረሻ ይጠይቃል። በቀድሞ ስሪት ገብተው ከሆነ፣ ወደ አጫዋች ዝርዝሮች ከማስቀመጥዎ በፊት ዘግተው ይውጡና እንደገና ይግቡ።</value>
+  </data>
 </root>

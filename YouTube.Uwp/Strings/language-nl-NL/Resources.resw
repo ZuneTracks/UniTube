@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Speciale dank</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Video&apos;s</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanalen</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Afspeellijsten</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Vandaag</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Deze week</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Deze maand</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Dit jaar</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Korter dan 4 minuten</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 tot 20 minuten</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Langer dan 20 minuten</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Nu live</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Binnenkort</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Relevantie</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Uploaddatum</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Aantal weergaven</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Beoordeling</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>De bewerking is mislukt (fout {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>De lokale bibliotheek wordt nog geladen. Probeer het zo meteen opnieuw.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Het bestand van de lokale bibliotheek is beschadigd. Wis de lokale bibliotheek om opnieuw te beginnen.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube heeft de wijziging van de afspeellijst geweigerd. Meld u af via Instellingen en meld u daarna opnieuw aan om toestemming voor afspeellijsten te verlenen.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Voer een titel voor de afspeellijst in.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Afspeellijst gemaakt. De video wordt toegevoegd...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Opgeslagen in {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Deze video was al opgeslagen in {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} opgeslagen voor later, {1} in de wachtrij.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Alle opgeslagen video&apos;s, de wachtrij en hervatposities van dit apparaat verwijderen?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>VERWIJDEREN UIT OPGESLAGEN</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>OPSLAAN VOOR LATER</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Toegevoegd aan de wachtrij.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Het afspelen wordt hervat op {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANAAL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>AFSPEELLIJST</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>abonnementen</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Recente uploads van uw abonnementen, telkens 10 kanalen tegelijk geladen om API-quotum te besparen. Laad meer om meer kanalen op te nemen.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>afspeellijst</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Laden...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Niets om weer te geven.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} video&apos;s</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Hervatten op {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>De ingesloten speler is niet beschikbaar voor deze video. Overgeschakeld naar de mobiele YouTube-site.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>De wachtrij is afgelopen.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>LOKALE BIBLIOTHEEK</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ABONNEMENTENFEED</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Inhoudstype</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Uploaddatum</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Videoduur</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Livestatus</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Sorteervolgorde</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>LAAD MEER</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>TOEVOEGEN AAN WACHTRIJ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>OPSLAAN IN AFSPEELLIJST</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>OPSLAAN VOOR LATER</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Afspelen gebeurt met de officiële speler van YouTube, met de mobiele site als terugvaloptie. Er worden geen media-URL&apos;s geëxtraheerd of gedownload.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>bibliotheek</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Opgeslagen voor later, de wachtrij en hervatposities worden alleen op dit apparaat bewaard.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>opgeslagen voor later</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>afspeelwachtrij</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>VERWIJDEREN</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>OMHOOG</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>WACHTRIJ AFSPELEN</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>LOKALE BIBLIOTHEEK WISSEN</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>opslaan in afspeellijst</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Voor wijzigingen in YouTube-afspeellijsten moet u zich opnieuw aanmelden met schrijfrechten voor afspeellijsten.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Titel nieuwe afspeellijst</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>PRIVÉ-AFSPEELLIJST MAKEN EN OPSLAAN</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>over</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>video&apos;s</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>afspeellijsten</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>VOLGENDE</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBIELE SITE</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 vraagt toegang tot het beheer van uw YouTube-account, zodat het afspeellijsten kan maken en er video&apos;s aan kan toevoegen, en ook uw profiel kan lezen en kan uploaden. Als u zich met een eerdere versie hebt aangemeld, meld u dan af en opnieuw aan voordat u in afspeellijsten opslaat.</value>
+  </data>
 </root>

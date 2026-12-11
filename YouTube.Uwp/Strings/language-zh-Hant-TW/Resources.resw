@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>特別感謝</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>影片</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>頻道</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>播放清單</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>不限</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>今天</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>本週</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>本月</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>今年</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 分鐘以內</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 到 20 分鐘</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 分鐘以上</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>正在直播</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>即將直播</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>關聯性</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>上傳日期</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>觀看次數</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>評分</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>作業失敗（錯誤 {0}）。</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>本機媒體櫃仍在載入。請稍後再試。</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>本機媒體櫃檔案已損毀。請清除本機媒體櫃以重新開始。</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube 拒絕了播放清單變更。請在設定中登出，然後重新登入以授予播放清單權限。</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>請輸入播放清單標題。</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>已建立播放清單。正在新增影片...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>已儲存至 {0}。</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>此影片已儲存至 {0}。</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>稍後觀看：{0}，佇列中：{1}。</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>影片 {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>要從此裝置移除所有已儲存的影片、佇列和繼續播放位置嗎？</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>從已儲存移除</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>稍後觀看</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>已加入佇列。</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>將從 {0} 繼續播放。</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>頻道</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>播放清單</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>訂閱</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>來自你訂閱內容的最新上傳，每次載入 10 個頻道以節省 API 配額。載入更多即可包含更多頻道。</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>播放清單</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>正在載入...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>沒有可顯示的內容。</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} 部影片</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>正在從 {0} 繼續播放...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>此影片無法使用內嵌播放器。已切換至 YouTube 行動版網站。</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>佇列已播放完畢。</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>本機媒體櫃</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>訂閱內容動態</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>內容類型</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>上傳日期</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>影片長度</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>直播狀態</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>排序方式</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>載入更多</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>加入佇列</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>儲存至播放清單</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>稍後觀看</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>播放使用 YouTube 官方播放器，並以行動版網站作為備援。不會擷取或下載任何媒體 URL。</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>媒體櫃</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>稍後觀看、佇列和繼續播放位置只會儲存在此裝置上。</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>稍後觀看</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>播放佇列</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>播放佇列</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>清除本機媒體櫃</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>儲存至播放清單</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>變更 YouTube 播放清單需要以播放清單寫入權限重新登入。</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>新播放清單標題</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>建立私人播放清單並儲存</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>簡介</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>影片</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>播放清單</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>下一個</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>行動版網站</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 會要求 YouTube 帳戶管理存取權，以便建立播放清單並在其中加入影片，以及讀取你的個人資料和上傳影片。如果你曾使用舊版登入，請先登出並重新登入，再儲存至播放清單。</value>
+  </data>
 </root>

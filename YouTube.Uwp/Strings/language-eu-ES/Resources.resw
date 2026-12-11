@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Eskerrak bereziak</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Bideoak</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanalak</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Erreprodukzio-zerrendak</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Edozein</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Gaur</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Aste honetan</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Hilabete honetan</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Urte honetan</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 minutu baino gutxiago</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 eta 20 minutu artean</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 minutu baino gehiago</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Zuzenean orain</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Laster</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Garrantzia</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Igotze-data</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Ikustaldi kopurua</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Balorazioa</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Eragiketak huts egin du ({0} errorea).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Liburutegi lokala kargatzen ari da oraindik. Saiatu berriro une batean.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Liburutegi lokalaren fitxategia hondatuta dago. Garbitu liburutegi lokala berriro hasteko.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTubek erreprodukzio-zerrendaren aldaketa baztertu du. Amaitu saioa Ezarpenak atalean, eta hasi saioa berriro erreprodukzio-zerrendetarako baimena emateko.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Idatzi erreprodukzio-zerrendaren izenburua.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Erreprodukzio-zerrenda sortu da. Bideoa gehitzen...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Hemen gorde da: {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Bideo hau lehendik gordeta zegoen hemen: {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} gerorako gordeta, {1} ilaran.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>{0} bideoa</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Gailu honetatik gordetako bideo guztiak, ilara eta jarraitze-posizioak kendu nahi dituzu?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Kendu</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Utzi</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>KENDU GORDETAKOETATIK</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>GORDE GERORAKO</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Ilaran gehitu da.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Erreprodukzioak {0} unetik jarraituko du.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANALA</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>ERREPRODUKZIO-ZERRENDA</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>harpidetzak</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Zure harpidetzetako azken igoerak, 10 kanal aldi berean kargatuta API kuota aurrezteko. Kargatu gehiago kanal gehiago sartzeko.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>erreprodukzio-zerrenda</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Kargatzen...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Ez dago ezer erakusteko.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} bideo</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>{0} unetik jarraitzen...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Txertatutako erreproduzitzailea ez dago erabilgarri bideo honetarako. YouTuberen webgune mugikorrera aldatu da.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Ilara amaitu da.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>LIBURUTEGI LOKALA</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>HARPIDETZEN JARIOA</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Eduki mota</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Igotze-data</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Bideoaren iraupena</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Zuzeneko egoera</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Ordena</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>KARGATU GEHIAGO</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>GEHITU ILARARA</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>GORDE ERREPRODUKZIO-ZERRENDAN</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>GORDE GERORAKO</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Erreprodukzioak YouTuberen erreproduzitzaile ofiziala erabiltzen du, eta webgune mugikorra ordezko gisa. Ez da multimedia URLrik ateratzen edo deskargatzen.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>liburutegia</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Gerorako gordetakoak, ilara eta jarraitze-posizioak gailu honetan soilik gordetzen dira.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>gerorako gordeta</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>erreprodukzio-ilara</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>KENDU</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>MUGITU GORA</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>ERREPRODUZITU ILARA</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>GARBITU LIBURUTEGI LOKALA</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>gorde erreprodukzio-zerrendan</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTubeko erreprodukzio-zerrendak aldatzeko, saioa berriro hasi behar da erreprodukzio-zerrendetan idazteko baimenarekin.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Erreprodukzio-zerrenda berriaren izenburua</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>SORTU ERREPRODUKZIO-ZERRENDA PRIBATUA ETA GORDE</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>informazioa</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>bideoak</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>erreprodukzio-zerrendak</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>HURRENGOA</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>WEBGUNE MUGIKORRA</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0-k YouTube kontua kudeatzeko sarbidea eskatzen du, erreprodukzio-zerrendak sortu eta haietan bideoak gehitzeko, baita zure profila irakurri eta igotzeko ere. Aurreko bertsio batekin hasi bazenuen saioa, amaitu saioa eta hasi berriro erreprodukzio-zerrendetan gorde aurretik.</value>
+  </data>
 </root>

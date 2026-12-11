@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>சிறப்பு நன்றிகள்</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>வீடியோக்கள்</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>சேனல்கள்</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>பிளேலிஸ்ட்கள்</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>எதுவும்</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>இன்று</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>இந்த வாரம்</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>இந்த மாதம்</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>இந்த ஆண்டு</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 நிமிடங்களுக்குக் குறைவு</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 முதல் 20 நிமிடங்கள்</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 நிமிடங்களுக்கு மேல்</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>இப்போது நேரலையில்</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>வரவிருப்பவை</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>பொருத்தம்</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>பதிவேற்றிய தேதி</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>பார்வை எண்ணிக்கை</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>மதிப்பீடு</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>செயல்பாடு தோல்வியடைந்தது (பிழை {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>உள்ளூர் நூலகம் இன்னும் ஏற்றப்படுகிறது. சிறிது நேரத்தில் மீண்டும் முயலவும்.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>உள்ளூர் நூலகக் கோப்பு சேதமடைந்துள்ளது. மீண்டும் தொடங்க உள்ளூர் நூலகத்தை அழிக்கவும்.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>பிளேலிஸ்ட் மாற்றத்தை YouTube நிராகரித்தது. அமைப்புகளில் வெளியேறி, பிளேலிஸ்ட் அனுமதியை வழங்க மீண்டும் உள்நுழையவும்.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>பிளேலிஸ்ட் தலைப்பை உள்ளிடவும்.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>பிளேலிஸ்ட் உருவாக்கப்பட்டது. வீடியோவைச் சேர்க்கிறது...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>{0} இல் சேமிக்கப்பட்டது.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>இந்த வீடியோ ஏற்கனவே {0} இல் சேமிக்கப்பட்டுள்ளது.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>பிறகு பார்க்கச் சேமித்தவை: {0}, வரிசையில்: {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>வீடியோ {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>சேமித்த அனைத்து வீடியோக்கள், வரிசை மற்றும் தொடரும் நிலைகளை இந்தச் சாதனத்திலிருந்து அகற்றவா?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>அகற்று</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>ரத்துசெய்</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>சேமித்தவற்றிலிருந்து அகற்று</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>பிறகு பார்க்கச் சேமி</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>வரிசையில் சேர்க்கப்பட்டது.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>{0} இலிருந்து இயக்கம் தொடரும்.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>சேனல்</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>பிளேலிஸ்ட்</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>சந்தாக்கள்</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>உங்கள் சந்தாக்களிலிருந்து சமீபத்திய பதிவேற்றங்கள், API ஒதுக்கீட்டைச் சேமிக்க ஒரு முறைக்கு 10 சேனல்களாக ஏற்றப்படுகின்றன. மேலும் சேனல்களைச் சேர்க்க மேலும் ஏற்றவும்.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>பிளேலிஸ்ட்</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>ஏற்றுகிறது...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>காண்பிக்க எதுவும் இல்லை.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} வீடியோக்கள்</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>{0} இலிருந்து தொடர்கிறது...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>இந்த வீடியோவுக்கு உட்பொதிந்த பிளேயர் கிடைக்கவில்லை. YouTube மொபைல் தளத்திற்கு மாற்றப்பட்டது.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>வரிசை முடிந்தது.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>உள்ளூர் நூலகம்</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>சந்தா ஊட்டம்</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>உள்ளடக்க வகை</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>பதிவேற்றிய தேதி</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>வீடியோ நீளம்</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>நேரலை நிலை</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>வரிசைப்படுத்தும் முறை</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>மேலும் ஏற்று</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>வரிசையில் சேர்</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>பிளேலிஸ்ட்டில் சேமி</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>பிறகு பார்க்கச் சேமி</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>இயக்கத்திற்கு YouTube இன் அதிகாரப்பூர்வ பிளேயர் பயன்படுத்தப்படுகிறது, மாற்றாக மொபைல் தளம் உள்ளது. எந்த மீடியா URLகளும் பிரித்தெடுக்கப்படுவதோ பதிவிறக்கப்படுவதோ இல்லை.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>நூலகம்</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>பிறகு பார்க்கச் சேமித்தவை, வரிசை மற்றும் தொடரும் நிலைகள் இந்தச் சாதனத்தில் மட்டுமே சேமிக்கப்படுகின்றன.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>பிறகு பார்க்கச் சேமித்தவை</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>இயக்க வரிசை</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>அகற்று</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>மேலே நகர்த்து</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>வரிசையை இயக்கு</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>உள்ளூர் நூலகத்தை அழி</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>பிளேலிஸ்ட்டில் சேமி</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube பிளேலிஸ்ட் மாற்றங்களுக்கு பிளேலிஸ்ட் எழுதும் அனுமதியுடன் மீண்டும் உள்நுழைய வேண்டும்.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>புதிய பிளேலிஸ்ட் தலைப்பு</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>தனிப்பட்ட பிளேலிஸ்ட்டை உருவாக்கிச் சேமி</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>பற்றி</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>வீடியோக்கள்</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>பிளேலிஸ்ட்கள்</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>அடுத்து</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>மொபைல் தளம்</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>பிளேலிஸ்ட்களை உருவாக்கி அவற்றில் வீடியோக்களைச் சேர்க்கவும், உங்கள் சுயவிவரத்தைப் படிக்கவும் பதிவேற்றவும் UniTube 2.0 YouTube கணக்கு நிர்வாக அணுகலைக் கோருகிறது. முந்தைய பதிப்பில் உள்நுழைந்திருந்தால், பிளேலிஸ்ட்களில் சேமிக்கும் முன் வெளியேறி மீண்டும் உள்நுழையவும்.</value>
+  </data>
 </root>

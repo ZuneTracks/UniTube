@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Espesyal na pasasalamat</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Mga video</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Mga channel</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Mga playlist</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Kahit ano</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Ngayong araw</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Ngayong linggo</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Ngayong buwan</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Ngayong taon</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Wala pang 4 na minuto</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 hanggang 20 minuto</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Higit sa 20 minuto</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Live ngayon</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Paparating</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Kaugnayan</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Petsa ng pag-upload</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Bilang ng panonood</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Rating</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Nabigo ang operasyon (error {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Nilo-load pa ang lokal na library. Subukang muli mamaya.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Sira ang file ng lokal na library. I-clear ang lokal na library para magsimulang muli.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>Tinanggihan ng YouTube ang pagbabago sa playlist. Mag-sign out sa Mga Setting, pagkatapos ay mag-sign in muli para magbigay ng pahintulot sa playlist.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Maglagay ng pamagat ng playlist.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Nagawa ang playlist. Idinaragdag ang video...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Na-save sa {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Na-save na dati ang video na ito sa {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} na naka-save para mamaya, {1} sa queue.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Alisin ang lahat ng naka-save na video, ang queue at ang mga posisyon ng pagpapatuloy mula sa device na ito?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Alisin</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Kanselahin</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ALISIN SA NAKA-SAVE</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>I-SAVE PARA MAMAYA</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Idinagdag sa queue.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Magpapatuloy ang pag-play sa {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>CHANNEL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>PLAYLIST</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>mga subscription</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Mga kamakailang upload mula sa iyong mga subscription, nilo-load nang 10 channel bawat pagkakataon para makatipid sa quota ng API. Mag-load pa para magsama ng mas maraming channel.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>playlist</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Nilo-load...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Walang maipapakita.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} na mga video</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Ipinagpapatuloy sa {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Hindi available ang naka-embed na player para sa video na ito. Lumipat sa mobile site ng YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Tapos na ang queue.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>LOKAL NA LIBRARY</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>FEED NG MGA SUBSCRIPTION</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Uri ng content</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Petsa ng pag-upload</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Haba ng video</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Status ng live</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Pagkakasunud-sunod</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>MAG-LOAD PA</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>IDAGDAG SA QUEUE</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>I-SAVE SA PLAYLIST</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>I-SAVE PARA MAMAYA</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Ginagamit ng pag-play ang opisyal na player ng YouTube, na may mobile site bilang fallback. Walang media URL na kinukuha o dina-download.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>library</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Ang mga naka-save para mamaya, queue at mga posisyon ng pagpapatuloy ay nakaimbak lamang sa device na ito.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>naka-save para mamaya</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>queue ng pag-play</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ALISIN</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ITAAS</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>I-PLAY ANG QUEUE</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>I-CLEAR ANG LOKAL NA LIBRARY</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>i-save sa playlist</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Ang mga pagbabago sa playlist ng YouTube ay nangangailangan ng muling pag-sign in na may pahintulot na sumulat sa playlist.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Pamagat ng bagong playlist</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>GUMAWA NG PRIBADONG PLAYLIST AT I-SAVE</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>tungkol sa</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>mga video</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>mga playlist</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>SUSUNOD</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBILE SITE</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>Humihingi ang UniTube 2.0 ng access sa pamamahala ng YouTube account para makagawa ito ng mga playlist at makapagdagdag ng mga video sa mga ito, pati na rin mabasa ang iyong profile at makapag-upload. Kung nag-sign in ka gamit ang naunang bersyon, mag-sign out at mag-sign in muli bago mag-save sa mga playlist.</value>
+  </data>
 </root>

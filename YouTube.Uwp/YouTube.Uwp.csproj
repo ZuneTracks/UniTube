@@ -183,6 +183,7 @@
     <Compile Include="Models\SubscriptionSummary.cs" />
     <Compile Include="Models\VideoDetails.cs" />
     <Compile Include="Models\VideoCategory.cs" />
+    <Compile Include="Models\VideoSearchOptions.cs" />
     <Compile Include="Models\VideoSummary.cs" />
     <Compile Include="Services\OAuthPkceService.cs" />
     <Compile Include="Services\DiagnosticLog.cs" />
@@ -192,12 +193,17 @@
     <Compile Include="Services\RuntimeConfiguration.cs" />
     <Compile Include="Services\SecureCredentialStore.cs" />
     <Compile Include="Services\TrendingTileService.cs" />
+    <Compile Include="Services\UiOperation.cs" />
+    <Compile Include="Services\VideoLibrary.cs" />
     <Compile Include="Services\YouTubeDataApiClient.cs" />
     <Compile Include="Services\YouTubeResumableUploadClient.cs" />
     <Compile Include="Views\ChannelDetailsPage.xaml.cs" />
     <Compile Include="Views\DiagnosticsPage.xaml.cs" />
+    <Compile Include="Views\LibraryPage.xaml.cs" />
+    <Compile Include="Views\PlaylistSavePage.xaml.cs" />
     <Compile Include="Views\SettingsPage.xaml.cs" />
     <Compile Include="Views\UploadVideoPage.xaml.cs" />
+    <Compile Include="Views\VideoCollectionPage.xaml.cs" />
     <Compile Include="Views\VideoDetailsPage.xaml.cs" />
     <Compile Include="Views\VideoPlayerPage.xaml.cs" />
   </ItemGroup>
@@ -303,6 +309,15 @@
       <SubType>Designer</SubType>
     </Page>
     <Page Include="Views\VideoDetailsPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\LibraryPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\PlaylistSavePage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Views\VideoCollectionPage.xaml">
       <SubType>Designer</SubType>
     </Page>
     <Page Include="Views\VideoPlayerPage.xaml">

@@ -53,6 +53,7 @@
                         <TextBox x:Uid="OAuthClientIdBox" x:Name="OAuthClientIdBox" Style="{StaticResource PhoneTextBoxStyle}" Header="Limited-input device OAuth client ID override" PlaceholderText="Leave blank to use managed configuration" />
                         <PasswordBox x:Uid="OAuthClientSecretBox" x:Name="OAuthClientSecretBox" Style="{StaticResource PhonePasswordBoxStyle}" Header="Limited-input device OAuth client secret override" PlaceholderText="Leave blank to use managed configuration" />
                         <TextBlock x:Uid="OAuthInstructions" Text="Save credentials, then start Google sign-in. The verification code below is entered on another device; this app never opens a sign-in form. Sign in again after this update to grant profile read access." Style="{StaticResource PhoneMetadataStyle}" Margin="0,2,0,8" TextWrapping="Wrap" />
+                        <TextBlock x:Uid="V2ScopeNote" Text="UniTube 2.0 asks for YouTube account management access so it can create playlists and add videos to them, as well as read your profile and upload. If you signed in with an earlier version, sign out and sign in again before saving to playlists." Style="{StaticResource PhoneMetadataStyle}" Foreground="{StaticResource PhoneHighlightBrush}" Margin="0,0,0,8" TextWrapping="Wrap" />
                         <Grid>
                             <Grid.RowDefinitions>
                                 <RowDefinition Height="Auto" />

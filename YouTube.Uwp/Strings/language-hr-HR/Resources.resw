@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Posebne zahvale</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Videozapisi</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanali</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Popisi za reprodukciju</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Bilo koje</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Danas</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Ovaj tjedan</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Ovaj mjesec</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Ova godina</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Kraće od 4 minute</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>od 4 do 20 minuta</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Dulje od 20 minuta</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Uživo sada</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Nadolazeće</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Relevantnost</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Datum učitavanja</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Broj pregleda</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Ocjena</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Operacija nije uspjela (pogreška {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Lokalna biblioteka još se učitava. Pokušajte ponovno za trenutak.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Datoteka lokalne biblioteke je oštećena. Očistite lokalnu biblioteku da biste počeli ispočetka.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube je odbio promjenu popisa za reprodukciju. Odjavite se u postavkama, a zatim se ponovno prijavite kako biste dodijelili dopuštenje za popise za reprodukciju.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Unesite naslov popisa za reprodukciju.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Popis za reprodukciju je stvoren. Dodavanje videozapisa...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Spremljeno u {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Ovaj je videozapis već bio spremljen u {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} spremljeno za kasnije, {1} u redu čekanja.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Videozapis {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Ukloniti sve spremljene videozapise, red čekanja i položaje nastavka s ovog uređaja?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Ukloni</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Odustani</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>UKLONI IZ SPREMLJENOG</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>SPREMI ZA KASNIJE</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Dodano u red čekanja.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Reprodukcija će se nastaviti od {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANAL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>POPIS ZA REPRODUKCIJU</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>pretplate</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Nedavno učitani videozapisi iz vaših pretplata, učitava se po 10 kanala odjednom radi uštede API kvote. Učitajte još da biste uključili više kanala.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>popis za reprodukciju</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Učitavanje...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Nema ničega za prikaz.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>videozapisa: {0}</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Nastavljanje od {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Ugrađeni player nije dostupan za ovaj videozapis. Prebačeno na mobilnu web-stranicu YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Red čekanja je završen.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>LOKALNA BIBLIOTEKA</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>FEED PRETPLATA</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Vrsta sadržaja</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Datum učitavanja</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Trajanje videozapisa</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Status prijenosa uživo</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Redoslijed sortiranja</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>UČITAJ JOŠ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>DODAJ U RED ČEKANJA</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>SPREMI NA POPIS ZA REPRODUKCIJU</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>SPREMI ZA KASNIJE</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Reprodukcija koristi službeni YouTube player, uz mobilnu web-stranicu kao rezervnu mogućnost. Nijedan URL medija ne izdvaja se niti preuzima.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>biblioteka</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Spremljeno za kasnije, red čekanja i položaji nastavka pohranjuju se samo na ovom uređaju.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>spremljeno za kasnije</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>red reprodukcije</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>UKLONI</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>POMAKNI GORE</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>REPRODUCIRAJ RED ČEKANJA</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>OČISTI LOKALNU BIBLIOTEKU</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>spremi na popis za reprodukciju</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Promjene YouTube popisa za reprodukciju zahtijevaju ponovnu prijavu s dopuštenjem za pisanje na popise za reprodukciju.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Naslov novog popisa za reprodukciju</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>STVORI PRIVATNI POPIS ZA REPRODUKCIJU I SPREMI</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>o kanalu</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>videozapisi</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>popisi za reprodukciju</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>SLJEDEĆE</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBILNA WEB-STRANICA</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 traži pristup za upravljanje YouTube računom kako bi mogao stvarati popise za reprodukciju i dodavati im videozapise te čitati vaš profil i učitavati videozapise. Ako ste se prijavili starijom verzijom, odjavite se i ponovno prijavite prije spremanja na popise za reprodukciju.</value>
+  </data>
 </root>

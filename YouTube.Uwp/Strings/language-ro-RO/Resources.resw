@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Mulțumiri speciale</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Videoclipuri</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Canale</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Liste de redare</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Oricare</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Astăzi</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Săptămâna aceasta</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Luna aceasta</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Anul acesta</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Sub 4 minute</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>Între 4 și 20 de minute</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Peste 20 de minute</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>În direct acum</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>În curând</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Relevanță</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Data încărcării</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Număr de vizionări</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Evaluare</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Operațiunea a eșuat (eroarea {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Biblioteca locală încă se încarcă. Încercați din nou peste câteva momente.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Fișierul bibliotecii locale este deteriorat. Goliți biblioteca locală pentru a o lua de la capăt.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube a respins modificarea listei de redare. Deconectați-vă din Setări, apoi conectați-vă din nou pentru a acorda permisiunea pentru listele de redare.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Introduceți un titlu pentru lista de redare.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Lista de redare a fost creată. Se adaugă videoclipul...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Salvat în {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Acest videoclip era deja salvat în {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} salvate pentru mai târziu, {1} în coadă.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Videoclip {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Eliminați de pe acest dispozitiv toate videoclipurile salvate, coada și pozițiile de reluare?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Eliminați</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Anulați</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ELIMINAȚI DIN SALVATE</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>SALVAȚI PENTRU MAI TÂRZIU</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Adăugat în coadă.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Redarea va fi reluată de la {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>CANAL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>LISTĂ DE REDARE</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>abonamente</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Încărcări recente din abonamentele dvs., preluate câte 10 canale odată pentru a economisi cota API. Încărcați mai multe pentru a include mai multe canale.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>listă de redare</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Se încarcă...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Nimic de afișat.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} videoclipuri</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Se reia de la {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Playerul încorporat nu este disponibil pentru acest videoclip. S-a comutat la site-ul mobil YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Coada s-a terminat.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>BIBLIOTECĂ LOCALĂ</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>FLUX DE ABONAMENTE</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Tip de conținut</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Data încărcării</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Durata videoclipului</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Stare în direct</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Ordine de sortare</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>ÎNCĂRCAȚI MAI MULTE</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ADĂUGAȚI ÎN COADĂ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>SALVAȚI ÎN LISTA DE REDARE</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>SALVAȚI PENTRU MAI TÂRZIU</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Redarea folosește playerul oficial YouTube, cu site-ul mobil ca alternativă. Nu se extrag și nu se descarcă adrese URL media.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>bibliotecă</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Elementele salvate pentru mai târziu, coada și pozițiile de reluare sunt stocate doar pe acest dispozitiv.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>salvate pentru mai târziu</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>coadă de redare</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ELIMINAȚI</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>MUTAȚI ÎN SUS</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>REDAȚI COADA</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>GOLIȚI BIBLIOTECA LOCALĂ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>salvați în lista de redare</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Modificările listelor de redare YouTube necesită reconectarea cu permisiunea de scriere în listele de redare.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Titlul noii liste de redare</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>CREAȚI O LISTĂ DE REDARE PRIVATĂ ȘI SALVAȚI</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>despre</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>videoclipuri</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>liste de redare</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>URMĂTORUL</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>SITE MOBIL</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 solicită acces de gestionare a contului YouTube pentru a putea crea liste de redare și a adăuga videoclipuri în ele, precum și pentru a vă citi profilul și a încărca videoclipuri. Dacă v-ați conectat cu o versiune anterioară, deconectați-vă și conectați-vă din nou înainte de a salva în listele de redare.</value>
+  </data>
 </root>

@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>תודות מיוחדות</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>סרטונים</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>ערוצים</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>רשימות השמעה</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>הכול</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>היום</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>השבוע</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>החודש</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>השנה</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>פחות מ-4 דקות</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 עד 20 דקות</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>יותר מ-20 דקות</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>בשידור חי עכשיו</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>בקרוב</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>רלוונטיות</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>תאריך העלאה</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>מספר צפיות</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>דירוג</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>הפעולה נכשלה (שגיאה {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>הספרייה המקומית עדיין נטענת. נסה שוב בעוד רגע.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>קובץ הספרייה המקומית פגום. נקה את הספרייה המקומית כדי להתחיל מחדש.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube דחה את השינוי ברשימת ההשמעה. צא מהחשבון בהגדרות ולאחר מכן היכנס שוב כדי להעניק הרשאה לרשימות השמעה.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>הזן כותרת לרשימת ההשמעה.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>רשימת ההשמעה נוצרה. מוסיף את הסרטון...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>נשמר ב-{0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>סרטון זה כבר נשמר ב-{0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} נשמרו לצפייה מאוחרת, {1} בתור.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>סרטון {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>להסיר ממכשיר זה את כל הסרטונים השמורים, את התור ואת נקודות ההמשך?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>הסר</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>ביטול</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>הסר מהשמורים</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>שמור לצפייה מאוחרת</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>נוסף לתור.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>ההפעלה תמשיך מ-{0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>ערוץ</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>רשימת השמעה</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>מנויים</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>העלאות אחרונות מהמנויים שלך, נטענות 10 ערוצים בכל פעם כדי לחסוך במכסת ה-API. טען עוד כדי לכלול ערוצים נוספים.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>רשימת השמעה</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>טוען...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>אין מה להציג.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} סרטונים</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>ממשיך מ-{0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>הנגן המוטמע אינו זמין עבור סרטון זה. בוצע מעבר לאתר הנייד של YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>התור הסתיים.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ספרייה מקומית</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>פיד מנויים</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>סוג תוכן</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>תאריך העלאה</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>משך הסרטון</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>מצב שידור חי</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>סדר מיון</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>טען עוד</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>הוסף לתור</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>שמור ברשימת השמעה</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>שמור לצפייה מאוחרת</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>ההפעלה משתמשת בנגן הרשמי של YouTube, עם האתר הנייד כחלופה. כתובות URL של מדיה אינן מחולצות ואינן מורדות.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>ספרייה</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>הפריטים השמורים לצפייה מאוחרת, התור ונקודות ההמשך מאוחסנים במכשיר זה בלבד.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>שמורים לצפייה מאוחרת</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>תור הפעלה</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>הסר</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>הזז למעלה</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>הפעל תור</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>נקה ספרייה מקומית</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>שמירה ברשימת השמעה</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>שינויים ברשימות השמעה של YouTube מחייבים כניסה מחדש עם הרשאת כתיבה לרשימות השמעה.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>כותרת רשימת ההשמעה החדשה</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>צור רשימת השמעה פרטית ושמור</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>אודות</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>סרטונים</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>רשימות השמעה</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>הבא</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>אתר נייד</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 מבקש גישה לניהול חשבון YouTube כדי שיוכל ליצור רשימות השמעה ולהוסיף אליהן סרטונים, וכן לקרוא את הפרופיל שלך ולהעלות סרטונים. אם נכנסת באמצעות גרסה קודמת, צא והיכנס שוב לפני השמירה ברשימות השמעה.</value>
+  </data>
 </root>

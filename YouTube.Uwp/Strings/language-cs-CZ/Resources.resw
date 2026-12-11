@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Zvláštní poděkování</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Videa</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanály</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Seznamy skladeb</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Libovolné</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Dnes</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Tento týden</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Tento měsíc</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Tento rok</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Kratší než 4 minuty</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 až 20 minut</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Delší než 20 minut</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Právě živě</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Nadcházející</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Relevance</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Datum nahrání</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Počet zhlédnutí</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Hodnocení</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Operace se nezdařila (chyba {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Místní knihovna se stále načítá. Zkuste to znovu za chvíli.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Soubor místní knihovny je poškozený. Vymažte místní knihovnu a začněte znovu.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube odmítl změnu seznamu skladeb. Odhlaste se v Nastavení a poté se znovu přihlaste, abyste udělili oprávnění k seznamům skladeb.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Zadejte název seznamu skladeb.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Seznam skladeb byl vytvořen. Přidávání videa...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Uloženo do {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Toto video již bylo uloženo do {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} uloženo na později, {1} ve frontě.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Odebrat z tohoto zařízení všechna uložená videa, frontu a pozice pro pokračování?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Odebrat</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ODEBRAT Z ULOŽENÝCH</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>ULOŽIT NA POZDĚJI</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Přidáno do fronty.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Přehrávání bude pokračovat od {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANÁL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>SEZNAM SKLADEB</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>předplatné</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Nedávno nahraná videa z vašeho předplatného, načítaná po 10 kanálech, aby se šetřila kvóta API. Načtením dalších zahrnete více kanálů.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>seznam skladeb</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Načítání...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Není co zobrazit.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>Videa: {0}</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Pokračování od {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Vložený přehrávač není pro toto video k dispozici. Přepnuto na mobilní web YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Fronta je dokončena.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>MÍSTNÍ KNIHOVNA</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>KANÁL PŘEDPLATNÉHO</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Typ obsahu</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Datum nahrání</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Délka videa</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Stav živého vysílání</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Řazení</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>NAČÍST DALŠÍ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>PŘIDAT DO FRONTY</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>ULOŽIT DO SEZNAMU SKLADEB</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>ULOŽIT NA POZDĚJI</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Přehrávání používá oficiální přehrávač YouTube se záložním mobilním webem. Žádné adresy URL médií nejsou extrahovány ani stahovány.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>knihovna</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Položky uložené na později, fronta a pozice pro pokračování jsou uloženy pouze v tomto zařízení.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>uloženo na později</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>fronta přehrávání</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ODEBRAT</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>POSUNOUT NAHORU</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>PŘEHRÁT FRONTU</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>VYMAZAT MÍSTNÍ KNIHOVNU</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>uložit do seznamu skladeb</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Změny seznamů skladeb YouTube vyžadují nové přihlášení s oprávněním k zápisu do seznamů skladeb.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Název nového seznamu skladeb</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>VYTVOŘIT SOUKROMÝ SEZNAM SKLADEB A ULOŽIT</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>o kanálu</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>videa</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>seznamy skladeb</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>DALŠÍ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBILNÍ WEB</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 žádá o přístup ke správě účtu YouTube, aby mohl vytvářet seznamy skladeb a přidávat do nich videa a také číst váš profil a nahrávat. Pokud jste se přihlásili v dřívější verzi, před ukládáním do seznamů skladeb se odhlaste a znovu přihlaste.</value>
+  </data>
 </root>

@@ -82,5 +82,32 @@
             <Setter Property="Margin" Value="0,0,0,10" />
             <Setter Property="HorizontalContentAlignment" Value="Stretch" />
         </Style>
+        <DataTemplate x:Key="CompactVideoTemplate">
+            <Grid Background="{StaticResource PhoneCardBrush}" Padding="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Image Source="{Binding ThumbnailUrl}" Width="120" Height="68" Stretch="UniformToFill" VerticalAlignment="Top" />
+                <StackPanel Grid.Column="1" Margin="10,0,0,0">
+                    <TextBlock Text="{Binding Title}" Style="{StaticResource PhoneCardTitleStyle}" TextWrapping="Wrap" MaxLines="2" />
+                    <TextBlock Text="{Binding ChannelTitle}" Foreground="{StaticResource PhoneHighlightBrush}" TextTrimming="CharacterEllipsis" Margin="0,3,0,0" />
+                    <TextBlock Text="{Binding PublishedAt}" Style="{StaticResource PhoneMetadataStyle}" />
+                </StackPanel>
+            </Grid>
+        </DataTemplate>
+        <DataTemplate x:Key="CompactPlaylistTemplate">
+            <Grid Background="{StaticResource PhoneCardBrush}" Padding="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Image Source="{Binding ThumbnailUrl}" Width="120" Height="68" Stretch="UniformToFill" VerticalAlignment="Top" />
+                <StackPanel Grid.Column="1" Margin="10,0,0,0">
+                    <TextBlock Text="{Binding Title}" Style="{StaticResource PhoneCardTitleStyle}" TextWrapping="Wrap" MaxLines="2" />
+                    <TextBlock Text="{Binding VideoCountLabel}" Style="{StaticResource PhoneMetadataStyle}" Margin="0,3,0,0" />
+                </StackPanel>
+            </Grid>
+        </DataTemplate>
     </Application.Resources>
 </Application>

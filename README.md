@@ -8,6 +8,24 @@ handling, or binary libraries are reused.
 
 [Terms of Service](docs/terms-of-service.md) | [Privacy Policy](docs/privacy-policy.md)
 
+## In development: v2.0.0.0
+
+v2.0.0.0 adds:
+
+- **Search filters**: content type (videos, channels, playlists), upload date,
+  duration, live status, and sort order, with load-more paging.
+- **Channel pages** with about, videos, and playlists tabs. Playlists open in
+  a playlist view.
+- **Local library**: save for later, a playback queue, and resume positions,
+  stored on the device only.
+- **Save to playlist**: add a video to one of your YouTube playlists or create a
+  new private playlist. This requires the `youtube` scope; users who signed in
+  with an earlier version must sign out and sign in again.
+- **Subscriptions feed**: recent uploads from your subscriptions, loaded ten
+  channels at a time to limit API quota use.
+- **In-app player**: YouTube's official embedded player, which supports resume
+  and the queue, with the mobile watch page as a fallback.
+
 ## Current release: v1.8.5.0
 
 v1.8.5.0 adds expandable video preview cards throughout Trending Now, Search,
@@ -188,13 +206,16 @@ exactly, because `Localizer.Format` applies them using the current culture.
 
 | App function | Official YouTube Data API v3 request |
 | --- | --- |
-| Search public videos | `GET https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&q=...&safeSearch=moderate` (`strict` when Safe Mode is enabled) |
+| Search public videos, channels, or playlists | `GET https://www.googleapis.com/youtube/v3/search?part=snippet&type=video\|channel\|playlist&q=...&order=...&safeSearch=moderate` (`strict` when Safe Mode is enabled; optional `publishedAfter`, and for videos `videoDuration` and `eventType`) |
 | Trending / popular by region | `GET https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,statistics,status&chart=mostPopular&regionCode=...` |
 | Supported country selector | `GET https://www.googleapis.com/youtube/v3/i18nRegions?part=snippet` |
 | Category choices by region | `GET https://www.googleapis.com/youtube/v3/videoCategories?part=snippet&regionCode=...` |
 | Popular videos in a selected category | `GET https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,statistics,status&chart=mostPopular&videoCategoryId=...&regionCode=...` |
 | Video details | `GET https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,statistics,status&id=...` |
 | Channel details | `GET https://www.googleapis.com/youtube/v3/channels?part=snippet,contentDetails,statistics&id=...` |
+| Channel videos | `GET https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails&playlistId={channel.uploads}` |
+| Channel playlists | `GET https://www.googleapis.com/youtube/v3/playlists?part=snippet,contentDetails&channelId=...` |
+| Public playlist videos | `GET https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails&playlistId=...` |
 
 The public client maps results into platform-independent `VideoSummary`,
 `VideoDetails`, and `ChannelDetails` DTOs. This replaces the recovered model types
@@ -221,6 +242,9 @@ authenticated YouTube Data API v3 connection:
 | Playlists | `playlists.list?part=snippet,contentDetails&mine=true` |
 | Playlist videos | `playlistItems.list?part=snippet,contentDetails&playlistId=...` |
 | Liked videos | `videos.list?part=snippet,contentDetails,statistics,status&myRating=like` |
+| Subscriptions feed | `subscriptions.list?mine=true` (10 per batch), then `channels.list?part=contentDetails&id=...` and `playlistItems.list` (5 recent uploads per channel) |
+| Create a private playlist | `playlists.insert?part=snippet,status` |
+| Save a video to a playlist | `playlistItems.insert?part=snippet` |
 
 Collections load in pages of up to 25 items and expose a load-more action when
 the API returns a next-page token. Watch History and Watch Later are explicitly
@@ -244,8 +268,10 @@ API key or on the retired WP8 scheduled agent.
 ## Account authorization architecture
 
 `OAuthDeviceAuthorizationService` uses Google OAuth 2.0 device authorization with
-the `https://www.googleapis.com/auth/youtube.upload` and
-`https://www.googleapis.com/auth/youtube.readonly` scopes:
+the `https://www.googleapis.com/auth/youtube` scope. Google's device flow
+[allows only](https://developers.google.com/identity/protocols/oauth2/limited-input-device#allowedscopes)
+`youtube` and `youtube.readonly` among the YouTube scopes, so `youtube` is the
+only device-flow scope that covers uploads and playlist changes:
 
 1. It obtains a short-lived device code and displays Google's verification URI and
    user code. The user completes authorization in a browser on another device; the
@@ -260,20 +286,20 @@ the `https://www.googleapis.com/auth/youtube.upload` and
    entries, avoiding mobile vault value-size limits. `GetValidAccessTokenAsync`
    refreshes an expiring access token without adding an API key.
 
-The Profile pivot uses the read-only scope to request the authorized channel,
-subscriptions, playlists, playlist videos, and liked videos. The upload scope is
-retained for the existing uploader. Tokens issued before the Profile pivot do
-not gain the new scope automatically; sign out and complete device sign-in again
-if Profile reports an authorization or insufficient-permission error.
+The Profile pivot and subscriptions feed read the authorized channel,
+subscriptions, playlists, playlist videos, and liked videos. Uploads and
+**Save to playlist** (`playlists.insert` and `playlistItems.insert`) use the same
+scope. The app makes account changes only on explicit user action. Tokens issued
+by earlier versions do not gain the new scope automatically; sign out and
+complete device sign-in again if a feature reports an authorization or
+insufficient-permission error.
 
 The **Upload** page uses a brokered UWP file picker, sends `snippet` and `status`
 metadata to `videos.insert`, and uploads the selected file in 256 KiB resumable
 chunks. It reports determinate byte progress and permits cancellation between
 chunks. The uploader requires completed OAuth authorization and never uses the
-public API key. The Profile pivot uses `youtube.readonly` for the authorized
-channel, subscriptions, playlists, playlist videos, and liked videos. Other
-account features must explicitly request the minimum OAuth scope and use a bearer
-access token. Examples include:
+public API key. Other account features must use a bearer access token. Examples
+include:
 
 ### Uploading a test video
 
@@ -315,13 +341,17 @@ watch-page responses (`get_video_info`, `fmt_stream_map`, and signed media URLs)
 Those paths are not carried forward.
 
 * **Direct media URLs and downloads are removed.** Data API v3 provides metadata,
-  not media streams. The details page opens YouTube's official HTTPS mobile watch
-  page in a UWP `WebView`, avoiding iframe-player configuration requirements on
-  Windows 10 Mobile. The normal YouTube watch URI remains the browser fallback. No
-  playback URL is extracted.
+  not media streams. The player loads YouTube's official embed page
+  (`https://www.youtube.com/embed/ID`) in a UWP `WebView`, sending the
+  `https://<package name>` Referer that YouTube's
+  [Required Minimum Functionality](https://developers.google.com/youtube/terms/required-minimum-functionality)
+  requires of WebView apps. It reads only the page's playback position and
+  state to support resume and the queue. When the embed reports an error, the
+  player switches to the official HTTPS mobile watch page. The normal YouTube
+  watch URI remains the browser fallback. No playback URL is extracted.
 * **Watch History and Watch Later have no equivalent public v3 collection API.**
-  They require a product redesign (for example, app-local state or a user-created
-  playlist where allowed); they are not silently emulated.
+  UniTube provides an app-local **Saved for later** list and queue instead;
+  they are not synced to YouTube.
 * **Favorites is not migrated as a global legacy feed.** Use a supported playlist
   workflow only after an explicit OAuth implementation.
 * **WP8 scheduled agents, Silverlight pages, BackgroundTransferService, Phone tasks,

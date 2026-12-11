@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Īpašs paldies</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Videoklipi</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanāli</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Atskaņošanas saraksti</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Jebkurš</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Šodien</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Šonedēļ</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Šomēnes</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Šogad</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Īsāki par 4 minūtēm</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>No 4 līdz 20 minūtēm</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Garāki par 20 minūtēm</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Tiešraidē tagad</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Gaidāmie</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Atbilstība</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Augšupielādes datums</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Skatījumu skaits</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Vērtējums</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Darbība neizdevās (kļūda {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Lokālā bibliotēka joprojām tiek ielādēta. Pēc brīža mēģiniet vēlreiz.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Lokālās bibliotēkas fails ir bojāts. Notīriet lokālo bibliotēku, lai sāktu no jauna.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube noraidīja atskaņošanas saraksta izmaiņas. Izrakstieties sadaļā Iestatījumi un pēc tam pierakstieties vēlreiz, lai piešķirtu atskaņošanas sarakstu atļauju.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Ievadiet atskaņošanas saraksta nosaukumu.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Atskaņošanas saraksts ir izveidots. Notiek videoklipa pievienošana...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Saglabāts sarakstā {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Šis videoklips jau bija saglabāts sarakstā {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>Saglabāti vēlākam: {0}, rindā: {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Videoklips {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Vai noņemt no šīs ierīces visus saglabātos videoklipus, rindu un atsākšanas pozīcijas?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Noņemt</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Atcelt</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>NOŅEMT NO SAGLABĀTAJIEM</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>SAGLABĀT VĒLĀKAM</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Pievienots rindai.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Atskaņošana tiks atsākta no {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANĀLS</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>ATSKAŅOŠANAS SARAKSTS</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>abonementi</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Jaunākās augšupielādes no jūsu abonementiem, kas tiek ielādētas pa 10 kanāliem, lai taupītu API kvotu. Ielādējiet vairāk, lai iekļautu vairāk kanālu.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>atskaņošanas saraksts</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Notiek ielāde...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Nav ko rādīt.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>Videoklipi: {0}</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Atsāk no {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Iegultais atskaņotājs šim videoklipam nav pieejams. Pārslēgts uz YouTube mobilo vietni.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Rinda ir beigusies.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>LOKĀLĀ BIBLIOTĒKA</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ABONEMENTU PLŪSMA</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Satura veids</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Augšupielādes datums</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Videoklipa ilgums</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Tiešraides statuss</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Kārtošanas secība</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>IELĀDĒT VAIRĀK</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>PIEVIENOT RINDAI</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>SAGLABĀT ATSKAŅOŠANAS SARAKSTĀ</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>SAGLABĀT VĒLĀKAM</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Atskaņošanai tiek izmantots oficiālais YouTube atskaņotājs ar mobilo vietni kā rezerves variantu. Netiek iegūti vai lejupielādēti multivides URL.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>bibliotēka</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Vēlākam saglabātie videoklipi, rinda un atsākšanas pozīcijas tiek glabāti tikai šajā ierīcē.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>saglabāts vēlākam</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>atskaņošanas rinda</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>NOŅEMT</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>PĀRVIETOT UZ AUGŠU</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>ATSKAŅOT RINDU</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>NOTĪRĪT LOKĀLO BIBLIOTĒKU</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>saglabāt atskaņošanas sarakstā</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Lai mainītu YouTube atskaņošanas sarakstus, ir vēlreiz jāpierakstās ar atskaņošanas sarakstu rakstīšanas atļauju.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Jaunā atskaņošanas saraksta nosaukums</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>IZVEIDOT PRIVĀTU ATSKAŅOŠANAS SARAKSTU UN SAGLABĀT</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>par</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>videoklipi</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>atskaņošanas saraksti</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>NĀKAMAIS</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBILĀ VIETNE</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 pieprasa YouTube konta pārvaldības piekļuvi, lai varētu izveidot atskaņošanas sarakstus un pievienot tiem videoklipus, kā arī lasīt jūsu profilu un augšupielādēt. Ja pierakstījāties ar agrāku versiju, pirms saglabāšanas atskaņošanas sarakstos izrakstieties un pierakstieties vēlreiz.</value>
+  </data>
 </root>

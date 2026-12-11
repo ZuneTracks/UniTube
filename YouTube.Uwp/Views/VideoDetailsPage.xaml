@@ -34,6 +34,9 @@
                         <Button x:Uid="WatchOnYouTubeButton" Content="WATCH ON YOUTUBE" Style="{StaticResource PhoneOutlineButtonStyle}" Click="WatchOnYouTubeButton_Click" />
                     </StackPanel>
                     <Button x:Uid="OpenChannelButton" Content="OPEN CHANNEL" Style="{StaticResource PhoneOutlineButtonStyle}" Click="OpenChannelButton_Click" HorizontalAlignment="Left" />
+                    <Button x:Uid="V2SaveLaterButton" x:Name="SaveLaterButton" Content="SAVE FOR LATER" Style="{StaticResource PhoneOutlineButtonStyle}" Click="SaveLater_Click" HorizontalAlignment="Left" IsEnabled="False" />
+                    <Button x:Uid="V2QueueButton" x:Name="QueueButton" Content="ADD TO QUEUE" Style="{StaticResource PhoneOutlineButtonStyle}" Click="Queue_Click" HorizontalAlignment="Left" IsEnabled="False" />
+                    <Button x:Uid="V2SavePlaylistButton" x:Name="SavePlaylistButton" Content="SAVE TO PLAYLIST" Style="{StaticResource PhoneOutlineButtonStyle}" Click="SavePlaylist_Click" HorizontalAlignment="Left" IsEnabled="False" />
                 </StackPanel>
                 <TextBlock x:Name="PlaybackStatusText" Style="{StaticResource PhoneMetadataStyle}" Margin="0,-10,0,16" TextWrapping="Wrap" />
                 <Border Background="{StaticResource PhoneSurfaceBrush}" Padding="14">
@@ -42,7 +45,7 @@
                         <TextBlock x:Name="DescriptionText" Foreground="{StaticResource PhoneSecondaryTextBrush}" Margin="0,8,0,0" TextWrapping="Wrap" />
                     </StackPanel>
                 </Border>
-                <TextBlock x:Uid="InAppPlaybackDescription" Text="In-app playback uses YouTube's official mobile watch page. This app does not extract or download media URLs." Style="{StaticResource PhoneMetadataStyle}" Margin="0,14,0,0" TextWrapping="Wrap" />
+                <TextBlock x:Uid="V2PlaybackDescription" Text="Playback uses YouTube's official player, with a mobile-site fallback. No media URLs are extracted or downloaded." Style="{StaticResource PhoneMetadataStyle}" Margin="0,14,0,0" TextWrapping="Wrap" />
             </StackPanel>
         </ScrollViewer>
     </Grid>

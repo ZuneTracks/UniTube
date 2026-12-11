@@ -4,6 +4,7 @@ using System.Globalization;
 using System.Net;
 using System.Net.Http;
 using System.Net.Http.Headers;
+using System.Text;
 using System.Threading.Tasks;
 using Windows.Data.Json;
 using YouTube.Uwp.Models;
@@ -92,7 +93,12 @@ namespace YouTube.Uwp.Services
             this.httpClient = httpClient;
         }
 
-        public async Task<DataPage<VideoSummary>> SearchVideosAsync(string query, string pageToken, int maxResults)
+        public Task<DataPage<VideoSummary>> SearchVideosAsync(string query, string pageToken, int maxResults)
+        {
+            return SearchVideosAsync(query, new VideoSearchOptions(), pageToken, maxResults);
+        }
+
+        public async Task<DataPage<VideoSummary>> SearchVideosAsync(string query, VideoSearchOptions options, string pageToken, int maxResults)
         {
             if (string.IsNullOrWhiteSpace(query))
             {
@@ -101,10 +107,13 @@ namespace YouTube.Uwp.Services
 
             Dictionary<string, string> parameters = CreatePageParameters(pageToken, maxResults);
             parameters.Add("part", "snippet");
-            parameters.Add("type", "video");
+            if (options == null)
+            {
+                throw new ArgumentNullException("options");
+            }
+            options.AddParameters(parameters);
             parameters.Add("q", query.Trim());
             parameters.Add("safeSearch", safeModeProvider != null && safeModeProvider() ? "strict" : "moderate");
-            parameters.Add("order", "relevance");
 
             JsonObject response = await GetPublicJsonAsync("search", parameters);
             JsonArray items = response.GetNamedArray("items", new JsonArray());
@@ -114,10 +123,12 @@ namespace YouTube.Uwp.Services
             {
                 JsonObject item = items.GetObjectAt((uint)index);
                 JsonObject identifier = item.GetNamedObject("id", new JsonObject());
-                string videoId = identifier.GetNamedString("videoId", string.Empty);
-                if (!string.IsNullOrWhiteSpace(videoId))
+                string id = identifier.GetNamedString(options.ContentType + "Id", string.Empty);
+                if (!string.IsNullOrWhiteSpace(id))
                 {
-                    results.Add(MapVideoSummary(videoId, item.GetNamedObject("snippet", new JsonObject())));
+                    VideoSummary summary = MapVideoSummary(id, item.GetNamedObject("snippet", new JsonObject()));
+                    summary.ResourceKind = options.ContentType;
+                    results.Add(summary);
                 }
             }
 
@@ -327,11 +338,18 @@ namespace YouTube.Uwp.Services
 
         public async Task<DataPage<PlaylistSummary>> GetPlaylistsAsync(string pageToken, int maxResults)
         {
+            return await GetPlaylistsAsync(null, pageToken, maxResults);
+        }
+
+        public async Task<DataPage<PlaylistSummary>> GetPlaylistsAsync(string channelId, string pageToken, int maxResults)
+        {
             Dictionary<string, string> parameters = CreatePageParameters(pageToken, maxResults);
             parameters.Add("part", "snippet,contentDetails");
-            parameters.Add("mine", "true");
+            parameters.Add(string.IsNullOrEmpty(channelId) ? "mine" : "channelId", string.IsNullOrEmpty(channelId) ? "true" : channelId);
 
-            JsonObject response = await GetAuthenticatedJsonAsync("playlists", parameters);
+            JsonObject response = string.IsNullOrEmpty(channelId)
+                ? await GetAuthenticatedJsonAsync("playlists", parameters)
+                : await GetPublicJsonAsync("playlists", parameters);
             JsonArray items = response.GetNamedArray("items", new JsonArray());
             List<PlaylistSummary> results = new List<PlaylistSummary>();
             for (int index = 0; index < items.Count; index++)
@@ -353,10 +371,16 @@ namespace YouTube.Uwp.Services
             return new DataPage<PlaylistSummary>(results, response.GetNamedString("nextPageToken", string.Empty));
         }
 
-        public async Task<DataPage<VideoSummary>> GetPlaylistVideosAsync(
+        public Task<DataPage<VideoSummary>> GetPlaylistVideosAsync(
             string playlistId,
             string pageToken,
             int maxResults)
+        {
+            return GetPlaylistVideosAsync(playlistId, pageToken, maxResults, true);
+        }
+
+        public async Task<DataPage<VideoSummary>> GetPlaylistVideosAsync(
+            string playlistId, string pageToken, int maxResults, bool authenticated)
         {
             if (string.IsNullOrWhiteSpace(playlistId))
             {
@@ -367,7 +391,9 @@ namespace YouTube.Uwp.Services
             parameters.Add("part", "snippet,contentDetails");
             parameters.Add("playlistId", playlistId);
 
-            JsonObject response = await GetAuthenticatedJsonAsync("playlistItems", parameters);
+            JsonObject response = authenticated
+                ? await GetAuthenticatedJsonAsync("playlistItems", parameters)
+                : await GetPublicJsonAsync("playlistItems", parameters);
             JsonArray items = response.GetNamedArray("items", new JsonArray());
             List<VideoSummary> results = new List<VideoSummary>();
             for (int index = 0; index < items.Count; index++)
@@ -384,7 +410,11 @@ namespace YouTube.Uwp.Services
 
                 if (!string.IsNullOrWhiteSpace(videoId))
                 {
-                    results.Add(MapVideoSummary(videoId, snippet));
+                    VideoSummary video = MapVideoSummary(videoId, snippet);
+                    video.ChannelId = snippet.GetNamedString("videoOwnerChannelId", video.ChannelId);
+                    video.ChannelTitle = snippet.GetNamedString("videoOwnerChannelTitle", video.ChannelTitle);
+                    video.PublishedAt = ParseDate(contentDetails.GetNamedString("videoPublishedAt", string.Empty)) ?? video.PublishedAt;
+                    results.Add(video);
                 }
             }
 
@@ -411,6 +441,140 @@ namespace YouTube.Uwp.Services
             }
 
             return new DataPage<VideoSummary>(results, response.GetNamedString("nextPageToken", string.Empty));
+        }
+
+        public async Task<IReadOnlyList<VideoSummary>> GetVideosAsync(IReadOnlyList<string> ids)
+        {
+            List<VideoSummary> videos = new List<VideoSummary>();
+            for (int offset = 0; offset < ids.Count; offset += 50)
+            {
+                List<string> batch = new List<string>();
+                for (int i = offset; i < Math.Min(offset + 50, ids.Count); i++)
+                {
+                    batch.Add(ids[i]);
+                }
+                JsonObject response = await GetPublicJsonAsync("videos", new Dictionary<string, string>
+                {
+                    { "part", "snippet" }, { "id", string.Join(",", batch) }
+                });
+                JsonArray items = response.GetNamedArray("items", new JsonArray());
+                for (uint i = 0; i < items.Count; i++)
+                {
+                    JsonObject item = items.GetObjectAt(i);
+                    videos.Add(MapVideoSummary(item.GetNamedString("id"), item.GetNamedObject("snippet")));
+                }
+            }
+            return videos;
+        }
+
+        public async Task<DataPage<VideoSummary>> GetSubscriptionFeedAsync(string pageToken)
+        {
+            // Batch channels rather than issuing expensive search.list calls per subscription.
+            DataPage<SubscriptionSummary> subscriptions = await GetSubscriptionsAsync(pageToken, 10);
+            List<string> channelIds = new List<string>();
+            foreach (SubscriptionSummary subscription in subscriptions.Items)
+            {
+                if (!string.IsNullOrEmpty(subscription.ChannelId))
+                {
+                    channelIds.Add(subscription.ChannelId);
+                }
+            }
+            List<VideoSummary> videos = new List<VideoSummary>();
+            if (channelIds.Count > 0)
+            {
+                JsonObject response = await GetPublicJsonAsync("channels", new Dictionary<string, string>
+                {
+                    { "part", "contentDetails" }, { "id", string.Join(",", channelIds) }
+                });
+                JsonArray channels = response.GetNamedArray("items", new JsonArray());
+                for (uint i = 0; i < channels.Count; i++)
+                {
+                    string uploads = channels.GetObjectAt(i).GetNamedObject("contentDetails", new JsonObject())
+                        .GetNamedObject("relatedPlaylists", new JsonObject()).GetNamedString("uploads", string.Empty);
+                    if (!string.IsNullOrEmpty(uploads))
+                    {
+                        try
+                        {
+                            DataPage<VideoSummary> page = await GetPlaylistVideosAsync(uploads, null, 5, false);
+                            videos.AddRange(page.Items);
+                        }
+                        catch (YouTubeApiException exception) when (exception.StatusCode == HttpStatusCode.NotFound)
+                        {
+                            // Channels without public uploads return 404 for their uploads playlist; skip them.
+                        }
+                    }
+                }
+            }
+            videos.Sort((left, right) => Nullable.Compare(right.PublishedAt, left.PublishedAt));
+            return new DataPage<VideoSummary>(videos, subscriptions.NextPageToken);
+        }
+
+        public async Task<string> CreatePlaylistAsync(string title)
+        {
+            if (string.IsNullOrWhiteSpace(title))
+            {
+                throw new ArgumentException(Localizer.Get("V2.PlaylistTitleRequired"));
+            }
+            JsonObject snippet = new JsonObject { { "title", JsonValue.CreateStringValue(title.Trim()) } };
+            JsonObject status = new JsonObject { { "privacyStatus", JsonValue.CreateStringValue("private") } };
+            JsonObject response = await PostAuthenticatedJsonAsync("playlists", "snippet,status",
+                new JsonObject { { "snippet", snippet }, { "status", status } });
+            return response.GetNamedString("id");
+        }
+
+        public async Task AddToPlaylistAsync(string playlistId, string videoId)
+        {
+            if (string.IsNullOrWhiteSpace(playlistId) || string.IsNullOrWhiteSpace(videoId))
+            {
+                throw new ArgumentException(Localizer.Get("DataApi.PlaylistIdRequired"));
+            }
+            JsonObject resource = new JsonObject
+            {
+                { "kind", JsonValue.CreateStringValue("youtube#video") },
+                { "videoId", JsonValue.CreateStringValue(videoId) }
+            };
+            JsonObject snippet = new JsonObject
+            {
+                { "playlistId", JsonValue.CreateStringValue(playlistId) }, { "resourceId", resource }
+            };
+            await PostAuthenticatedJsonAsync("playlistItems", "snippet", new JsonObject { { "snippet", snippet } });
+        }
+
+        private async Task<JsonObject> PostAuthenticatedJsonAsync(string resource, string part, JsonObject body)
+        {
+            string token = accessTokenProvider == null ? null : await accessTokenProvider();
+            if (string.IsNullOrWhiteSpace(token))
+            {
+                throw new OAuthException(Localizer.Get("DataApi.AccessTokenMissing"));
+            }
+            using (HttpRequestMessage request = new HttpRequestMessage(HttpMethod.Post,
+                BuildUri(resource, new Dictionary<string, string> { { "part", part } })))
+            {
+                request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
+                request.Content = new StringContent(body.Stringify(), Encoding.UTF8, "application/json");
+                using (HttpResponseMessage response = await httpClient.SendAsync(request))
+                {
+                    string content = await response.Content.ReadAsStringAsync();
+                    if (!response.IsSuccessStatusCode)
+                    {
+                        // Only missing-scope failures need re-consent; quota and ownership errors keep YouTube's detail.
+                        if (response.StatusCode == HttpStatusCode.Unauthorized
+                            || (response.StatusCode == HttpStatusCode.Forbidden
+                                && (content.IndexOf("insufficientPermissions", StringComparison.OrdinalIgnoreCase) >= 0
+                                    || content.IndexOf("ACCESS_TOKEN_SCOPE_INSUFFICIENT", StringComparison.OrdinalIgnoreCase) >= 0)))
+                        {
+                            throw new OAuthException(Localizer.Get("V2.PlaylistPermission"));
+                        }
+                        throw new YouTubeApiException(response.StatusCode, content);
+                    }
+                    JsonObject result;
+                    if (!JsonObject.TryParse(content, out result))
+                    {
+                        throw new YouTubeApiResponseException(Localizer.Get("DataApi.InvalidAuthenticatedResponse"));
+                    }
+                    return result;
+                }
+            }
         }
 
         private async Task<JsonObject> GetPublicJsonAsync(string resource, IDictionary<string, string> parameters)

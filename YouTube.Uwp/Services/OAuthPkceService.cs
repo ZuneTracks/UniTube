@@ -11,7 +11,7 @@ namespace YouTube.Uwp.Services
     {
         public const string YouTubeUploadScope = "https://www.googleapis.com/auth/youtube.upload";
         public const string YouTubeReadonlyScope = "https://www.googleapis.com/auth/youtube.readonly";
-        public const string YouTubeDeviceAuthorizationScope = YouTubeUploadScope + " " + YouTubeReadonlyScope;
+        public const string YouTubeDeviceAuthorizationScope = "https://www.googleapis.com/auth/youtube";
         private const string DeviceAuthorizationEndpoint = "https://oauth2.googleapis.com/device/code";
         private const string TokenEndpoint = "https://oauth2.googleapis.com/token";
         private const string TokenAccessResource = "YourTube.OAuthToken.Access";

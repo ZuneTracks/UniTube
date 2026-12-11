@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Besonderer Dank</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Videos</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanäle</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Playlists</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Beliebig</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Heute</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Diese Woche</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Diesen Monat</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Dieses Jahr</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Unter 4 Minuten</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 bis 20 Minuten</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Über 20 Minuten</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Jetzt live</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Demnächst</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Relevanz</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Upload-Datum</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Aufrufe</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Bewertung</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Der Vorgang ist fehlgeschlagen (Fehler {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Die lokale Bibliothek wird noch geladen. Versuchen Sie es gleich noch einmal.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Die Datei der lokalen Bibliothek ist beschädigt. Leeren Sie die lokale Bibliothek, um neu zu beginnen.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube hat die Playlist-Änderung abgelehnt. Melden Sie sich in den Einstellungen ab und dann erneut an, um die Playlist-Berechtigung zu erteilen.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Geben Sie einen Playlist-Titel ein.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Playlist erstellt. Video wird hinzugefügt...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>In {0} gespeichert.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Dieses Video wurde bereits in {0} gespeichert.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} für später gespeichert, {1} in der Warteschlange.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Alle gespeicherten Videos, die Warteschlange und die Fortsetzungspositionen von diesem Gerät entfernen?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>AUS GESPEICHERTEN ENTFERNEN</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>FÜR SPÄTER SPEICHERN</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Zur Warteschlange hinzugefügt.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Die Wiedergabe wird bei {0} fortgesetzt.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANAL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>PLAYLIST</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>abonnements</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Neue Uploads aus Ihren Abonnements, jeweils 10 Kanäle auf einmal geladen, um API-Kontingent zu sparen. Laden Sie mehr, um weitere Kanäle einzubeziehen.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>playlist</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Wird geladen...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Nichts anzuzeigen.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} Videos</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Fortsetzung bei {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Der eingebettete Player ist für dieses Video nicht verfügbar. Es wurde zur mobilen YouTube-Website gewechselt.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Die Warteschlange ist beendet.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>LOKALE BIBLIOTHEK</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ABONNEMENT-FEED</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Inhaltstyp</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Upload-Datum</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Videodauer</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Live-Status</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Sortierung</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>MEHR LADEN</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ZUR WARTESCHLANGE HINZUFÜGEN</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>IN PLAYLIST SPEICHERN</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>FÜR SPÄTER SPEICHERN</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Die Wiedergabe verwendet den offiziellen YouTube-Player mit der mobilen Website als Ausweichlösung. Es werden keine Medien-URLs extrahiert oder heruntergeladen.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>bibliothek</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>„Für später gespeichert“, Warteschlange und Fortsetzungspositionen werden nur auf diesem Gerät gespeichert.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>für später gespeichert</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>wiedergabewarteschlange</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ENTFERNEN</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>NACH OBEN</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>WARTESCHLANGE ABSPIELEN</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>LOKALE BIBLIOTHEK LEEREN</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>in playlist speichern</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Änderungen an YouTube-Playlists erfordern eine erneute Anmeldung mit Schreibberechtigung für Playlists.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Titel der neuen Playlist</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>PRIVATE PLAYLIST ERSTELLEN UND SPEICHERN</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>info</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>videos</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>playlists</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>WEITER</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBILE WEBSITE</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 fordert Zugriff auf die Verwaltung Ihres YouTube-Kontos an, um Playlists zu erstellen und ihnen Videos hinzuzufügen sowie Ihr Profil zu lesen und hochzuladen. Wenn Sie sich mit einer früheren Version angemeldet haben, melden Sie sich ab und erneut an, bevor Sie in Playlists speichern.</value>
+  </data>
 </root>

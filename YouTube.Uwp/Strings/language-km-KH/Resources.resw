@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>សូមថ្លែងអំណរគុណពិសេស</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>វីដេអូ</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>ឆានែល</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>បញ្ជីចាក់</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>ណាមួយ</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>ថ្ងៃនេះ</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>សប្តាហ៍នេះ</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>ខែនេះ</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>ឆ្នាំនេះ</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>តិចជាង 4 នាទី</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 ដល់ 20 នាទី</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>លើសពី 20 នាទី</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>កំពុងផ្សាយផ្ទាល់</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>នាពេលខាងមុខ</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>ភាពពាក់ព័ន្ធ</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>កាលបរិច្ឆេទបង្ហោះ</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>ចំនួនមើល</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>ការវាយតម្លៃ</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>ប្រតិបត្តិការបានបរាជ័យ (កំហុស {0})។</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>បណ្ណាល័យមូលដ្ឋាននៅតែកំពុងផ្ទុក។ សូមព្យាយាមម្តងទៀតបន្តិចទៀត។</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>ឯកសារបណ្ណាល័យមូលដ្ឋានត្រូវបានខូច។ សម្អាតបណ្ណាល័យមូលដ្ឋាន ដើម្បីចាប់ផ្តើមឡើងវិញ។</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube បានបដិសេធការផ្លាស់ប្តូរបញ្ជីចាក់។ ចេញនៅក្នុងការកំណត់ បន្ទាប់មកចូលម្តងទៀត ដើម្បីផ្តល់ការអនុញ្ញាតបញ្ជីចាក់។</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>បញ្ចូលចំណងជើងបញ្ជីចាក់។</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>បានបង្កើតបញ្ជីចាក់។ កំពុងបន្ថែមវីដេអូ...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>បានរក្សាទុកទៅ {0}។</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>វីដេអូនេះត្រូវបានរក្សាទុកទៅ {0} រួចហើយ។</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} បានរក្សាទុកសម្រាប់ពេលក្រោយ, {1} នៅក្នុងជួរ។</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>វីដេអូ {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>លុបវីដេអូដែលបានរក្សាទុកទាំងអស់ ជួរ និងទីតាំងបន្តចាក់ ចេញពីឧបករណ៍នេះឬ?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>លុប</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>បោះបង់</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>លុបចេញពីការរក្សាទុក</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>រក្សាទុកសម្រាប់ពេលក្រោយ</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>បានបន្ថែមទៅជួរ។</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>ការចាក់នឹងបន្តនៅ {0}។</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>ឆានែល</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>បញ្ជីចាក់</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>ការជាវ</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>ការបង្ហោះថ្មីៗពីការជាវរបស់អ្នក ផ្ទុកម្តង 10 ឆានែល ដើម្បីសន្សំកូតា API។ ផ្ទុកបន្ថែម ដើម្បីរួមបញ្ចូលឆានែលច្រើនទៀត។</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>បញ្ជីចាក់</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>កំពុងផ្ទុក...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>គ្មានអ្វីត្រូវបង្ហាញទេ។</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>វីដេអូ {0}</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>កំពុងបន្តនៅ {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>កម្មវិធីចាក់ដែលបង្កប់មិនមានសម្រាប់វីដេអូនេះទេ។ បានប្តូរទៅគេហទំព័រទូរសព្ទចល័តរបស់ YouTube។</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>ជួរបានបញ្ចប់។</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>បណ្ណាល័យមូលដ្ឋាន</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ព័ត៌មានការជាវ</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>ប្រភេទមាតិកា</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>កាលបរិច្ឆេទបង្ហោះ</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>រយៈពេលវីដេអូ</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>ស្ថានភាពផ្សាយផ្ទាល់</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>លំដាប់តម្រៀប</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>ផ្ទុកបន្ថែម</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>បន្ថែមទៅជួរ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>រក្សាទុកទៅបញ្ជីចាក់</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>រក្សាទុកសម្រាប់ពេលក្រោយ</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>ការចាក់ប្រើកម្មវិធីចាក់ផ្លូវការរបស់ YouTube ដោយមានគេហទំព័រទូរសព្ទចល័តជាជម្រើសបម្រុង។ មិនមាន URL មេឌៀណាមួយត្រូវបានទាញចេញ ឬទាញយកទេ។</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>បណ្ណាល័យ</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>វីដេអូដែលរក្សាទុកសម្រាប់ពេលក្រោយ ជួរ និងទីតាំងបន្តចាក់ ត្រូវបានរក្សាទុកតែនៅលើឧបករណ៍នេះប៉ុណ្ណោះ។</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>បានរក្សាទុកសម្រាប់ពេលក្រោយ</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>ជួរចាក់</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>លុប</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ផ្លាស់ទីឡើងលើ</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>ចាក់ជួរ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>សម្អាតបណ្ណាល័យមូលដ្ឋាន</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>រក្សាទុកទៅបញ្ជីចាក់</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>ការផ្លាស់ប្តូរបញ្ជីចាក់ YouTube តម្រូវឱ្យចូលម្តងទៀត ដោយមានការអនុញ្ញាតសរសេរបញ្ជីចាក់។</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>ចំណងជើងបញ្ជីចាក់ថ្មី</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>បង្កើតបញ្ជីចាក់ឯកជន ហើយរក្សាទុក</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>អំពី</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>វីដេអូ</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>បញ្ជីចាក់</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>បន្ទាប់</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>គេហទំព័រទូរសព្ទចល័ត</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 ស្នើសុំសិទ្ធិគ្រប់គ្រងគណនី YouTube ដើម្បីឱ្យវាអាចបង្កើតបញ្ជីចាក់ និងបន្ថែមវីដេអូទៅក្នុងនោះ ព្រមទាំងអានប្រវត្តិរូបរបស់អ្នក និងបង្ហោះ។ ប្រសិនបើអ្នកបានចូលជាមួយកំណែមុន សូមចេញ ហើយចូលម្តងទៀត មុនពេលរក្សាទុកទៅបញ្ជីចាក់។</value>
+  </data>
 </root>

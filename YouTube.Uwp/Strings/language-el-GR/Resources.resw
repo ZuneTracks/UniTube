@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Ιδιαίτερες ευχαριστίες</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Βίντεο</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Κανάλια</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Λίστες αναπαραγωγής</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Οποιοδήποτε</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Σήμερα</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Αυτήν την εβδομάδα</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Αυτόν τον μήνα</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Φέτος</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Κάτω από 4 λεπτά</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 έως 20 λεπτά</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Πάνω από 20 λεπτά</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Ζωντανά τώρα</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Προσεχώς</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Συνάφεια</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Ημερομηνία ανεβάσματος</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Αριθμός προβολών</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Βαθμολογία</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Η λειτουργία απέτυχε (σφάλμα {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Η τοπική βιβλιοθήκη φορτώνεται ακόμα. Δοκιμάστε ξανά σε λίγο.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Το αρχείο της τοπικής βιβλιοθήκης είναι κατεστραμμένο. Εκκαθαρίστε την τοπική βιβλιοθήκη για να ξεκινήσετε από την αρχή.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>Το YouTube απέρριψε την αλλαγή στη λίστα αναπαραγωγής. Αποσυνδεθείτε από τις Ρυθμίσεις και, στη συνέχεια, συνδεθείτε ξανά για να παραχωρήσετε δικαίωμα για λίστες αναπαραγωγής.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Εισαγάγετε τίτλο λίστας αναπαραγωγής.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Η λίστα αναπαραγωγής δημιουργήθηκε. Προσθήκη του βίντεο...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Αποθηκεύτηκε στο {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Αυτό το βίντεο είχε ήδη αποθηκευτεί στο {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} αποθηκευμένα για αργότερα, {1} στην ουρά.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Βίντεο {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Να καταργηθούν όλα τα αποθηκευμένα βίντεο, η ουρά και οι θέσεις συνέχισης από αυτήν τη συσκευή;</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Κατάργηση</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Άκυρο</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ΚΑΤΑΡΓΗΣΗ ΑΠΟ ΤΑ ΑΠΟΘΗΚΕΥΜΕΝΑ</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>ΑΠΟΘΗΚΕΥΣΗ ΓΙΑ ΑΡΓΟΤΕΡΑ</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Προστέθηκε στην ουρά.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Η αναπαραγωγή θα συνεχιστεί από το {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>ΚΑΝΑΛΙ</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>ΛΙΣΤΑ ΑΝΑΠΑΡΑΓΩΓΗΣ</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>συνδρομές</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Πρόσφατα ανεβάσματα από τις συνδρομές σας, που φορτώνονται ανά 10 κανάλια για εξοικονόμηση του ορίου API. Φορτώστε περισσότερα για να συμπεριλάβετε περισσότερα κανάλια.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>λίστα αναπαραγωγής</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Φόρτωση...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Δεν υπάρχει τίποτα για εμφάνιση.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} βίντεο</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Συνέχιση από το {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Το ενσωματωμένο πρόγραμμα αναπαραγωγής δεν είναι διαθέσιμο για αυτό το βίντεο. Έγινε μετάβαση στον ιστότοπο του YouTube για κινητά.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Η ουρά ολοκληρώθηκε.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ΤΟΠΙΚΗ ΒΙΒΛΙΟΘΗΚΗ</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ΡΟΗ ΣΥΝΔΡΟΜΩΝ</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Τύπος περιεχομένου</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Ημερομηνία ανεβάσματος</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Διάρκεια βίντεο</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Κατάσταση ζωντανής μετάδοσης</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Σειρά ταξινόμησης</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>ΦΟΡΤΩΣΗ ΠΕΡΙΣΣΟΤΕΡΩΝ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ΠΡΟΣΘΗΚΗ ΣΤΗΝ ΟΥΡΑ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>ΑΠΟΘΗΚΕΥΣΗ ΣΕ ΛΙΣΤΑ ΑΝΑΠΑΡΑΓΩΓΗΣ</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>ΑΠΟΘΗΚΕΥΣΗ ΓΙΑ ΑΡΓΟΤΕΡΑ</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Η αναπαραγωγή χρησιμοποιεί το επίσημο πρόγραμμα αναπαραγωγής του YouTube, με εναλλακτική λύση τον ιστότοπο για κινητά. Δεν εξάγονται ούτε λαμβάνονται διευθύνσεις URL πολυμέσων.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>βιβλιοθήκη</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Τα αποθηκευμένα για αργότερα, η ουρά και οι θέσεις συνέχισης αποθηκεύονται μόνο σε αυτήν τη συσκευή.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>αποθηκευμένα για αργότερα</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>ουρά αναπαραγωγής</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ΚΑΤΑΡΓΗΣΗ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ΜΕΤΑΚΙΝΗΣΗ ΠΑΝΩ</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>ΑΝΑΠΑΡΑΓΩΓΗ ΟΥΡΑΣ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ΕΚΚΑΘΑΡΙΣΗ ΤΟΠΙΚΗΣ ΒΙΒΛΙΟΘΗΚΗΣ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>αποθήκευση σε λίστα αναπαραγωγής</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Οι αλλαγές σε λίστες αναπαραγωγής του YouTube απαιτούν νέα σύνδεση με δικαίωμα εγγραφής σε λίστες αναπαραγωγής.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Τίτλος νέας λίστας αναπαραγωγής</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>ΔΗΜΙΟΥΡΓΙΑ ΙΔΙΩΤΙΚΗΣ ΛΙΣΤΑΣ ΑΝΑΠΑΡΑΓΩΓΗΣ ΚΑΙ ΑΠΟΘΗΚΕΥΣΗ</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>πληροφορίες</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>βίντεο</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>λίστες αναπαραγωγής</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>ΕΠΟΜΕΝΟ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>ΙΣΤΟΤΟΠΟΣ ΓΙΑ ΚΙΝΗΤΑ</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>Το UniTube 2.0 ζητά πρόσβαση διαχείρισης λογαριασμού YouTube, ώστε να μπορεί να δημιουργεί λίστες αναπαραγωγής και να προσθέτει βίντεο σε αυτές, καθώς και να διαβάζει το προφίλ σας και να ανεβάζει βίντεο. Αν συνδεθήκατε με προηγούμενη έκδοση, αποσυνδεθείτε και συνδεθείτε ξανά πριν από την αποθήκευση σε λίστες αναπαραγωγής.</value>
+  </data>
 </root>

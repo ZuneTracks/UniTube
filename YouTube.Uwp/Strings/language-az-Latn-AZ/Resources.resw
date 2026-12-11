@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Xüsusi təşəkkürlər</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Videolar</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanallar</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Pleylistlər</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>İstənilən</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Bu gün</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Bu həftə</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Bu ay</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Bu il</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 dəqiqədən az</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 ilə 20 dəqiqə arası</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 dəqiqədən çox</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>İndi canlı</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Gələcək</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Uyğunluq</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Yüklənmə tarixi</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Baxış sayı</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Reytinq</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Əməliyyat uğursuz oldu (xəta {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Yerli kitabxana hələ yüklənir. Bir azdan yenidən cəhd edin.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Yerli kitabxana faylı zədələnib. Yenidən başlamaq üçün yerli kitabxananı təmizləyin.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube pleylist dəyişikliyini rədd etdi. Ayarlarda çıxış edin, sonra pleylist icazəsi vermək üçün yenidən daxil olun.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Pleylist başlığını daxil edin.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Pleylist yaradıldı. Video əlavə olunur...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Saxlanıldı: {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Bu video artıq saxlanılıb: {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>Sonraya saxlanılıb: {0}, növbədə: {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Bütün saxlanılmış videolar, növbə və davam etmə mövqeləri bu cihazdan silinsin?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Ləğv edin</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>SAXLANILANLARDAN SİL</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>SONRAYA SAXLA</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Növbəyə əlavə edildi.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Oxutma {0} anından davam edəcək.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANAL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>PLEYLİST</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>abunələr</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Abunələrinizdən son yükləmələr; API kvotasına qənaət etmək üçün bir dəfəyə 10 kanal yüklənir. Daha çox kanal daxil etmək üçün daha çox yükləyin.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>pleylist</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Yüklənir...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Göstəriləcək heç nə yoxdur.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} video</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>{0} anından davam edilir...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Bu video üçün daxili pleyer əlçatan deyil. YouTube mobil saytına keçildi.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Növbə bitdi.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>YERLİ KİTABXANA</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ABUNƏ LENTİ</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Məzmun növü</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Yüklənmə tarixi</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Video müddəti</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Canlı status</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Sıralama qaydası</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>DAHA ÇOX YÜKLƏ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>NÖVBƏYƏ ƏLAVƏ ET</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>PLEYLİSTƏ SAXLA</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>SONRAYA SAXLA</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Oxutma YouTube-un rəsmi pleyerindən istifadə edir, ehtiyat variant kimi mobil sayt işlədilir. Heç bir media URL-i çıxarılmır və ya endirilmir.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>kitabxana</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Sonraya saxlanılanlar, növbə və davam etmə mövqeləri yalnız bu cihazda saxlanılır.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>sonraya saxlanılanlar</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>oxutma növbəsi</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>SİL</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>YUXARI KÖÇÜR</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>NÖVBƏNİ OXUT</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>YERLİ KİTABXANANI TƏMİZLƏ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>pleylistə saxla</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube pleylist dəyişiklikləri pleylistə yazma icazəsi ilə yenidən daxil olmağı tələb edir.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Yeni pleylist başlığı</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>ŞƏXSİ PLEYLİST YARAT VƏ SAXLA</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>haqqında</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>videolar</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>pleylistlər</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>NÖVBƏTİ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBİL SAYT</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 pleylistlər yaratmaq və onlara video əlavə etmək, həmçinin profilinizi oxumaq və yükləmə etmək üçün YouTube hesabının idarə edilməsinə giriş istəyir. Əvvəlki versiya ilə daxil olmusunuzsa, pleylistlərə saxlamazdan əvvəl çıxış edib yenidən daxil olun.</value>
+  </data>
 </root>

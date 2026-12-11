@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Особлива подяка</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Відео</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Канали</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Списки відтворення</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Будь-який</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Сьогодні</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Цього тижня</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Цього місяця</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Цього року</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>До 4 хвилин</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>Від 4 до 20 хвилин</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Понад 20 хвилин</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Наживо зараз</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Заплановані</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Релевантність</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Дата завантаження</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Кількість переглядів</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Оцінка</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Не вдалося виконати операцію (помилка {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Локальна бібліотека ще завантажується. Спробуйте ще раз за мить.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Файл локальної бібліотеки пошкоджено. Очистьте локальну бібліотеку, щоб почати заново.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube відхилив зміну списку відтворення. Вийдіть у налаштуваннях, а потім увійдіть знову, щоб надати дозвіл на списки відтворення.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Введіть назву списку відтворення.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Список відтворення створено. Додавання відео...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Збережено в {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Це відео вже збережено в {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>Збережено на потім: {0}, у черзі: {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Відео {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Видалити з цього пристрою всі збережені відео, чергу та позиції відновлення?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ВИДАЛИТИ ЗІ ЗБЕРЕЖЕНИХ</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>ЗБЕРЕГТИ НА ПОТІМ</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Додано до черги.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Відтворення продовжиться з {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>КАНАЛ</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>СПИСОК ВІДТВОРЕННЯ</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>підписки</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Нещодавні завантаження з ваших підписок; щоб заощадити квоту API, канали завантажуються по 10 за раз. Завантажте ще, щоб охопити більше каналів.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>список відтворення</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Завантаження...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Тут нічого немає.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} відео</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Продовження з {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Вбудований програвач недоступний для цього відео. Виконано перехід на мобільний сайт YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Чергу завершено.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ЛОКАЛЬНА БІБЛІОТЕКА</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>СТРІЧКА ПІДПИСОК</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Тип вмісту</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Дата завантаження</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Тривалість відео</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Статус трансляції</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Порядок сортування</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>ЗАВАНТАЖИТИ ЩЕ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ДОДАТИ ДО ЧЕРГИ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>ЗБЕРЕГТИ В СПИСОК ВІДТВОРЕННЯ</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>ЗБЕРЕГТИ НА ПОТІМ</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Для відтворення використовується офіційний програвач YouTube із резервним переходом на мобільний сайт. URL-адреси медіа не витягуються й не завантажуються.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>бібліотека</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Збережене на потім, черга та позиції відновлення зберігаються лише на цьому пристрої.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>збережене на потім</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>черга відтворення</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ВИДАЛИТИ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ПЕРЕМІСТИТИ ВГОРУ</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>ВІДТВОРИТИ ЧЕРГУ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ОЧИСТИТИ ЛОКАЛЬНУ БІБЛІОТЕКУ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>зберегти в список відтворення</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Для змін у списках відтворення YouTube потрібно знову ввійти з дозволом на запис списків відтворення.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Назва нового списку відтворення</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>СТВОРИТИ ПРИВАТНИЙ СПИСОК ВІДТВОРЕННЯ Й ЗБЕРЕГТИ</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>про канал</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>відео</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>списки відтворення</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>ДАЛІ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>МОБІЛЬНИЙ САЙТ</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 запитує доступ до керування обліковим записом YouTube, щоб створювати списки відтворення й додавати до них відео, а також читати ваш профіль і завантажувати відео. Якщо ви ввійшли в попередній версії, вийдіть і ввійдіть знову, перш ніж зберігати в списки відтворення.</value>
+  </data>
 </root>

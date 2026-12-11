@@ -1,4 +1,4 @@
-<Page
+﻿<Page
     x:Class="YouTube.Uwp.Views.VideoPlayerPage"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
@@ -24,9 +24,13 @@
         <TextBlock x:Name="StatusText" Grid.Row="2" Style="{StaticResource PhoneMetadataStyle}" Margin="16,10,16,10" TextWrapping="Wrap" />
         <WebView x:Name="PlayerWebView" Grid.Row="3" NavigationCompleted="PlayerWebView_NavigationCompleted" NavigationFailed="PlayerWebView_NavigationFailed" />
         <Border Grid.Row="4" Background="{StaticResource PhoneHeaderBrush}" Padding="12,8">
-            <StackPanel Orientation="Horizontal">
-                <Button x:Uid="OpenInBrowserButton" Content="OPEN IN BROWSER" Style="{StaticResource PhoneOutlineButtonStyle}" Click="OpenInBrowserButton_Click" />
-            </StackPanel>
+            <ScrollViewer HorizontalScrollBarVisibility="Hidden" HorizontalScrollMode="Auto" VerticalScrollBarVisibility="Disabled" VerticalScrollMode="Disabled">
+                <StackPanel Orientation="Horizontal">
+                    <Button x:Uid="V2NextButton" x:Name="NextButton" Content="NEXT" Style="{StaticResource PhoneActionButtonStyle}" Click="NextButton_Click" Visibility="Collapsed" Margin="0,0,8,0" />
+                    <Button x:Uid="V2MobileSiteButton" Content="MOBILE SITE" Style="{StaticResource PhoneOutlineButtonStyle}" Click="MobileSiteButton_Click" Margin="0,0,8,0" />
+                    <Button x:Uid="OpenInBrowserButton" Content="OPEN IN BROWSER" Style="{StaticResource PhoneOutlineButtonStyle}" Click="OpenInBrowserButton_Click" />
+                </StackPanel>
+            </ScrollViewer>
         </Border>
     </Grid>
 </Page>

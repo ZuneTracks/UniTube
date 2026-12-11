@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Agradecementos especiais</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Vídeos</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Canles</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Listas de reprodución</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Calquera</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Hoxe</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Esta semana</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Este mes</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Este ano</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Menos de 4 minutos</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>de 4 a 20 minutos</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Máis de 20 minutos</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>En directo agora</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Próximos</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Relevancia</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Data de carga</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Número de visualizacións</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Valoración</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Produciuse un erro na operación (erro {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>A biblioteca local aínda se está cargando. Téntao de novo nun momento.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>O ficheiro da biblioteca local está danado. Borra a biblioteca local para comezar de novo.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube rexeitou o cambio na lista de reprodución. Pecha sesión en Axustes e despois inicia sesión de novo para conceder o permiso das listas de reprodución.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Introduce un título para a lista de reprodución.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Creouse a lista de reprodución. Engadindo o vídeo...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Gardouse en {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Este vídeo xa estaba gardado en {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} gardados para máis tarde, {1} na cola.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Vídeo {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Queres eliminar deste dispositivo todos os vídeos gardados, a cola e as posicións de continuación?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ELIMINAR DOS GARDADOS</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>GARDAR PARA MÁIS TARDE</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Engadiuse á cola.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>A reprodución continuará en {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>CANLE</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>LISTA DE REPRODUCIÓN</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>subscricións</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Cargas recentes das túas subscricións, cargando 10 canles de cada vez para aforrar cota da API. Carga máis para incluír máis canles.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>lista de reprodución</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Cargando...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Non hai nada que mostrar.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} vídeos</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Continuando en {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>O reprodutor integrado non está dispoñible para este vídeo. Cambiouse ao sitio móbil de YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>A cola rematou.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>BIBLIOTECA LOCAL</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>FEED DE SUBSCRICIÓNS</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Tipo de contido</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Data de carga</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Duración do vídeo</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Estado do directo</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Orde de clasificación</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>CARGAR MÁIS</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ENGADIR Á COLA</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>GARDAR NUNHA LISTA DE REPRODUCIÓN</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>GARDAR PARA MÁIS TARDE</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>A reprodución usa o reprodutor oficial de YouTube, co sitio móbil como alternativa. Non se extrae nin se descarga ningún URL multimedia.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>biblioteca</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Os elementos gardados para máis tarde, a cola e as posicións de continuación só se almacenan neste dispositivo.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>gardados para máis tarde</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>cola de reprodución</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ELIMINAR</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>SUBIR</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>REPRODUCIR A COLA</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>BORRAR A BIBLIOTECA LOCAL</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>gardar nunha lista de reprodución</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Os cambios nas listas de reprodución de YouTube requiren iniciar sesión de novo co permiso de escritura en listas de reprodución.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Título da nova lista de reprodución</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>CREAR UNHA LISTA DE REPRODUCIÓN PRIVADA E GARDAR</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>sobre</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>vídeos</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>listas de reprodución</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>SEGUINTE</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>SITIO MÓBIL</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 solicita acceso á xestión da conta de YouTube para poder crear listas de reprodución e engadirlles vídeos, así como ler o teu perfil e cargar vídeos. Se iniciaches sesión cunha versión anterior, pecha sesión e inicia sesión de novo antes de gardar en listas de reprodución.</value>
+  </data>
 </root>

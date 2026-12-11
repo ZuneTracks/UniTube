@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Lời cảm ơn đặc biệt</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kênh</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Danh sách phát</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Bất kỳ</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Hôm nay</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Tuần này</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Tháng này</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Năm nay</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Dưới 4 phút</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>Từ 4 đến 20 phút</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Trên 20 phút</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Đang phát trực tiếp</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Sắp diễn ra</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Mức độ liên quan</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Ngày tải lên</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Lượt xem</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Xếp hạng</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Thao tác không thành công (lỗi {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Thư viện cục bộ vẫn đang tải. Hãy thử lại sau giây lát.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Tệp thư viện cục bộ bị hỏng. Hãy xóa thư viện cục bộ để bắt đầu lại.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube đã từ chối thay đổi danh sách phát. Hãy đăng xuất trong Cài đặt, sau đó đăng nhập lại để cấp quyền danh sách phát.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Nhập tiêu đề danh sách phát.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Đã tạo danh sách phát. Đang thêm video...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Đã lưu vào {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Video này đã được lưu vào {0} trước đó.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>Đã lưu để xem sau: {0}, trong hàng đợi: {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Xóa tất cả video đã lưu, hàng đợi và vị trí tiếp tục phát khỏi thiết bị này?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>XÓA KHỎI MỤC ĐÃ LƯU</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>LƯU ĐỂ XEM SAU</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Đã thêm vào hàng đợi.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Sẽ tiếp tục phát tại {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KÊNH</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>DANH SÁCH PHÁT</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>đăng ký</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Video tải lên gần đây từ các kênh bạn đăng ký, mỗi lần tải 10 kênh để tiết kiệm hạn mức API. Tải thêm để bao gồm nhiều kênh hơn.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>danh sách phát</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Đang tải...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Không có gì để hiển thị.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} video</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Đang tiếp tục tại {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Trình phát nhúng không khả dụng cho video này. Đã chuyển sang trang web YouTube dành cho thiết bị di động.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Đã phát hết hàng đợi.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>THƯ VIỆN CỤC BỘ</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>BẢNG TIN ĐĂNG KÝ</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Loại nội dung</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Ngày tải lên</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Thời lượng video</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Trạng thái trực tiếp</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Thứ tự sắp xếp</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>TẢI THÊM</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>THÊM VÀO HÀNG ĐỢI</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>LƯU VÀO DANH SÁCH PHÁT</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>LƯU ĐỂ XEM SAU</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Tính năng phát sử dụng trình phát chính thức của YouTube, với trang web di động làm phương án dự phòng. Không có URL phương tiện nào bị trích xuất hoặc tải xuống.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>thư viện</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Mục lưu để xem sau, hàng đợi và vị trí tiếp tục phát chỉ được lưu trữ trên thiết bị này.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>đã lưu để xem sau</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>hàng đợi phát</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>XÓA</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>DI CHUYỂN LÊN</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>PHÁT HÀNG ĐỢI</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>XÓA THƯ VIỆN CỤC BỘ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>lưu vào danh sách phát</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Để thay đổi danh sách phát YouTube, bạn cần đăng nhập lại với quyền ghi danh sách phát.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Tiêu đề danh sách phát mới</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>TẠO DANH SÁCH PHÁT RIÊNG TƯ VÀ LƯU</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>giới thiệu</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>danh sách phát</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>TIẾP</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>TRANG WEB DI ĐỘNG</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 yêu cầu quyền quản lý tài khoản YouTube để có thể tạo danh sách phát và thêm video vào đó, cũng như đọc hồ sơ của bạn và tải video lên. Nếu bạn đã đăng nhập bằng phiên bản cũ hơn, hãy đăng xuất và đăng nhập lại trước khi lưu vào danh sách phát.</value>
+  </data>
 </root>

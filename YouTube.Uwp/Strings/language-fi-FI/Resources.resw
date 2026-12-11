@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Erityiskiitokset</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Videot</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanavat</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Soittolistat</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Mikä tahansa</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Tänään</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Tällä viikolla</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Tässä kuussa</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Tänä vuonna</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Alle 4 minuuttia</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4–20 minuuttia</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Yli 20 minuuttia</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Suorana nyt</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Tulossa</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Osuvuus</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Latauspäivä</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Katselukerrat</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Arvio</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Toiminto epäonnistui (virhe {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Paikallista kirjastoa ladataan vielä. Yritä hetken kuluttua uudelleen.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Paikallinen kirjastotiedosto on vahingoittunut. Tyhjennä paikallinen kirjasto aloittaaksesi alusta.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube hylkäsi soittolistan muutoksen. Kirjaudu ulos asetuksissa ja kirjaudu sitten uudelleen sisään myöntääksesi soittolistan käyttöoikeuden.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Anna soittolistan nimi.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Soittolista luotu. Lisätään videota...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Tallennettu kohteeseen {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Tämä video oli jo tallennettu kohteeseen {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} tallennettu myöhemmäksi, {1} jonossa.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Poistetaanko kaikki tallennetut videot, jono ja jatkamiskohdat tästä laitteesta?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Poista</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>POISTA TALLENNETUISTA</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>TALLENNA MYÖHEMMÄKSI</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Lisätty jonoon.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Toisto jatkuu kohdasta {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANAVA</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>SOITTOLISTA</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>tilaukset</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Tilaustesi uusimmat lataukset, ladataan 10 kanavaa kerrallaan API-kiintiön säästämiseksi. Lataa lisää ottaaksesi mukaan enemmän kanavia.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>soittolista</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Ladataan...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Ei näytettävää.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} videota</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Jatketaan kohdasta {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Upotettu soitin ei ole käytettävissä tälle videolle. Vaihdettiin YouTuben mobiilisivustoon.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Jono on päättynyt.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>PAIKALLINEN KIRJASTO</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>TILAUSSYÖTE</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Sisältötyyppi</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Latauspäivä</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Videon kesto</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Livetila</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Lajittelujärjestys</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>LATAA LISÄÄ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>LISÄÄ JONOON</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>TALLENNA SOITTOLISTAAN</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>TALLENNA MYÖHEMMÄKSI</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Toisto käyttää YouTuben virallista soitinta, ja varavaihtoehtona on mobiilisivusto. Mediaosoitteita ei poimita eikä ladata.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>kirjasto</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Myöhemmäksi tallennetut, jono ja jatkamiskohdat tallennetaan vain tähän laitteeseen.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>tallennettu myöhemmäksi</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>toistojono</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>POISTA</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>SIIRRÄ YLÖS</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>TOISTA JONO</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>TYHJENNÄ PAIKALLINEN KIRJASTO</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>tallenna soittolistaan</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube-soittolistan muutokset edellyttävät uudelleenkirjautumista soittolistan kirjoitusoikeudella.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Uuden soittolistan nimi</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>LUO YKSITYINEN SOITTOLISTA JA TALLENNA</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>tietoja</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>videot</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>soittolistat</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>SEURAAVA</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBIILISIVUSTO</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 pyytää YouTube-tilin hallintaoikeutta, jotta se voi luoda soittolistoja ja lisätä niihin videoita sekä lukea profiilisi ja ladata videoita. Jos kirjauduit sisään aiemmalla versiolla, kirjaudu ulos ja uudelleen sisään ennen kuin tallennat soittolistoihin.</value>
+  </data>
 </root>

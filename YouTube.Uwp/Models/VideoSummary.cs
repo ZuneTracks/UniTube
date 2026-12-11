@@ -11,6 +11,23 @@ namespace YouTube.Uwp.Models
 
         public string Id { get; set; }
 
+        public string ResourceKind { get; set; }
+
+        public string KindLabel
+        {
+            get
+            {
+                return ResourceKind == "channel" || ResourceKind == "playlist"
+                    ? Services.Localizer.Get("V2.Kind." + ResourceKind)
+                    : string.Empty;
+            }
+        }
+
+        public Visibility KindVisibility
+        {
+            get { return string.IsNullOrEmpty(KindLabel) ? Visibility.Collapsed : Visibility.Visible; }
+        }
+
         public string Title { get; set; }
 
         public string Description { get; set; }

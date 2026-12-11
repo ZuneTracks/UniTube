@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Penghargaan khas</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Saluran</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Senarai main</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Mana-mana</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Hari ini</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Minggu ini</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Bulan ini</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Tahun ini</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Kurang daripada 4 minit</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 hingga 20 minit</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Lebih daripada 20 minit</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Siaran langsung sekarang</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Akan datang</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Kaitan</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Tarikh muat naik</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Kiraan tontonan</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Penilaian</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Operasi gagal (ralat {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Pustaka setempat masih dimuatkan. Cuba lagi sebentar lagi.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Fail pustaka setempat rosak. Kosongkan pustaka setempat untuk bermula semula.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube menolak perubahan senarai main. Daftar keluar dalam Tetapan, kemudian log masuk semula untuk memberikan kebenaran senarai main.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Masukkan tajuk senarai main.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Senarai main dicipta. Menambah video...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Disimpan ke {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Video ini telah pun disimpan ke {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} disimpan untuk kemudian, {1} dalam baris gilir.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Alih keluar semua video yang disimpan, baris gilir dan kedudukan sambung semula daripada peranti ini?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Alih keluar</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Batalkan</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ALIH KELUAR DARIPADA SIMPANAN</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>SIMPAN UNTUK KEMUDIAN</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Ditambah ke baris gilir.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Main balik akan disambung semula pada {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>SALURAN</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>SENARAI MAIN</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>langganan</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Muat naik terkini daripada langganan anda, dimuatkan 10 saluran pada satu masa untuk menjimatkan kuota API. Muat lagi untuk menyertakan lebih banyak saluran.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>senarai main</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Memuatkan...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Tiada apa-apa untuk dipaparkan.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} video</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Menyambung semula pada {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Pemain terbenam tidak tersedia untuk video ini. Beralih ke tapak mudah alih YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Baris gilir telah selesai.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>PUSTAKA SETEMPAT</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>SUAPAN LANGGANAN</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Jenis kandungan</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Tarikh muat naik</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Tempoh video</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Status siaran langsung</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Susunan isihan</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>MUAT LAGI</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>TAMBAH KE BARIS GILIR</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>SIMPAN KE SENARAI MAIN</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>SIMPAN UNTUK KEMUDIAN</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Main balik menggunakan pemain rasmi YouTube, dengan tapak mudah alih sebagai sandaran. Tiada URL media diekstrak atau dimuat turun.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>pustaka</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Simpanan untuk kemudian, baris gilir dan kedudukan sambung semula disimpan pada peranti ini sahaja.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>disimpan untuk kemudian</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>baris gilir main balik</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ALIH KELUAR</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ALIH KE ATAS</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>MAINKAN BARIS GILIR</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>KOSONGKAN PUSTAKA SETEMPAT</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>simpan ke senarai main</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Perubahan senarai main YouTube memerlukan log masuk semula dengan kebenaran menulis senarai main.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Tajuk senarai main baharu</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>CIPTA SENARAI MAIN PERIBADI DAN SIMPAN</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>tentang</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>senarai main</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>SETERUSNYA</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>TAPAK MUDAH ALIH</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 meminta akses pengurusan akaun YouTube supaya ia boleh mencipta senarai main dan menambah video ke dalamnya, serta membaca profil anda dan memuat naik. Jika anda log masuk dengan versi terdahulu, daftar keluar dan log masuk semula sebelum menyimpan ke senarai main.</value>
+  </data>
 </root>

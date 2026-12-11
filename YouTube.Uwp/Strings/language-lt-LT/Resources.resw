@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Ypatinga padėka</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Vaizdo įrašai</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanalai</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Grojaraščiai</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Bet kokia</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Šiandien</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Šią savaitę</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Šį mėnesį</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Šiais metais</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Trumpesni nei 4 minutės</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>Nuo 4 iki 20 minučių</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Ilgesni nei 20 minučių</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Tiesiogiai dabar</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Būsimi</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Aktualumas</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Įkėlimo data</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Peržiūrų skaičius</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Įvertinimas</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Operacija nepavyko (klaida {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Vietinė biblioteka dar įkeliama. Netrukus bandykite dar kartą.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Vietinės bibliotekos failas sugadintas. Išvalykite vietinę biblioteką, kad pradėtumėte iš naujo.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube atmetė grojaraščio pakeitimą. Atsijunkite skiltyje Nustatymai, tada vėl prisijunkite, kad suteiktumėte grojaraščių leidimą.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Įveskite grojaraščio pavadinimą.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Grojaraštis sukurtas. Pridedamas vaizdo įrašas...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Išsaugota į {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Šis vaizdo įrašas jau buvo išsaugotas į {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>Išsaugota vėlesniam laikui: {0}, eilėje: {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Vaizdo įrašas {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Pašalinti visus išsaugotus vaizdo įrašus, eilę ir tęsimo vietas iš šio įrenginio?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Pašalinti</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Atšaukti</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>PAŠALINTI IŠ IŠSAUGOTŲ</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>IŠSAUGOTI VĖLESNIAM LAIKUI</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Įtraukta į eilę.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Atkūrimas bus tęsiamas nuo {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANALAS</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>GROJARAŠTIS</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>prenumeratos</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Naujausi jūsų prenumeratų įkėlimai, įkeliami po 10 kanalų, kad būtų taupoma API kvota. Įkelkite daugiau, kad įtrauktumėte daugiau kanalų.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>grojaraštis</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Įkeliama...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Nėra ką rodyti.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>Vaizdo įrašų: {0}</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Tęsiama nuo {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Įterptasis grotuvas šiam vaizdo įrašui nepasiekiamas. Perjungta į YouTube mobiliąją svetainę.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Eilė baigta.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>VIETINĖ BIBLIOTEKA</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>PRENUMERATŲ SRAUTAS</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Turinio tipas</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Įkėlimo data</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Vaizdo įrašo trukmė</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Tiesioginės transliacijos būsena</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Rikiavimo tvarka</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>ĮKELTI DAUGIAU</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ĮTRAUKTI Į EILĘ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>IŠSAUGOTI Į GROJARAŠTĮ</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>IŠSAUGOTI VĖLESNIAM LAIKUI</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Atkūrimui naudojamas oficialus YouTube grotuvas, o atsarginis variantas – mobilioji svetainė. Jokie medijos URL neišgaunami ir neatsisiunčiami.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>biblioteka</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Išsaugoti vėlesniam laikui įrašai, eilė ir tęsimo vietos saugomi tik šiame įrenginyje.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>išsaugota vėlesniam laikui</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>atkūrimo eilė</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>PAŠALINTI</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>PERKELTI AUKŠTYN</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>LEISTI EILĘ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>IŠVALYTI VIETINĘ BIBLIOTEKĄ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>išsaugoti į grojaraštį</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Norint keisti YouTube grojaraščius, reikia vėl prisijungti suteikiant grojaraščių rašymo leidimą.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Naujo grojaraščio pavadinimas</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>SUKURTI PRIVATŲ GROJARAŠTĮ IR IŠSAUGOTI</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>apie</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>vaizdo įrašai</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>grojaraščiai</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>KITAS</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBILIOJI SVETAINĖ</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 prašo YouTube paskyros valdymo prieigos, kad galėtų kurti grojaraščius ir į juos pridėti vaizdo įrašų, taip pat skaityti jūsų profilį ir įkelti. Jei prisijungėte naudodami ankstesnę versiją, prieš išsaugodami į grojaraščius atsijunkite ir vėl prisijunkite.</value>
+  </data>
 </root>

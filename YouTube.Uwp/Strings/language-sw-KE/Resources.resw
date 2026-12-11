@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Shukrani za pekee</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Vituo</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Orodha za kucheza</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Yoyote</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Leo</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Wiki hii</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Mwezi huu</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Mwaka huu</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Chini ya dakika 4</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>Dakika 4 hadi 20</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Zaidi ya dakika 20</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Moja kwa moja sasa</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Zijazo</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Umuhimu</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Tarehe ya kupakiwa</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Idadi ya mitazamo</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Ukadiriaji</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Operesheni imeshindwa (hitilafu {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Maktaba ya ndani bado inapakia. Jaribu tena baada ya muda mfupi.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Faili ya maktaba ya ndani imeharibika. Futa maktaba ya ndani ili uanze upya.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube imekataa mabadiliko ya orodha ya kucheza. Ondoka katika Mipangilio, kisha uingie tena ili kutoa ruhusa ya orodha za kucheza.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Weka kichwa cha orodha ya kucheza.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Orodha ya kucheza imeundwa. Inaongeza video...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Imehifadhiwa kwenye {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Video hii ilikuwa tayari imehifadhiwa kwenye {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} zimehifadhiwa kwa baadaye, {1} kwenye foleni.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Ungependa kuondoa video zote zilizohifadhiwa, foleni na nafasi za kuendelea kutoka kwenye kifaa hiki?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Ondoa</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Ghairi</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ONDOA KWENYE ZILIZOHIFADHIWA</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>HIFADHI KWA BAADAYE</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Imeongezwa kwenye foleni.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Uchezaji utaendelea kuanzia {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KITUO</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>ORODHA YA KUCHEZA</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>usajili</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Video zilizopakiwa hivi karibuni kutoka kwa usajili wako, zinazopakiwa vituo 10 kwa wakati mmoja ili kuokoa kiwango cha API. Pakia zaidi ili kujumuisha vituo zaidi.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>orodha ya kucheza</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Inapakia...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Hakuna cha kuonyesha.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Inaendelea kuanzia {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Kichezaji kilichopachikwa hakipatikani kwa video hii. Imebadilishwa kwenda tovuti ya simu ya YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Foleni imekamilika.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>MAKTABA YA NDANI</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>MLISHO WA USAJILI</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Aina ya maudhui</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Tarehe ya kupakiwa</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Muda wa video</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Hali ya moja kwa moja</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Mpangilio wa kupanga</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>PAKIA ZAIDI</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ONGEZA KWENYE FOLENI</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>HIFADHI KWENYE ORODHA YA KUCHEZA</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>HIFADHI KWA BAADAYE</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Uchezaji hutumia kichezaji rasmi cha YouTube, pamoja na tovuti ya simu kama mbadala. Hakuna URL za maudhui zinazotolewa wala kupakuliwa.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>maktaba</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Zilizohifadhiwa kwa baadaye, foleni na nafasi za kuendelea huhifadhiwa kwenye kifaa hiki pekee.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>zilizohifadhiwa kwa baadaye</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>foleni ya kucheza</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ONDOA</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>SOGEZA JUU</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>CHEZA FOLENI</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>FUTA MAKTABA YA NDANI</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>hifadhi kwenye orodha ya kucheza</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Mabadiliko ya orodha za kucheza za YouTube yanahitaji kuingia tena kwa ruhusa ya kuandika kwenye orodha za kucheza.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Kichwa cha orodha mpya ya kucheza</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>UNDA ORODHA YA FARAGHA YA KUCHEZA NA UHIFADHI</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>kuhusu</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>video</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>orodha za kucheza</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>INAYOFUATA</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>TOVUTI YA SIMU</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 inaomba ruhusa ya kudhibiti akaunti ya YouTube ili iweze kuunda orodha za kucheza na kuongeza video ndani yake, pamoja na kusoma wasifu wako na kupakia. Ikiwa uliingia kwa toleo la awali, ondoka na uingie tena kabla ya kuhifadhi kwenye orodha za kucheza.</value>
+  </data>
 </root>

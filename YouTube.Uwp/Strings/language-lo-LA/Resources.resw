@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>ຂອບໃຈເປັນພິເສດ</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>ວິດີໂອ</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>ຊ່ອງ</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>ລາຍການຫຼິ້ນ</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>ທັງໝົດ</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>ມື້ນີ້</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>ອາທິດນີ້</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>ເດືອນນີ້</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>ປີນີ້</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>ໜ້ອຍກວ່າ 4 ນາທີ</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 ຫາ 20 ນາທີ</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>ຫຼາຍກວ່າ 20 ນາທີ</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>ກຳລັງຖ່າຍທອດສົດ</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>ທີ່ຈະມາເຖິງ</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>ຄວາມກ່ຽວຂ້ອງ</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>ວັນທີອັບໂຫຼດ</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>ຈຳນວນການເບິ່ງ</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>ການໃຫ້ຄະແນນ</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>ການດຳເນີນການລົ້ມເຫຼວ (ຂໍ້ຜິດພາດ {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>ຄັງຂໍ້ມູນໃນເຄື່ອງຍັງກຳລັງໂຫຼດຢູ່. ກະລຸນາລອງໃໝ່ໃນອີກບໍ່ດົນ.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>ໄຟລ໌ຄັງຂໍ້ມູນໃນເຄື່ອງເສຍຫາຍ. ລ້າງຄັງຂໍ້ມູນໃນເຄື່ອງເພື່ອເລີ່ມໃໝ່.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube ປະຕິເສດການປ່ຽນແປງລາຍການຫຼິ້ນ. ອອກຈາກລະບົບໃນການຕັ້ງຄ່າ, ຈາກນັ້ນເຂົ້າສູ່ລະບົບອີກຄັ້ງເພື່ອໃຫ້ສິດລາຍການຫຼິ້ນ.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>ໃສ່ຊື່ລາຍການຫຼິ້ນ.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>ສ້າງລາຍການຫຼິ້ນແລ້ວ. ກຳລັງເພີ່ມວິດີໂອ...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>ບັນທຶກໄວ້ໃນ {0} ແລ້ວ.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>ວິດີໂອນີ້ຖືກບັນທຶກໄວ້ໃນ {0} ແລ້ວ.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>ບັນທຶກໄວ້ເບິ່ງພາຍຫຼັງ {0}, ຢູ່ໃນຄິວ {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>ວິດີໂອ {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>ລຶບວິດີໂອທີ່ບັນທຶກໄວ້ທັງໝົດ, ຄິວ ແລະ ຕຳແໜ່ງການຫຼິ້ນຕໍ່ອອກຈາກອຸປະກອນນີ້ບໍ?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>ລຶບອອກ</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>ຍົກເລີກ</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ລຶບອອກຈາກລາຍການທີ່ບັນທຶກ</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>ບັນທຶກໄວ້ເບິ່ງພາຍຫຼັງ</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>ເພີ່ມໃສ່ຄິວແລ້ວ.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>ການຫຼິ້ນຈະສືບຕໍ່ທີ່ {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>ຊ່ອງ</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>ລາຍການຫຼິ້ນ</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>ການສະໝັກໃຊ້</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>ການອັບໂຫຼດຫຼ້າສຸດຈາກການສະໝັກໃຊ້ຂອງທ່ານ, ໂຫຼດເທື່ອລະ 10 ຊ່ອງເພື່ອປະຢັດໂຄຕ້າ API. ໂຫຼດເພີ່ມເຕີມເພື່ອລວມເອົາຊ່ອງເພີ່ມເຕີມ.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>ລາຍການຫຼິ້ນ</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>ກຳລັງໂຫຼດ...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>ບໍ່ມີຫຍັງສະແດງ.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>ວິດີໂອ {0}</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>ກຳລັງສືບຕໍ່ທີ່ {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>ເຄື່ອງຫຼິ້ນແບບຝັງບໍ່ສາມາດໃຊ້ໄດ້ສຳລັບວິດີໂອນີ້. ປ່ຽນໄປໃຊ້ເວັບໄຊມືຖືຂອງ YouTube ແລ້ວ.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>ຄິວສິ້ນສຸດແລ້ວ.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ຄັງຂໍ້ມູນໃນເຄື່ອງ</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ຟີດການສະໝັກໃຊ້</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>ປະເພດເນື້ອຫາ</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>ວັນທີອັບໂຫຼດ</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>ໄລຍະເວລາວິດີໂອ</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>ສະຖານະການຖ່າຍທອດສົດ</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>ລຳດັບການຈັດຮຽງ</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>ໂຫຼດເພີ່ມເຕີມ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ເພີ່ມໃສ່ຄິວ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>ບັນທຶກໃສ່ລາຍການຫຼິ້ນ</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>ບັນທຶກໄວ້ເບິ່ງພາຍຫຼັງ</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>ການຫຼິ້ນໃຊ້ເຄື່ອງຫຼິ້ນທາງການຂອງ YouTube, ໂດຍມີເວັບໄຊມືຖືເປັນທາງສຳຮອງ. ບໍ່ມີການແຍກ ຫຼື ດາວໂຫຼດ URL ສື່ໃດໆ.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>ຄັງຂໍ້ມູນ</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>ລາຍການບັນທຶກໄວ້ເບິ່ງພາຍຫຼັງ, ຄິວ ແລະ ຕຳແໜ່ງການຫຼິ້ນຕໍ່ ຈະຖືກເກັບໄວ້ໃນອຸປະກອນນີ້ເທົ່ານັ້ນ.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>ບັນທຶກໄວ້ເບິ່ງພາຍຫຼັງ</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>ຄິວການຫຼິ້ນ</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ລຶບອອກ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ຍ້າຍຂຶ້ນ</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>ຫຼິ້ນຄິວ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ລ້າງຄັງຂໍ້ມູນໃນເຄື່ອງ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>ບັນທຶກໃສ່ລາຍການຫຼິ້ນ</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>ການປ່ຽນແປງລາຍການຫຼິ້ນ YouTube ຕ້ອງເຂົ້າສູ່ລະບົບອີກຄັ້ງພ້ອມສິດຂຽນລາຍການຫຼິ້ນ.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>ຊື່ລາຍການຫຼິ້ນໃໝ່</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>ສ້າງລາຍການຫຼິ້ນສ່ວນຕົວ ແລະ ບັນທຶກ</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>ກ່ຽວກັບ</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>ວິດີໂອ</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>ລາຍການຫຼິ້ນ</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>ຖັດໄປ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>ເວັບໄຊມືຖື</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 ຂໍສິດເຂົ້າເຖິງການຈັດການບັນຊີ YouTube ເພື່ອໃຫ້ສາມາດສ້າງລາຍການຫຼິ້ນ ແລະ ເພີ່ມວິດີໂອໃສ່ໄດ້, ພ້ອມທັງອ່ານໂປຣໄຟລ໌ຂອງທ່ານ ແລະ ອັບໂຫຼດ. ຖ້າທ່ານເຂົ້າສູ່ລະບົບດ້ວຍເວີຊັນກ່ອນໜ້າ, ໃຫ້ອອກຈາກລະບົບ ແລະ ເຂົ້າສູ່ລະບົບອີກຄັ້ງກ່ອນບັນທຶກໃສ່ລາຍການຫຼິ້ນ.</value>
+  </data>
 </root>

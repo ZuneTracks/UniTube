@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Посебна захвалност</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Видео снимци</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Канали</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Плејлисте</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Било које</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Данас</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Ове недеље</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Овог месеца</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Ове године</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Краће од 4 минута</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>Од 4 до 20 минута</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Дуже од 20 минута</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Уживо сада</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Предстојеће</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Релевантност</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Датум отпремања</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Број прегледа</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Оцена</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Операција није успела (грешка {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Локална библиотека се још учитава. Покушајте поново за тренутак.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Датотека локалне библиотеке је оштећена. Обришите локалну библиотеку да бисте почели изнова.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube је одбио измену плејлисте. Одјавите се у Подешавањима, а затим се поново пријавите да бисте доделили дозволу за плејлисте.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Унесите назив плејлисте.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Плејлиста је направљена. Додаје се видео снимак...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Сачувано у {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Овај видео снимак је већ сачуван у {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>Сачувано за касније: {0}, у реду: {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Видео снимак {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Желите ли да са овог уређаја уклоните све сачуване видео снимке, ред и позиције наставка?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Уклони</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Откажи</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>УКЛОНИ ИЗ САЧУВАНИХ</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>САЧУВАЈ ЗА КАСНИЈЕ</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Додато у ред.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Репродукција ће се наставити од {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>КАНАЛ</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>ПЛЕЈЛИСТА</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>претплате</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Недавно отпремљени видео снимци са ваших претплата, учитани по 10 канала одједном ради уштеде API квоте. Учитајте још да бисте укључили више канала.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>плејлиста</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Учитавање...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Нема ничега за приказ.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>Видео снимака: {0}</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Наставља се од {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Уграђени плејер није доступан за овај видео снимак. Пребачено на YouTube мобилни сајт.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Ред је завршен.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ЛОКАЛНА БИБЛИОТЕКА</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ПРЕГЛЕД ПРЕТПЛАТА</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Тип садржаја</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Датум отпремања</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Трајање видео снимка</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Статус преноса уживо</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Редослед сортирања</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>УЧИТАЈ ЈОШ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ДОДАЈ У РЕД</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>САЧУВАЈ У ПЛЕЈЛИСТУ</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>САЧУВАЈ ЗА КАСНИЈЕ</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Репродукција користи званични YouTube плејер, са мобилним сајтом као резервом. Ниједан URL медија се не издваја нити преузима.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>библиотека</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Сачувано за касније, ред и позиције наставка чувају се само на овом уређају.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>сачувано за касније</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>ред репродукције</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>УКЛОНИ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ПОМЕРИ ГОРЕ</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>РЕПРОДУКУЈ РЕД</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ОБРИШИ ЛОКАЛНУ БИБЛИОТЕКУ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>сачувај у плејлисту</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Измене YouTube плејлиста захтевају поновну пријаву са дозволом за упис у плејлисте.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Назив нове плејлисте</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>НАПРАВИ ПРИВАТНУ ПЛЕЈЛИСТУ И САЧУВАЈ</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>о каналу</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>видео снимци</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>плејлисте</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>ДАЉЕ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>МОБИЛНИ САЈТ</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 тражи приступ за управљање YouTube налогом како би могао да прави плејлисте и додаје видео снимке у њих, као и да чита ваш профил и отпрема. Ако сте се пријавили старијом верзијом, одјавите се и поново се пријавите пре чувања у плејлисте.</value>
+  </data>
 </root>

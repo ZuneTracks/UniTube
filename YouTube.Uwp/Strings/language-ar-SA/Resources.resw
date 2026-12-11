@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>شكر خاص</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>مقاطع الفيديو</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>القنوات</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>قوائم التشغيل</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>اليوم</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>هذا الأسبوع</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>هذا الشهر</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>هذا العام</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>أقل من 4 دقائق</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>من 4 إلى 20 دقيقة</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>أكثر من 20 دقيقة</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>بث مباشر الآن</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>قادم</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>الصلة</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>تاريخ التحميل</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>عدد المشاهدات</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>التقييم</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>فشلت العملية (الخطأ {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>لا تزال المكتبة المحلية قيد التحميل. حاول مرة أخرى بعد قليل.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>ملف المكتبة المحلية تالف. امسح المكتبة المحلية للبدء من جديد.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>رفض YouTube تغيير قائمة التشغيل. سجّل الخروج من الإعدادات، ثم سجّل الدخول مرة أخرى لمنح إذن قوائم التشغيل.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>أدخل عنوانًا لقائمة التشغيل.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>تم إنشاء قائمة التشغيل. جارٍ إضافة الفيديو...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>تم الحفظ في {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>تم حفظ هذا الفيديو بالفعل في {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} محفوظة لوقت لاحق، {1} في قائمة الانتظار.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>فيديو {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>هل تريد إزالة كل مقاطع الفيديو المحفوظة وقائمة الانتظار ومواضع الاستئناف من هذا الجهاز؟</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>إزالة</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>إزالة من المحفوظات</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>حفظ لوقت لاحق</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>تمت الإضافة إلى قائمة الانتظار.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>سيتم استئناف التشغيل عند {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>قناة</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>قائمة تشغيل</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>الاشتراكات</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>أحدث التحميلات من اشتراكاتك، ويتم تحميلها 10 قنوات في كل مرة لتوفير حصة API. حمّل المزيد لتضمين المزيد من القنوات.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>قائمة التشغيل</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>جارٍ التحميل...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>لا يوجد شيء لعرضه.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} من مقاطع الفيديو</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>جارٍ الاستئناف عند {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>المشغّل المضمّن غير متاح لهذا الفيديو. تم التبديل إلى موقع YouTube للأجهزة المحمولة.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>انتهت قائمة الانتظار.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>المكتبة المحلية</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>موجز الاشتراكات</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>نوع المحتوى</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>تاريخ التحميل</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>مدة الفيديو</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>حالة البث المباشر</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>ترتيب الفرز</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>تحميل المزيد</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>إضافة إلى قائمة الانتظار</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>حفظ في قائمة تشغيل</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>حفظ لوقت لاحق</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>يستخدم التشغيل مشغّل YouTube الرسمي، مع موقع الأجهزة المحمولة كبديل. لا يتم استخراج أي عناوين URL للوسائط أو تنزيلها.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>المكتبة</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>يتم تخزين العناصر المحفوظة لوقت لاحق وقائمة الانتظار ومواضع الاستئناف على هذا الجهاز فقط.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>المحفوظة لوقت لاحق</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>قائمة انتظار التشغيل</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>إزالة</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>نقل لأعلى</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>تشغيل قائمة الانتظار</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>مسح المكتبة المحلية</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>حفظ في قائمة تشغيل</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>تتطلب تغييرات قوائم تشغيل YouTube تسجيل الدخول مرة أخرى مع إذن الكتابة في قوائم التشغيل.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>عنوان قائمة التشغيل الجديدة</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>إنشاء قائمة تشغيل خاصة وحفظ</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>حول</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>مقاطع الفيديو</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>قوائم التشغيل</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>التالي</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>موقع الجوال</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>يطلب UniTube 2.0 الوصول إلى إدارة حساب YouTube حتى يتمكن من إنشاء قوائم التشغيل وإضافة مقاطع الفيديو إليها، بالإضافة إلى قراءة ملفك الشخصي والتحميل. إذا سجّلت الدخول باستخدام إصدار سابق، فسجّل الخروج ثم سجّل الدخول مرة أخرى قبل الحفظ في قوائم التشغيل.</value>
+  </data>
 </root>

@@ -59,21 +59,39 @@ namespace YouTube.Uwp.Views
                 }
 
                 PlayInAppButton.IsEnabled = true;
+                SavePlaylistButton.IsEnabled = true;
                 PlaybackStatusText.Text = Localizer.Get("VideoDetails.PlayInAppStatus");
                 StatusText.Text = string.Empty;
             }
             catch (InvalidOperationException exception)
             {
                 StatusText.Text = exception.Message;
+                return;
             }
             catch (YouTubeApiException exception)
             {
                 StatusText.Text = exception.Message;
+                return;
             }
             catch (HttpRequestException)
             {
                 StatusText.Text = Localizer.Get("Common.ApiNetworkFailure");
+                return;
             }
+
+            // Library failures (for example a damaged file) must not hide the loaded video details.
+            await UiOperation.RunAsync(PlaybackStatusText, async () =>
+            {
+                await VideoLibrary.Current.LoadAsync();
+                UpdateSavedButton();
+                SaveLaterButton.IsEnabled = true;
+                QueueButton.IsEnabled = true;
+                double resume = VideoLibrary.Current.GetResumeSeconds(video.Id);
+                if (resume > 0)
+                {
+                    PlaybackStatusText.Text = Localizer.Format("V2.ResumeAt", TimeSpan.FromSeconds(resume).ToString(resume >= 3600 ? @"h\:mm\:ss" : @"m\:ss", CultureInfo.InvariantCulture));
+                }
+            });
         }
 
         private void BackButton_Click(object sender, RoutedEventArgs e)
@@ -99,6 +117,38 @@ namespace YouTube.Uwp.Views
                 UpdateLastPlayedTile();
                 Frame.Navigate(typeof(VideoPlayerPage), video.Id);
             }
+        }
+
+        private void UpdateSavedButton()
+        {
+            SaveLaterButton.Content = Localizer.Get(VideoLibrary.Current.IsSaved(video.Id) ? "V2.RemoveSaved" : "V2.SaveLater");
+        }
+
+        private async void SaveLater_Click(object sender, RoutedEventArgs e)
+        {
+            SaveLaterButton.IsEnabled = false;
+            await UiOperation.RunAsync(PlaybackStatusText, async () =>
+            {
+                await VideoLibrary.Current.ToggleSavedAsync(video.Id);
+                UpdateSavedButton();
+            });
+            SaveLaterButton.IsEnabled = true;
+        }
+
+        private async void Queue_Click(object sender, RoutedEventArgs e)
+        {
+            QueueButton.IsEnabled = false;
+            await UiOperation.RunAsync(PlaybackStatusText, async () =>
+            {
+                await VideoLibrary.Current.EnqueueAsync(video.Id);
+                PlaybackStatusText.Text = Localizer.Get("V2.Queued");
+            });
+            QueueButton.IsEnabled = true;
+        }
+
+        private void SavePlaylist_Click(object sender, RoutedEventArgs e)
+        {
+            Frame.Navigate(typeof(PlaylistSavePage), video.Id);
         }
 
         private async void WatchOnYouTubeButton_Click(object sender, RoutedEventArgs e)

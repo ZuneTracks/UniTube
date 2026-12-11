@@ -1,5 +1,32 @@
 # Changelog
 
+## v2.0.0.0 - Library, playlists, feed and new player
+
+- Added search filters for content type (videos, channels, playlists), upload
+  date, duration, live status and sort order, with **Load more** paging. Channel
+  and playlist results are labelled and open the matching page.
+- Rebuilt channel pages as a pivot with **about**, **videos** and **playlists**
+  tabs, each loading on demand with **Load more**.
+- Added a device-local library: **Save for later**, a playback queue with
+  **Move up**, **Remove** and **Play queue**, and resume positions (kept for 30
+  days). Nothing in the library is sent to Google.
+- Added **Save to playlist**, which adds the video to one of your playlists or
+  creates a private playlist and adds the video to it. Saving the same video to
+  the same playlist twice is prevented within the page.
+- Added a subscriptions feed that merges recent uploads from ten subscribed
+  channels per batch, newest first, to keep API quota use bounded.
+- Replaced in-app playback with YouTube's official embedded player, which
+  supports resume and the queue. It falls back to the mobile watch page when
+  the embed reports an error, and **Mobile site** switches to it manually.
+- Changed Google sign-in to the single `youtube` scope, the only device-flow
+  YouTube scope that permits playlist changes. Users who signed in with an
+  earlier version must sign out and sign in again before saving to playlists.
+  Settings explains this.
+- Added 75 localized strings across all 82 locales. Translations for the 79
+  non-English locales are AI-drafted.
+- Updated the privacy policy for the new scope, the local library and the
+  embedded player.
+
 ## v1.8.5.0 - Expandable video previews
 
 - Added a compact **+** control to video cards in Trending Now, Search,

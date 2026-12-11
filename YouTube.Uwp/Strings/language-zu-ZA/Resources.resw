@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Ukubonga okukhethekile</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Amavidiyo</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Iziteshi</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Uhlu lwadlalwayo</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Noma yini</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Namuhla</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Leli viki</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Le nyanga</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Lo nyaka</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Ngaphansi kwemizuzu engu-4</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>Imizuzu engu-4 kuya ku-20</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Ngaphezu kwemizuzu engu-20</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Bukhoma manje</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Okuzayo</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Ukuhambisana</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Usuku lokulayisha</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Inani lokubukwa</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Isilinganiso</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Umsebenzi wehlulekile (iphutha {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Ilabhulali yasendaweni isalayisha. Zama futhi emzuzwini omncane.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Ifayela lelabhulali yasendaweni lonakele. Sula ilabhulali yasendaweni ukuze uqale kabusha.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>I-YouTube yenqabe ushintsho kuhlu lwadlalwayo. Phuma ku-Izilungiselelo, bese ungena ngemvume futhi ukuze unikeze imvume yohlu lwadlalwayo.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Faka isihloko sohlu lwadlalwayo.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Uhlu lwadlalwayo ludaliwe. Kungezwa ividiyo...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Kulondolozwe ku-{0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Le vidiyo yayivele ilondolozwe ku-{0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>Okulondolozelwe kamuva: {0}, kulayini: {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Ividiyo {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Susa wonke amavidiyo alondoloziwe, ulayini nezindawo zokuqhubeka kule divayisi?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Susa</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Khansela</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>SUSA KOKULONDOLOZIWE</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>LONDOLOZELA KAMUVA</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Kungezwe kulayini.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Ukudlala kuzoqhubeka ku-{0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>ISITESHI</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>UHLU LWADLALWAYO</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>okubhaliselwe</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Okulayishwe kamuva nje kokubhaliselwe kwakho, kulayishwa iziteshi eziyi-10 ngesikhathi ukuze konge isabelo se-API. Layisha okuningi ukuze ufake iziteshi eziningi.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>uhlu lwadlalwayo</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Iyalayisha...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Akukho okungaboniswa.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>Amavidiyo angu-{0}</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Iqhubeka ku-{0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Isidlali esishumekiwe asitholakali kule vidiyo. Kushintshelwe kusayithi leselula le-YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Ulayini uqediwe.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ILABHULALI YASENDAWENI</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>OKUPHAKELAYO KOKUBHALISELWE</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Uhlobo lokuqukethwe</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Usuku lokulayisha</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Ubude bevidiyo</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Isimo sokukhoma</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Uhlelo lokuhlunga</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>LAYISHA OKUNINGI</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ENGEZA KULAYINI</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>LONDOLOZA KUHLU LWADLALWAYO</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>LONDOLOZELA KAMUVA</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Ukudlala kusebenzisa isidlali esisemthethweni se-YouTube, kanye nesayithi leselula njengenye indlela. Awekho ama-URL emidiya akhishwayo noma alandwayo.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>ilabhulali</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Okulondolozelwe kamuva, ulayini nezindawo zokuqhubeka kugcinwa kule divayisi kuphela.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>okulondolozelwe kamuva</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>ulayini wokudlala</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>SUSA</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>HAMBISA PHEZULU</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>DLALA ULAYINI</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>SULA ILABHULALI YASENDAWENI</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>londoloza kuhlu lwadlalwayo</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Izinguquko zohlu lwadlalwayo lwe-YouTube zidinga ukungena ngemvume futhi ngemvume yokubhala uhlu lwadlalwayo.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Isihloko sohlu lwadlalwayo olusha</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>DALA UHLU LWADLALWAYO OLUYIMFIHLO BESE ULONDOLOZA</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>mayelana</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>amavidiyo</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>uhlu lwadlalwayo</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>OKULANDELAYO</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>ISAYITHI LESELULA</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>I-UniTube 2.0 icela ukufinyelela kokuphatha i-akhawunti ye-YouTube ukuze ikwazi ukudala uhlu lwadlalwayo futhi yengeze amavidiyo kulo, kanye nokufunda iphrofayela yakho nokulayisha. Uma ungene ngemvume ngenguqulo yangaphambilini, phuma bese ungena ngemvume futhi ngaphambi kokulondoloza kuhlu lwadlalwayo.</value>
+  </data>
 </root>

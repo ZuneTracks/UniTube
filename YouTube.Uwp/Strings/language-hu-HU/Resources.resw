@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Külön köszönet</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Videók</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Csatornák</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Lejátszási listák</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Bármely</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Ma</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Ezen a héten</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Ebben a hónapban</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Ebben az évben</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 percnél rövidebb</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4–20 perc</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 percnél hosszabb</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Most élő</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Közelgő</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Relevancia</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Feltöltés dátuma</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Megtekintések száma</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Értékelés</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>A művelet nem sikerült ({0}. hiba).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>A helyi könyvtár még betöltés alatt áll. Próbálja újra egy pillanat múlva.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>A helyi könyvtár fájlja sérült. Törölje a helyi könyvtárat az újrakezdéshez.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>A YouTube elutasította a lejátszási lista módosítását. Jelentkezzen ki a beállításokban, majd jelentkezzen be újra a lejátszási listára vonatkozó engedély megadásához.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Adja meg a lejátszási lista címét.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>A lejátszási lista létrejött. A videó hozzáadása...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Mentve ide: {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Ez a videó már mentve volt ide: {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} mentve későbbre, {1} a sorban.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Videó {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Eltávolítja az összes mentett videót, a sort és a folytatási pozíciókat erről az eszközről?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ELTÁVOLÍTÁS A MENTETTEK KÖZÜL</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>MENTÉS KÉSŐBBRE</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Hozzáadva a sorhoz.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>A lejátszás itt folytatódik: {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>CSATORNA</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>LEJÁTSZÁSI LISTA</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>előfizetések</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Az előfizetéseid legutóbbi feltöltései, egyszerre 10 csatorna betöltésével az API-kvóta kímélése érdekében. Tölts be többet további csatornák felvételéhez.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>lejátszási lista</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Betöltés...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Nincs megjeleníthető elem.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} videó</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Folytatás innen: {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>A beágyazott lejátszó nem érhető el ehhez a videóhoz. Átváltás a YouTube mobilwebhelyére.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>A sor véget ért.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>HELYI KÖNYVTÁR</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ELŐFIZETÉSI HÍRCSATORNA</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Tartalom típusa</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Feltöltés dátuma</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Videó hossza</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Élő állapot</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Rendezési sorrend</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>TOVÁBBIAK BETÖLTÉSE</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>HOZZÁADÁS A SORHOZ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>MENTÉS LEJÁTSZÁSI LISTÁBA</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>MENTÉS KÉSŐBBRE</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>A lejátszás a YouTube hivatalos lejátszóját használja, tartalékként a mobilwebhellyel. Az alkalmazás nem nyer ki és nem tölt le média URL-eket.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>könyvtár</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>A későbbre mentett elemek, a sor és a folytatási pozíciók csak ezen az eszközön tárolódnak.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>mentve későbbre</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>lejátszási sor</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ELTÁVOLÍTÁS</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>FELJEBB</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>SOR LEJÁTSZÁSA</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>HELYI KÖNYVTÁR TÖRLÉSE</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>mentés lejátszási listába</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>A YouTube lejátszási listák módosításához újra be kell jelentkezni a lejátszási listák írására vonatkozó engedéllyel.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Új lejátszási lista címe</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>PRIVÁT LEJÁTSZÁSI LISTA LÉTREHOZÁSA ÉS MENTÉS</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>névjegy</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>videók</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>lejátszási listák</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>KÖVETKEZŐ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBILWEBHELY</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>A UniTube 2.0 YouTube-fiókkezelési hozzáférést kér, hogy lejátszási listákat hozhasson létre és videókat adhasson hozzájuk, valamint beolvashassa a profilját és feltölthessen. Ha egy korábbi verzióval jelentkezett be, a lejátszási listákba mentés előtt jelentkezzen ki, majd jelentkezzen be újra.</value>
+  </data>
 </root>

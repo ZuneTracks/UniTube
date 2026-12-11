@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>പ്രത്യേക നന്ദി</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>വീഡിയോകൾ</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>ചാനലുകൾ</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റുകൾ</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>ഏതും</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>ഇന്ന്</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>ഈ ആഴ്ച</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>ഈ മാസം</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>ഈ വർഷം</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 മിനിറ്റിൽ താഴെ</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 മുതൽ 20 മിനിറ്റ് വരെ</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 മിനിറ്റിൽ കൂടുതൽ</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>ഇപ്പോൾ തത്സമയം</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>വരാനിരിക്കുന്നവ</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>പ്രസക്തി</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>അപ്ലോഡ് തീയതി</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>കാഴ്ചകളുടെ എണ്ണം</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>റേറ്റിംഗ്</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>പ്രവർത്തനം പരാജയപ്പെട്ടു (പിശക് {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>പ്രാദേശിക ലൈബ്രറി ഇപ്പോഴും ലോഡ് ചെയ്യുകയാണ്. അൽപ്പസമയത്തിനുശേഷം വീണ്ടും ശ്രമിക്കുക.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>പ്രാദേശിക ലൈബ്രറി ഫയൽ കേടായി. വീണ്ടും ആരംഭിക്കാൻ പ്രാദേശിക ലൈബ്രറി മായ്ക്കുക.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube പ്ലേലിസ്റ്റ് മാറ്റം നിരസിച്ചു. ക്രമീകരണങ്ങളിൽ സൈൻ ഔട്ട് ചെയ്യുക, തുടർന്ന് പ്ലേലിസ്റ്റ് അനുമതി നൽകാൻ വീണ്ടും സൈൻ ഇൻ ചെയ്യുക.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>ഒരു പ്ലേലിസ്റ്റ് ശീർഷകം നൽകുക.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റ് സൃഷ്ടിച്ചു. വീഡിയോ ചേർക്കുന്നു...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>{0}-ലേക്ക് സംരക്ഷിച്ചു.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>ഈ വീഡിയോ ഇതിനകം {0}-ലേക്ക് സംരക്ഷിച്ചിട്ടുണ്ട്.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>പിന്നീടത്തേക്ക് സംരക്ഷിച്ചത് {0}, ക്യൂവിൽ {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>വീഡിയോ {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>സംരക്ഷിച്ച എല്ലാ വീഡിയോകളും ക്യൂവും പുനരാരംഭ സ്ഥാനങ്ങളും ഈ ഉപകരണത്തിൽ നിന്ന് നീക്കം ചെയ്യണോ?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>നീക്കം ചെയ്യുക</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>റദ്ദാക്കുക</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>സംരക്ഷിച്ചവയിൽ നിന്ന് നീക്കം ചെയ്യുക</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>പിന്നീടത്തേക്ക് സംരക്ഷിക്കുക</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>ക്യൂവിലേക്ക് ചേർത്തു.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>പ്ലേബാക്ക് {0}-ൽ പുനരാരംഭിക്കും.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>ചാനൽ</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റ്</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>സബ്സ്ക്രിപ്ഷനുകൾ</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>നിങ്ങളുടെ സബ്സ്ക്രിപ്ഷനുകളിൽ നിന്നുള്ള സമീപകാല അപ്ലോഡുകൾ, API ക്വാട്ട ലാഭിക്കാൻ ഒരേസമയം 10 ചാനലുകൾ വീതം ലോഡ് ചെയ്യുന്നു. കൂടുതൽ ചാനലുകൾ ഉൾപ്പെടുത്താൻ കൂടുതൽ ലോഡ് ചെയ്യുക.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റ്</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>ലോഡ് ചെയ്യുന്നു...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>കാണിക്കാൻ ഒന്നുമില്ല.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} വീഡിയോകൾ</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>{0}-ൽ പുനരാരംഭിക്കുന്നു...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>ഈ വീഡിയോയ്ക്ക് എംബെഡ് ചെയ്ത പ്ലെയർ ലഭ്യമല്ല. YouTube മൊബൈൽ സൈറ്റിലേക്ക് മാറി.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>ക്യൂ പൂർത്തിയായി.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>പ്രാദേശിക ലൈബ്രറി</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>സബ്സ്ക്രിപ്ഷൻ ഫീഡ്</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>ഉള്ളടക്ക തരം</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>അപ്ലോഡ് തീയതി</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>വീഡിയോ ദൈർഘ്യം</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>തത്സമയ നില</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>അടുക്കൽ ക്രമം</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>കൂടുതൽ ലോഡ് ചെയ്യുക</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ക്യൂവിലേക്ക് ചേർക്കുക</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റിലേക്ക് സംരക്ഷിക്കുക</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>പിന്നീടത്തേക്ക് സംരക്ഷിക്കുക</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>പ്ലേബാക്കിന് YouTube-ന്റെ ഔദ്യോഗിക പ്ലെയർ ഉപയോഗിക്കുന്നു, മൊബൈൽ സൈറ്റ് ബദലായി. മീഡിയ URL-കളൊന്നും എക്സ്ട്രാക്റ്റ് ചെയ്യുകയോ ഡൗൺലോഡ് ചെയ്യുകയോ ഇല്ല.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>ലൈബ്രറി</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>പിന്നീടത്തേക്ക് സംരക്ഷിച്ചവ, ക്യൂ, പുനരാരംഭ സ്ഥാനങ്ങൾ എന്നിവ ഈ ഉപകരണത്തിൽ മാത്രം സംഭരിക്കുന്നു.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>പിന്നീടത്തേക്ക് സംരക്ഷിച്ചവ</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>പ്ലേബാക്ക് ക്യൂ</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>നീക്കം ചെയ്യുക</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>മുകളിലേക്ക് നീക്കുക</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>ക്യൂ പ്ലേ ചെയ്യുക</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>പ്രാദേശിക ലൈബ്രറി മായ്ക്കുക</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റിലേക്ക് സംരക്ഷിക്കുക</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube പ്ലേലിസ്റ്റ് മാറ്റങ്ങൾക്ക് പ്ലേലിസ്റ്റ് എഴുതാനുള്ള അനുമതിയോടെ വീണ്ടും സൈൻ ഇൻ ചെയ്യേണ്ടതുണ്ട്.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>പുതിയ പ്ലേലിസ്റ്റ് ശീർഷകം</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>സ്വകാര്യ പ്ലേലിസ്റ്റ് സൃഷ്ടിച്ച് സംരക്ഷിക്കുക</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>കുറിച്ച്</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>വീഡിയോകൾ</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റുകൾ</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>അടുത്തത്</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>മൊബൈൽ സൈറ്റ്</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റുകൾ സൃഷ്ടിക്കാനും അവയിലേക്ക് വീഡിയോകൾ ചേർക്കാനും നിങ്ങളുടെ പ്രൊഫൈൽ വായിക്കാനും അപ്ലോഡ് ചെയ്യാനും UniTube 2.0 YouTube അക്കൗണ്ട് മാനേജ്മെന്റ് ആക്സസ് ആവശ്യപ്പെടുന്നു. മുമ്പത്തെ പതിപ്പിൽ നിങ്ങൾ സൈൻ ഇൻ ചെയ്തിട്ടുണ്ടെങ്കിൽ, പ്ലേലിസ്റ്റുകളിലേക്ക് സംരക്ഷിക്കുന്നതിന് മുമ്പ് സൈൻ ഔട്ട് ചെയ്ത് വീണ്ടും സൈൻ ഇൻ ചെയ്യുക.</value>
+  </data>
 </root>

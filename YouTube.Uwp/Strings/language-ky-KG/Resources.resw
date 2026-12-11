@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Өзгөчө ыраазычылык</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Видеолор</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Каналдар</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Ойноо тизмелери</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Баары</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Бүгүн</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Ушул жума</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Ушул ай</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Ушул жыл</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 мүнөттөн кыска</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 мүнөттөн 20 мүнөткө чейин</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 мүнөттөн узун</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Азыр түз эфирде</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Алдыдагы</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Тиешелүүлүк</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Жүктөлгөн күнү</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Көрүүлөрдүн саны</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Рейтинг</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Операция ишке ашкан жок (ката {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Жергиликтүү китепкана дагы эле жүктөлүүдө. Бир аздан кийин кайра аракет кылыңыз.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Жергиликтүү китепкана файлы бузулган. Кайра баштоо үчүн жергиликтүү китепкананы тазалаңыз.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube ойноо тизмесиндеги өзгөртүүнү четке какты. Орнотуулардан чыгып, ойноо тизмесине уруксат берүү үчүн кайра кириңиз.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Ойноо тизмесинин аталышын киргизиңиз.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Ойноо тизмеси түзүлдү. Видео кошулууда...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>{0} тизмесине сакталды.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Бул видео {0} тизмесине мурунтан эле сакталган.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>Кийинчерээк үчүн сакталганы: {0}, кезекте: {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Видео {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Бул түзмөктөн бардык сакталган видеолорду, кезекти жана улантуу позицияларын өчүрөсүзбү?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Өчүрүү</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Жок кылуу</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>САКТАЛГАНДАРДАН ӨЧҮРҮҮ</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>КИЙИНЧЕРЭЭК ҮЧҮН САКТОО</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Кезекке кошулду.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Ойнотуу {0} убактысынан уланат.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>КАНАЛ</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>ОЙНОО ТИЗМЕСИ</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>жазылуулар</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Жазылууларыңыздагы акыркы жүктөөлөр, API квотасын үнөмдөө үчүн бир жолу 10 каналдан жүктөлөт. Көбүрөөк каналдарды кошуу үчүн дагы жүктөңүз.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>ойноо тизмеси</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Жүктөлүүдө...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Көрсөтө турган эч нерсе жок.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} видео</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>{0} убактысынан уланууда...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Бул видео үчүн камтылган ойноткуч жеткиликсиз. YouTube мобилдик сайтына которулду.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Кезек аяктады.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ЖЕРГИЛИКТҮҮ КИТЕПКАНА</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ЖАЗЫЛУУЛАР ТАСМАСЫ</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Мазмундун түрү</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Жүктөлгөн күнү</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Видеонун узактыгы</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Түз эфир абалы</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Иреттөө тартиби</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>ДАГЫ ЖҮКТӨӨ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>КЕЗЕККЕ КОШУУ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>ОЙНОО ТИЗМЕСИНЕ САКТОО</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>КИЙИНЧЕРЭЭК ҮЧҮН САКТОО</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Ойнотуу үчүн YouTube&apos;дун расмий ойноткучу колдонулат, запастык вариант катары мобилдик сайт. Эч кандай медиа URL даректери алынбайт же жүктөлүп алынбайт.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>китепкана</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Кийинчерээк үчүн сакталгандар, кезек жана улантуу позициялары ушул түзмөктө гана сакталат.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>кийинчерээк үчүн сакталгандар</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>ойнотуу кезеги</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ӨЧҮРҮҮ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ӨЙДӨ ЖЫЛДЫРУУ</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>КЕЗЕКТИ ОЙНОТУУ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ЖЕРГИЛИКТҮҮ КИТЕПКАНАНЫ ТАЗАЛОО</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>ойноо тизмесине сактоо</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube ойноо тизмелерин өзгөртүү үчүн ойноо тизмесине жазуу уруксаты менен кайра кирүү керек.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Жаңы ойноо тизмесинин аталышы</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>ЖЕКЕ ОЙНОО ТИЗМЕСИН ТҮЗҮП, САКТОО</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>жөнүндө</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>видеолор</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>ойноо тизмелери</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>КИЙИНКИ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>МОБИЛДИК САЙТ</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 ойноо тизмелерин түзүп, аларга видео кошуу, ошондой эле профилиңизди окуу жана жүктөө үчүн YouTube аккаунтун башкаруу мүмкүнчүлүгүн сурайт. Эгер мурунку версия менен кирген болсоңуз, ойноо тизмелерине сактоодон мурун чыгып, кайра кириңиз.</value>
+  </data>
 </root>

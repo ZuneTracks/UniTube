@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>विशेष धन्यवाद</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>वीडियो</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>चैनल</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>प्लेलिस्ट</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>कोई भी</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>आज</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>इस सप्ताह</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>इस महीने</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>इस वर्ष</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 मिनट से कम</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 से 20 मिनट</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 मिनट से अधिक</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>अभी लाइव</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>आगामी</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>प्रासंगिकता</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>अपलोड की तारीख</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>व्यू की संख्या</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>रेटिंग</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>कार्रवाई विफल रही (त्रुटि {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>स्थानीय लाइब्रेरी अभी भी लोड हो रही है. कुछ देर बाद पुनः प्रयास करें.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>स्थानीय लाइब्रेरी फ़ाइल क्षतिग्रस्त है. फिर से शुरू करने के लिए स्थानीय लाइब्रेरी साफ़ करें.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube ने प्लेलिस्ट परिवर्तन अस्वीकार कर दिया. सेटिंग्स में साइन आउट करें, फिर प्लेलिस्ट अनुमति देने के लिए पुनः साइन इन करें.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>प्लेलिस्ट का शीर्षक दर्ज करें.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>प्लेलिस्ट बनाई गई. वीडियो जोड़ा जा रहा है...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>{0} में सहेजा गया.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>यह वीडियो पहले से ही {0} में सहेजा गया था.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} बाद के लिए सहेजे गए, {1} कतार में.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>वीडियो {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>इस डिवाइस से सभी सहेजे गए वीडियो, कतार और फिर से शुरू करने की स्थितियाँ हटाएँ?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>हटाएँ</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>रद्द करें</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>सहेजे गए से हटाएँ</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>बाद के लिए सहेजें</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>कतार में जोड़ा गया.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>प्लेबैक {0} से फिर से शुरू होगा.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>चैनल</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>प्लेलिस्ट</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>सदस्यताएँ</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>आपकी सदस्यताओं के हाल के अपलोड, API कोटा बचाने के लिए एक बार में 10 चैनल लोड किए जाते हैं. अधिक चैनल शामिल करने के लिए और लोड करें.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>प्लेलिस्ट</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>लोड हो रहा है...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>दिखाने के लिए कुछ नहीं है.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} वीडियो</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>{0} से फिर से शुरू हो रहा है...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>इस वीडियो के लिए एम्बेड किया गया प्लेयर उपलब्ध नहीं है. YouTube मोबाइल साइट पर स्विच किया गया.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>कतार समाप्त हो गई है.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>स्थानीय लाइब्रेरी</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>सदस्यता फ़ीड</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>सामग्री का प्रकार</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>अपलोड की तारीख</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>वीडियो की अवधि</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>लाइव स्थिति</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>क्रमबद्ध करने का क्रम</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>और लोड करें</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>कतार में जोड़ें</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>प्लेलिस्ट में सहेजें</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>बाद के लिए सहेजें</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>प्लेबैक YouTube के आधिकारिक प्लेयर का उपयोग करता है, और विकल्प के रूप में मोबाइल साइट है. कोई भी मीडिया URL निकाला या डाउनलोड नहीं किया जाता.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>लाइब्रेरी</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>बाद के लिए सहेजे गए, कतार और फिर से शुरू करने की स्थितियाँ केवल इसी डिवाइस पर संग्रहीत होती हैं.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>बाद के लिए सहेजे गए</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>प्लेबैक कतार</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>हटाएँ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ऊपर ले जाएँ</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>कतार चलाएँ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>स्थानीय लाइब्रेरी साफ़ करें</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>प्लेलिस्ट में सहेजें</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube प्लेलिस्ट परिवर्तनों के लिए प्लेलिस्ट-लेखन अनुमति के साथ पुनः साइन इन करना आवश्यक है.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>नई प्लेलिस्ट का शीर्षक</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>निजी प्लेलिस्ट बनाएँ और सहेजें</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>के बारे में</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>वीडियो</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>प्लेलिस्ट</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>अगला</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>मोबाइल साइट</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 YouTube खाता प्रबंधन पहुँच का अनुरोध करता है ताकि वह प्लेलिस्ट बना सके और उनमें वीडियो जोड़ सके, साथ ही आपकी प्रोफ़ाइल पढ़ सके और अपलोड कर सके. यदि आपने पिछले संस्करण से साइन इन किया था, तो प्लेलिस्ट में सहेजने से पहले साइन आउट करें और पुनः साइन इन करें.</value>
+  </data>
 </root>

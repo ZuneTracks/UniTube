@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Հատուկ շնորհակալություն</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Տեսանյութեր</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Ալիքներ</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Տեսացանկեր</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Ցանկացած</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Այսօր</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Այս շաբաթ</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Այս ամիս</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Այս տարի</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 րոպեից պակաս</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4-ից 20 րոպե</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 րոպեից ավելի</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Հիմա ուղիղ եթերում</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Սպասվող</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Համապատասխանություն</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Վերբեռնման ամսաթիվ</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Դիտումների քանակ</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Վարկանիշ</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Գործողությունը ձախողվեց (սխալ {0})։</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Տեղային գրադարանը դեռ բեռնվում է։ Փորձեք մի փոքր ուշ։</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Տեղային գրադարանի ֆայլը վնասված է։ Մաքրեք տեղային գրադարանը՝ նորից սկսելու համար։</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube-ը մերժեց տեսացանկի փոփոխությունը։ Դուրս եկեք Կարգավորումներում, ապա նորից մուտք գործեք՝ տեսացանկի թույլտվություն տրամադրելու համար։</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Մուտքագրեք տեսացանկի անվանումը։</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Տեսացանկը ստեղծվեց։ Տեսանյութն ավելացվում է...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Պահպանվեց {0}-ում։</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Այս տեսանյութն արդեն պահպանված է {0}-ում։</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0}՝ պահված հետագայի համար, {1}՝ հերթում։</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Տեսանյութ {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Հեռացնե՞լ այս սարքից բոլոր պահված տեսանյութերը, հերթը և վերսկսման դիրքերը։</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Հեռացնել</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Չեղարկել</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ՀԵՌԱՑՆԵԼ ՊԱՀՎԱԾՆԵՐԻՑ</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>ՊԱՀԵԼ ՀԵՏԱԳԱՅԻ ՀԱՄԱՐ</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Ավելացվեց հերթին։</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Նվագարկումը կվերսկսվի {0}-ից։</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>ԱԼԻՔ</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>ՏԵՍԱՑԱՆԿ</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>բաժանորդագրություններ</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Վերջին վերբեռնումները ձեր բաժանորդագրություններից՝ բեռնված միաժամանակ 10 ալիքով՝ API քվոտան խնայելու համար։ Բեռնեք ավելին՝ ավելի շատ ալիքներ ներառելու համար։</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>տեսացանկ</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Բեռնվում է...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Ցուցադրելու բան չկա։</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} տեսանյութ</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Վերսկսվում է {0}-ից...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Ներկառուցված նվագարկիչը հասանելի չէ այս տեսանյութի համար։ Անցում կատարվեց YouTube-ի բջջային կայքին։</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Հերթն ավարտվեց։</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ՏԵՂԱՅԻՆ ԳՐԱԴԱՐԱՆ</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ԲԱԺԱՆՈՐԴԱԳՐՈՒԹՅՈՒՆՆԵՐԻ ԼՐԱՀՈՍ</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Բովանդակության տեսակ</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Վերբեռնման ամսաթիվ</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Տեսանյութի տևողություն</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Ուղիղ եթերի կարգավիճակ</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Դասավորման կարգ</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>ԲԵՌՆԵԼ ԱՎԵԼԻՆ</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>ԱՎԵԼԱՑՆԵԼ ՀԵՐԹԻՆ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>ՊԱՀԵԼ ՏԵՍԱՑԱՆԿՈՒՄ</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>ՊԱՀԵԼ ՀԵՏԱԳԱՅԻ ՀԱՄԱՐ</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Նվագարկումն օգտագործում է YouTube-ի պաշտոնական նվագարկիչը՝ բջջային կայքի պահուստային տարբերակով։ Մեդիա URL-ներ չեն արտահանվում կամ ներբեռնվում։</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>գրադարան</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Հետագայի համար պահվածները, հերթը և վերսկսման դիրքերը պահվում են միայն այս սարքում։</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>պահված հետագայի համար</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>նվագարկման հերթ</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ՀԵՌԱՑՆԵԼ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ՏԵՂԱՓՈԽԵԼ ՎԵՐ</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>ՆՎԱԳԱՐԿԵԼ ՀԵՐԹԸ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ՄԱՔՐԵԼ ՏԵՂԱՅԻՆ ԳՐԱԴԱՐԱՆԸ</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>պահել տեսացանկում</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube-ի տեսացանկերի փոփոխությունները պահանջում են նորից մուտք գործել՝ տեսացանկերում գրելու թույլտվությամբ։</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Նոր տեսացանկի անվանում</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>ՍՏԵՂԾԵԼ ԱՆՁՆԱԿԱՆ ՏԵՍԱՑԱՆԿ ԵՎ ՊԱՀԵԼ</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>մասին</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>տեսանյութեր</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>տեսացանկեր</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>ՀԱՋՈՐԴԸ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>ԲՋՋԱՅԻՆ ԿԱՅՔ</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0-ը խնդրում է YouTube հաշվի կառավարման թույլտվություն, որպեսզի կարողանա ստեղծել տեսացանկեր և դրանցում ավելացնել տեսանյութեր, ինչպես նաև կարդալ ձեր պրոֆիլը և վերբեռնել։ Եթե մուտք եք գործել ավելի վաղ տարբերակով, դուրս եկեք և նորից մուտք գործեք՝ նախքան տեսացանկերում պահելը։</value>
+  </data>
 </root>

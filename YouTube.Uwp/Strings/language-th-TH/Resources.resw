@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>ขอขอบคุณเป็นพิเศษ</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>วิดีโอ</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>ช่อง</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>เพลย์ลิสต์</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>ทั้งหมด</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>วันนี้</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>สัปดาห์นี้</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>เดือนนี้</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>ปีนี้</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>ต่ำกว่า 4 นาที</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 ถึง 20 นาที</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>มากกว่า 20 นาที</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>กำลังถ่ายทอดสด</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>กำลังจะมาถึง</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>ความเกี่ยวข้อง</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>วันที่อัปโหลด</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>จำนวนการดู</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>คะแนน</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>การดำเนินการล้มเหลว (ข้อผิดพลาด {0})</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>ไลบรารีในเครื่องยังโหลดอยู่ โปรดลองอีกครั้งในอีกสักครู่</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>ไฟล์ไลบรารีในเครื่องเสียหาย ล้างไลบรารีในเครื่องเพื่อเริ่มต้นใหม่</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube ปฏิเสธการเปลี่ยนแปลงเพลย์ลิสต์ ออกจากระบบในการตั้งค่า แล้วลงชื่อเข้าใช้อีกครั้งเพื่อให้สิทธิ์เพลย์ลิสต์</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>ป้อนชื่อเพลย์ลิสต์</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>สร้างเพลย์ลิสต์แล้ว กำลังเพิ่มวิดีโอ...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>บันทึกลงใน {0} แล้ว</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>วิดีโอนี้ถูกบันทึกลงใน {0} แล้ว</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>บันทึกไว้ดูภายหลัง {0} รายการ อยู่ในคิว {1} รายการ</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>วิดีโอ {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>ลบวิดีโอที่บันทึกไว้ทั้งหมด คิว และตำแหน่งการเล่นต่อออกจากอุปกรณ์นี้หรือไม่</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>ลบ</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>ยกเลิก</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>ลบออกจากรายการที่บันทึก</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>บันทึกไว้ดูภายหลัง</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>เพิ่มลงในคิวแล้ว</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>จะเล่นต่อที่ {0}</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>ช่อง</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>เพลย์ลิสต์</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>การสมัครสมาชิก</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>วิดีโอที่อัปโหลดล่าสุดจากการสมัครสมาชิกของคุณ โหลดครั้งละ 10 ช่องเพื่อประหยัดโควต้า API โหลดเพิ่มเติมเพื่อรวมช่องอื่นๆ</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>เพลย์ลิสต์</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>กำลังโหลด...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>ไม่มีอะไรให้แสดง</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} วิดีโอ</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>กำลังเล่นต่อที่ {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>โปรแกรมเล่นแบบฝังไม่พร้อมใช้งานสำหรับวิดีโอนี้ เปลี่ยนไปใช้เว็บไซต์ YouTube บนมือถือแล้ว</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>เล่นคิวจบแล้ว</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ไลบรารีในเครื่อง</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ฟีดการสมัครสมาชิก</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>ประเภทเนื้อหา</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>วันที่อัปโหลด</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>ความยาววิดีโอ</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>สถานะการถ่ายทอดสด</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>ลำดับการจัดเรียง</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>โหลดเพิ่มเติม</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>เพิ่มลงในคิว</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>บันทึกลงในเพลย์ลิสต์</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>บันทึกไว้ดูภายหลัง</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>การเล่นใช้โปรแกรมเล่นอย่างเป็นทางการของ YouTube โดยมีเว็บไซต์บนมือถือเป็นทางเลือกสำรอง ไม่มีการดึงหรือดาวน์โหลด URL ของสื่อ</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>ไลบรารี</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>รายการที่บันทึกไว้ดูภายหลัง คิว และตำแหน่งการเล่นต่อจะถูกจัดเก็บไว้ในอุปกรณ์นี้เท่านั้น</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>บันทึกไว้ดูภายหลัง</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>คิวการเล่น</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ลบ</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>เลื่อนขึ้น</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>เล่นคิว</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ล้างไลบรารีในเครื่อง</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>บันทึกลงในเพลย์ลิสต์</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>การเปลี่ยนแปลงเพลย์ลิสต์ YouTube ต้องลงชื่อเข้าใช้อีกครั้งพร้อมสิทธิ์เขียนเพลย์ลิสต์</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>ชื่อเพลย์ลิสต์ใหม่</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>สร้างเพลย์ลิสต์ส่วนตัวและบันทึก</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>เกี่ยวกับ</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>วิดีโอ</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>เพลย์ลิสต์</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>ถัดไป</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>เว็บไซต์บนมือถือ</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 ขอสิทธิ์เข้าถึงการจัดการบัญชี YouTube เพื่อให้สามารถสร้างเพลย์ลิสต์และเพิ่มวิดีโอลงในเพลย์ลิสต์ได้ รวมถึงอ่านโปรไฟล์ของคุณและอัปโหลด หากคุณลงชื่อเข้าใช้ด้วยเวอร์ชันก่อนหน้า ให้ออกจากระบบแล้วลงชื่อเข้าใช้อีกครั้งก่อนบันทึกลงในเพลย์ลิสต์</value>
+  </data>
 </root>

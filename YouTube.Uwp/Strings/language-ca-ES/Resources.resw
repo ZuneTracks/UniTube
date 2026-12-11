@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Agraïments especials</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Vídeos</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Canals</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Llistes de reproducció</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Qualsevol</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Avui</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Aquesta setmana</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Aquest mes</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Aquest any</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Menys de 4 minuts</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>De 4 a 20 minuts</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Més de 20 minuts</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>En directe ara</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Properament</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Rellevància</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Data de penjada</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Nombre de visualitzacions</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Valoració</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>L&apos;operació ha fallat (error {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>La biblioteca local encara s&apos;està carregant. Torna-ho a provar d&apos;aquí a un moment.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>El fitxer de la biblioteca local està malmès. Esborra la biblioteca local per començar de nou.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube ha rebutjat el canvi a la llista de reproducció. Tanca la sessió a Configuració i torna a iniciar la sessió per concedir el permís de llistes de reproducció.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Introdueix un títol per a la llista de reproducció.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>S&apos;ha creat la llista de reproducció. S&apos;està afegint el vídeo...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>S&apos;ha desat a {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Aquest vídeo ja s&apos;havia desat a {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} desats per a més tard, {1} a la cua.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Vídeo {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Vols suprimir d&apos;aquest dispositiu tots els vídeos desats, la cua i les posicions de represa?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Suprimeix</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Cancel·la</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>TREU DELS DESATS</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>DESA PER A MÉS TARD</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>S&apos;ha afegit a la cua.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>La reproducció es reprendrà a {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>CANAL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>LLISTA DE REPRODUCCIÓ</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>subscripcions</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Vídeos penjats recentment a les teves subscripcions, carregats de 10 en 10 canals per estalviar quota de l&apos;API. Carrega&apos;n més per incloure més canals.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>llista de reproducció</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>S&apos;està carregant...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>No hi ha res a mostrar.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} vídeos</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>S&apos;està reprenent a {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>El reproductor incrustat no està disponible per a aquest vídeo. S&apos;ha canviat al lloc mòbil de YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>La cua ha acabat.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>BIBLIOTECA LOCAL</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>NOVETATS DE LES SUBSCRIPCIONS</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Tipus de contingut</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Data de penjada</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Durada del vídeo</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Estat en directe</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Ordre de classificació</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>CARREGA&apos;N MÉS</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>AFEGEIX A LA CUA</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>DESA A UNA LLISTA DE REPRODUCCIÓ</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>DESA PER A MÉS TARD</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>La reproducció utilitza el reproductor oficial de YouTube, amb el lloc mòbil com a alternativa. No s&apos;extreu ni es baixa cap URL multimèdia.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>biblioteca</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Els elements desats per a més tard, la cua i les posicions de represa només s&apos;emmagatzemen en aquest dispositiu.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>desats per a més tard</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>cua de reproducció</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>SUPRIMEIX</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>MOU AMUNT</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>REPRODUEIX LA CUA</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ESBORRA LA BIBLIOTECA LOCAL</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>desa a una llista de reproducció</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Els canvis a les llistes de reproducció de YouTube requereixen tornar a iniciar la sessió amb permís d&apos;escriptura de llistes de reproducció.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Títol de la nova llista de reproducció</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>CREA UNA LLISTA DE REPRODUCCIÓ PRIVADA I DESA</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>quant a</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>vídeos</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>llistes de reproducció</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>SEGÜENT</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>LLOC MÒBIL</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 demana accés a la gestió del compte de YouTube perquè pugui crear llistes de reproducció i afegir-hi vídeos, així com llegir el teu perfil i penjar vídeos. Si vas iniciar la sessió amb una versió anterior, tanca la sessió i torna-la a iniciar abans de desar a llistes de reproducció.</value>
+  </data>
 </root>

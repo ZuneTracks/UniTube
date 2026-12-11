@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>විශේෂ ස්තුතිය</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>වීඩියෝ</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>නාලිකා</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>ධාවන ලැයිස්තු</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>ඕනෑම</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>අද</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>මෙම සතිය</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>මෙම මාසය</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>මෙම වසර</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>මිනිත්තු 4කට අඩු</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>මිනිත්තු 4 සිට 20 දක්වා</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>මිනිත්තු 20කට වැඩි</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>දැන් සජීවී</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>ඉදිරියට එන</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>අදාළත්වය</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>උඩුගත කළ දිනය</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>නැරඹුම් ගණන</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>ශ්‍රේණිගත කිරීම</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>මෙහෙයුම අසාර්ථක විය (දෝෂය {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>දේශීය පුස්තකාලය තවමත් පූරණය වෙමින් පවතී. මොහොතකින් නැවත උත්සාහ කරන්න.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>දේශීය පුස්තකාල ගොනුව හානි වී ඇත. නැවත ආරම්භ කිරීමට දේශීය පුස්තකාලය හිස් කරන්න.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube ධාවන ලැයිස්තු වෙනස ප්‍රතික්ෂේප කළේය. සැකසුම් තුළ Sign Out කර, ධාවන ලැයිස්තු අවසරය ලබා දීමට නැවත පුරනය වන්න.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>ධාවන ලැයිස්තු මාතෘකාවක් ඇතුළත් කරන්න.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>ධාවන ලැයිස්තුව සාදන ලදී. වීඩියෝව එක් කරමින්...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>{0} වෙත සුරකින ලදී.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>මෙම වීඩියෝව දැනටමත් {0} වෙත සුරකා ඇත.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>පසුව සඳහා සුරැකි {0}, පෝලිමේ {1}.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>වීඩියෝ {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>සියලු සුරැකි වීඩියෝ, පෝලිම සහ නැවත ආරම්භ ස්ථාන මෙම උපාංගයෙන් ඉවත් කරන්නද?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>ඉවත් කරන්න</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>අවලංගු කරන්න</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>සුරැකි ඒවායින් ඉවත් කරන්න</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>පසුව සඳහා සුරකින්න</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>පෝලිමට එක් කරන ලදී.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>ධාවනය {0} සිට නැවත ආරම්භ වනු ඇත.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>නාලිකාව</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>ධාවන ලැයිස්තුව</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>දායකත්ව</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>ඔබේ දායකත්වවලින් මෑත උඩුගත කිරීම්, API කෝටාව ඉතිරි කිරීමට වරකට නාලිකා 10 බැගින් පූරණය කෙරේ. තවත් නාලිකා ඇතුළත් කිරීමට තවත් පූරණය කරන්න.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>ධාවන ලැයිස්තුව</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>පූරණය වෙමින්...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>පෙන්වීමට කිසිවක් නැත.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>වීඩියෝ {0}ක්</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>{0} සිට නැවත ආරම්භ කරමින්...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>මෙම වීඩියෝව සඳහා කාවැද්දූ ධාවකය ලබා ගත නොහැක. YouTube ජංගම අඩවියට මාරු විය.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>පෝලිම අවසන් විය.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>දේශීය පුස්තකාලය</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>දායකත්ව සංග්‍රහය</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>අන්තර්ගත වර්ගය</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>උඩුගත කළ දිනය</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>වීඩියෝ කාල සීමාව</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>සජීවී තත්ත්වය</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>අනුපිළිවෙළ</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>තවත් පූරණය කරන්න</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>පෝලිමට එක් කරන්න</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>ධාවන ලැයිස්තුවට සුරකින්න</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>පසුව සඳහා සුරකින්න</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>ධාවනය සඳහා YouTube හි නිල ධාවකය භාවිත කරන අතර, විකල්පයක් ලෙස ජංගම අඩවිය භාවිත වේ. කිසිදු මාධ්‍ය URL එකක් උපුටා ගැනීම හෝ බාගත කිරීම සිදු නොවේ.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>පුස්තකාලය</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>පසුව සඳහා සුරැකි දෑ, පෝලිම සහ නැවත ආරම්භ ස්ථාන මෙම උපාංගයේ පමණක් ගබඩා කෙරේ.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>පසුව සඳහා සුරැකි</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>ධාවන පෝලිම</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>ඉවත් කරන්න</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>ඉහළට ගෙන යන්න</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>පෝලිම ධාවනය කරන්න</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>දේශීය පුස්තකාලය හිස් කරන්න</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>ධාවන ලැයිස්තුවට සුරකින්න</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube ධාවන ලැයිස්තු වෙනස් කිරීම් සඳහා ධාවන ලැයිස්තු ලිවීමේ අවසරය සමඟ නැවත පුරනය වීම අවශ්‍ය වේ.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>නව ධාවන ලැයිස්තු මාතෘකාව</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>පුද්ගලික ධාවන ලැයිස්තුවක් සාදා සුරකින්න</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>ගැන</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>වීඩියෝ</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>ධාවන ලැයිස්තු</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>ඊළඟ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>ජංගම අඩවිය</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 ධාවන ලැයිස්තු සෑදීමට සහ ඒවාට වීඩියෝ එක් කිරීමට මෙන්ම ඔබේ පැතිකඩ කියවීමට සහ උඩුගත කිරීමට YouTube ගිණුම් කළමනාකරණ ප්‍රවේශය ඉල්ලා සිටී. ඔබ පෙර අනුවාදයකින් පුරනය වී ඇත්නම්, ධාවන ලැයිස්තුවලට සුරැකීමට පෙර Sign Out කර නැවත පුරනය වන්න.</value>
+  </data>
 </root>

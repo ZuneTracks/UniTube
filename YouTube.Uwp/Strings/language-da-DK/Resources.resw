@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Særlig tak</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Videoer</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Kanaler</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Afspilningslister</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>I dag</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Denne uge</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Denne måned</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Dette år</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Under 4 minutter</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 til 20 minutter</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Over 20 minutter</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Live nu</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Kommende</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Relevans</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Uploaddato</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Antal visninger</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Bedømmelse</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Handlingen mislykkedes (fejl {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Det lokale bibliotek indlæses stadig. Prøv igen om et øjeblik.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Filen med det lokale bibliotek er beskadiget. Ryd det lokale bibliotek for at starte forfra.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube afviste ændringen af afspilningslisten. Log ud under Indstillinger, og log derefter ind igen for at give tilladelse til afspilningslister.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Angiv en titel til afspilningslisten.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Afspilningslisten er oprettet. Tilføjer videoen...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Gemt i {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Denne video var allerede gemt i {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} gemt til senere, {1} i køen.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Video {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Vil du fjerne alle gemte videoer, køen og genoptagelsespositioner fra denne enhed?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Fjern</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>FJERN FRA GEMTE</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>GEM TIL SENERE</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Føjet til køen.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Afspilningen genoptages ved {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>KANAL</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>AFSPILNINGSLISTE</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>abonnementer</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Nye uploads fra dine abonnementer, indlæst 10 kanaler ad gangen for at spare API-kvote. Indlæs flere for at medtage flere kanaler.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>afspilningsliste</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Indlæser...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Intet at vise.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} videoer</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Genoptager ved {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Den integrerede afspiller er ikke tilgængelig for denne video. Skiftede til YouTubes mobilwebsted.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Køen er færdig.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>LOKALT BIBLIOTEK</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ABONNEMENTSFEED</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Indholdstype</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Uploaddato</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Videolængde</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Livestatus</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Sortering</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>INDLÆS FLERE</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>FØJ TIL KØ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>GEM PÅ AFSPILNINGSLISTE</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>GEM TIL SENERE</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Afspilning bruger YouTubes officielle afspiller med mobilwebstedet som reserve. Ingen medie-URL&apos;er udtrækkes eller downloades.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>bibliotek</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Gemt til senere, kø og genoptagelsespositioner gemmes kun på denne enhed.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>gemt til senere</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>afspilningskø</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>FJERN</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>FLYT OP</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>AFSPIL KØ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>RYD LOKALT BIBLIOTEK</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>gem på afspilningsliste</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Ændringer af YouTube-afspilningslister kræver, at du logger ind igen med skrivetilladelse til afspilningslister.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Titel på ny afspilningsliste</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>OPRET PRIVAT AFSPILNINGSLISTE OG GEM</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>om</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>videoer</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>afspilningslister</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>NÆSTE</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>MOBILWEBSTED</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 beder om adgang til administration af din YouTube-konto, så appen kan oprette afspilningslister og føje videoer til dem samt læse din profil og uploade. Hvis du loggede ind med en tidligere version, skal du logge ud og logge ind igen, før du gemmer på afspilningslister.</value>
+  </data>
 </root>

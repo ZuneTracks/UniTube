@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>特別な感謝</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>ビデオ</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>チャンネル</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>プレイリスト</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>今日</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>今週</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>今月</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>今年</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>4 分未満</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4～20 分</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>20 分超</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>ライブ配信中</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>近日公開</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>関連度</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>アップロード日</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>視聴回数</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>評価</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>操作に失敗しました (エラー {0})。</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>ローカル ライブラリを読み込んでいます。しばらくしてからもう一度お試しください。</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>ローカル ライブラリ ファイルが破損しています。ローカル ライブラリをクリアして最初からやり直してください。</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube がプレイリストの変更を拒否しました。設定でサインアウトしてから、もう一度サインインしてプレイリストへのアクセス許可を付与してください。</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>プレイリストのタイトルを入力してください。</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>プレイリストを作成しました。ビデオを追加しています...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>{0} に保存しました。</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>このビデオは既に {0} に保存されています。</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>後で見る: {0}、キュー: {1}。</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>ビデオ {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>保存したすべてのビデオ、キュー、再開位置をこのデバイスから削除しますか?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>保存済みから削除</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>後で見るに保存</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>キューに追加しました。</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>{0} から再生を再開します。</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>チャンネル</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>プレイリスト</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>サブスクリプション</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>サブスクリプションの最近のアップロードです。API クォータを節約するため、一度に 10 チャンネルずつ読み込みます。さらに読み込むと、より多くのチャンネルが含まれます。</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>プレイリスト</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>読み込み中...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>表示する項目がありません。</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} 本のビデオ</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>{0} から再開しています...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>このビデオでは埋め込みプレーヤーを利用できません。YouTube モバイル サイトに切り替えました。</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>キューの再生が終了しました。</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>ローカル ライブラリ</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>サブスクリプション フィード</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>コンテンツの種類</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>アップロード日</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>ビデオの長さ</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>ライブ配信の状態</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>並べ替え順</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>さらに読み込む</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>キューに追加</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>プレイリストに保存</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>後で見るに保存</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>再生には YouTube の公式プレーヤーを使用し、利用できない場合はモバイル サイトに切り替えます。メディア URL の抽出やダウンロードは行いません。</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>ライブラリ</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>後で見る、キュー、再開位置はこのデバイスにのみ保存されます。</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>後で見る</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>再生キュー</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>上へ移動</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>キューを再生</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>ローカル ライブラリをクリア</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>プレイリストに保存</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>YouTube のプレイリストを変更するには、プレイリストへの書き込み権限を付与して再度サインインする必要があります。</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>新しいプレイリストのタイトル</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>非公開プレイリストを作成して保存</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>概要</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>ビデオ</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>プレイリスト</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>モバイル サイト</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 は、プレイリストの作成とビデオの追加、およびプロフィールの読み取りとアップロードを行うために、YouTube アカウントの管理アクセスを要求します。以前のバージョンでサインインした場合は、プレイリストに保存する前にサインアウトしてから再度サインインしてください。</value>
+  </data>
 </root>

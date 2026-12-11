@@ -789,4 +789,229 @@
   <data name="Settings.AboutSpecialThanks" xml:space="preserve">
     <value>Sérstakar þakkir</value>
   </data>
+  <data name="V2.Filter.video" xml:space="preserve">
+    <value>Myndbönd</value>
+  </data>
+  <data name="V2.Filter.channel" xml:space="preserve">
+    <value>Rásir</value>
+  </data>
+  <data name="V2.Filter.playlist" xml:space="preserve">
+    <value>Spilunarlistar</value>
+  </data>
+  <data name="V2.Filter.any" xml:space="preserve">
+    <value>Hvað sem er</value>
+  </data>
+  <data name="V2.Filter.today" xml:space="preserve">
+    <value>Í dag</value>
+  </data>
+  <data name="V2.Filter.week" xml:space="preserve">
+    <value>Þessa viku</value>
+  </data>
+  <data name="V2.Filter.month" xml:space="preserve">
+    <value>Þennan mánuð</value>
+  </data>
+  <data name="V2.Filter.year" xml:space="preserve">
+    <value>Þetta ár</value>
+  </data>
+  <data name="V2.Filter.short" xml:space="preserve">
+    <value>Styttri en 4 mínútur</value>
+  </data>
+  <data name="V2.Filter.medium" xml:space="preserve">
+    <value>4 til 20 mínútur</value>
+  </data>
+  <data name="V2.Filter.long" xml:space="preserve">
+    <value>Lengri en 20 mínútur</value>
+  </data>
+  <data name="V2.Filter.live" xml:space="preserve">
+    <value>Í beinni núna</value>
+  </data>
+  <data name="V2.Filter.upcoming" xml:space="preserve">
+    <value>Væntanlegt</value>
+  </data>
+  <data name="V2.Filter.relevance" xml:space="preserve">
+    <value>Vægi</value>
+  </data>
+  <data name="V2.Filter.date" xml:space="preserve">
+    <value>Upphleðsludagur</value>
+  </data>
+  <data name="V2.Filter.viewCount" xml:space="preserve">
+    <value>Fjöldi áhorfa</value>
+  </data>
+  <data name="V2.Filter.rating" xml:space="preserve">
+    <value>Einkunn</value>
+  </data>
+  <data name="V2.OperationFailed" xml:space="preserve">
+    <value>Aðgerðin mistókst (villa {0}).</value>
+  </data>
+  <data name="V2.LibraryNotLoaded" xml:space="preserve">
+    <value>Staðbundna safnið er enn að hlaðast. Reyndu aftur eftir smástund.</value>
+  </data>
+  <data name="V2.LibraryDamaged" xml:space="preserve">
+    <value>Skrá staðbundna safnsins er skemmd. Hreinsaðu staðbundna safnið til að byrja upp á nýtt.</value>
+  </data>
+  <data name="V2.PlaylistPermission" xml:space="preserve">
+    <value>YouTube hafnaði breytingunni á spilunarlistanum. Skráðu þig út í Stillingum og skráðu þig svo inn aftur til að veita heimild fyrir spilunarlista.</value>
+  </data>
+  <data name="V2.PlaylistTitleRequired" xml:space="preserve">
+    <value>Sláðu inn titil spilunarlista.</value>
+  </data>
+  <data name="V2.PlaylistCreated" xml:space="preserve">
+    <value>Spilunarlisti búinn til. Bætir myndbandinu við...</value>
+  </data>
+  <data name="V2.PlaylistSaved" xml:space="preserve">
+    <value>Vistað í {0}.</value>
+  </data>
+  <data name="V2.PlaylistAlreadySaved" xml:space="preserve">
+    <value>Þetta myndband var þegar vistað í {0}.</value>
+  </data>
+  <data name="V2.LocalLibraryStatus" xml:space="preserve">
+    <value>{0} vistað til síðar, {1} í biðröðinni.</value>
+  </data>
+  <data name="V2.VideoPlaceholder" xml:space="preserve">
+    <value>Myndband {0}</value>
+  </data>
+  <data name="V2.ClearLibraryConfirm" xml:space="preserve">
+    <value>Fjarlægja öll vistuð myndbönd, biðröðina og spilunarstöður úr þessu tæki?</value>
+  </data>
+  <data name="V2.Remove" xml:space="preserve">
+    <value>Fjarlægja</value>
+  </data>
+  <data name="V2.Cancel" xml:space="preserve">
+    <value>Hætta við</value>
+  </data>
+  <data name="V2.RemoveSaved" xml:space="preserve">
+    <value>FJARLÆGJA ÚR VISTUÐU</value>
+  </data>
+  <data name="V2.SaveLater" xml:space="preserve">
+    <value>VISTA TIL SÍÐAR</value>
+  </data>
+  <data name="V2.Queued" xml:space="preserve">
+    <value>Bætt við biðröðina.</value>
+  </data>
+  <data name="V2.ResumeAt" xml:space="preserve">
+    <value>Spilun heldur áfram við {0}.</value>
+  </data>
+  <data name="V2.Kind.channel" xml:space="preserve">
+    <value>RÁS</value>
+  </data>
+  <data name="V2.Kind.playlist" xml:space="preserve">
+    <value>SPILUNARLISTI</value>
+  </data>
+  <data name="V2.FeedHeader" xml:space="preserve">
+    <value>áskriftir</value>
+  </data>
+  <data name="V2.FeedExplanation" xml:space="preserve">
+    <value>Nýjustu upphleðslur úr áskriftunum þínum, hlaðið 10 rásum í einu til að spara API-kvóta. Hlaða fleiri til að taka með fleiri rásir.</value>
+  </data>
+  <data name="V2.PlaylistHeader" xml:space="preserve">
+    <value>spilunarlisti</value>
+  </data>
+  <data name="V2.Loading" xml:space="preserve">
+    <value>Hleður...</value>
+  </data>
+  <data name="V2.CollectionEmpty" xml:space="preserve">
+    <value>Ekkert að sýna.</value>
+  </data>
+  <data name="V2.CollectionCount" xml:space="preserve">
+    <value>{0} myndbönd</value>
+  </data>
+  <data name="V2.Resuming" xml:space="preserve">
+    <value>Heldur áfram við {0}...</value>
+  </data>
+  <data name="V2.PlayerFallback" xml:space="preserve">
+    <value>Innfellti spilarinn er ekki tiltækur fyrir þetta myndband. Skipt yfir á farsímavef YouTube.</value>
+  </data>
+  <data name="V2.QueueFinished" xml:space="preserve">
+    <value>Biðröðinni er lokið.</value>
+  </data>
+  <data name="V2LibraryButton.Content" xml:space="preserve">
+    <value>STAÐBUNDIÐ SAFN</value>
+  </data>
+  <data name="V2FeedButton.Content" xml:space="preserve">
+    <value>ÁSKRIFTASTRAUMUR</value>
+  </data>
+  <data name="V2SearchType.Header" xml:space="preserve">
+    <value>Tegund efnis</value>
+  </data>
+  <data name="V2SearchDate.Header" xml:space="preserve">
+    <value>Upphleðsludagur</value>
+  </data>
+  <data name="V2SearchDuration.Header" xml:space="preserve">
+    <value>Lengd myndbands</value>
+  </data>
+  <data name="V2SearchEvent.Header" xml:space="preserve">
+    <value>Staða beinnar útsendingar</value>
+  </data>
+  <data name="V2SearchOrder.Header" xml:space="preserve">
+    <value>Röðun</value>
+  </data>
+  <data name="V2MoreButton.Content" xml:space="preserve">
+    <value>HLAÐA FLEIRI</value>
+  </data>
+  <data name="V2QueueButton.Content" xml:space="preserve">
+    <value>BÆTA Í BIÐRÖÐ</value>
+  </data>
+  <data name="V2SavePlaylistButton.Content" xml:space="preserve">
+    <value>VISTA Á SPILUNARLISTA</value>
+  </data>
+  <data name="V2SaveLaterButton.Content" xml:space="preserve">
+    <value>VISTA TIL SÍÐAR</value>
+  </data>
+  <data name="V2PlaybackDescription.Text" xml:space="preserve">
+    <value>Spilun notar opinberan spilara YouTube, með farsímavef til vara. Engar slóðir á miðlaefni eru dregnar út eða sóttar.</value>
+  </data>
+  <data name="V2LibraryTitle.Text" xml:space="preserve">
+    <value>safn</value>
+  </data>
+  <data name="V2LocalLibrary.Text" xml:space="preserve">
+    <value>Vistað til síðar, biðröð og spilunarstöður eru aðeins geymd á þessu tæki.</value>
+  </data>
+  <data name="V2SavedHeading.Text" xml:space="preserve">
+    <value>vistað til síðar</value>
+  </data>
+  <data name="V2QueueHeading.Text" xml:space="preserve">
+    <value>spilunarbiðröð</value>
+  </data>
+  <data name="V2RemoveButton.Content" xml:space="preserve">
+    <value>FJARLÆGJA</value>
+  </data>
+  <data name="V2EarlierButton.Content" xml:space="preserve">
+    <value>FÆRA UPP</value>
+  </data>
+  <data name="V2PlayQueueButton.Content" xml:space="preserve">
+    <value>SPILA BIÐRÖÐ</value>
+  </data>
+  <data name="V2ClearLibraryButton.Content" xml:space="preserve">
+    <value>HREINSA STAÐBUNDIÐ SAFN</value>
+  </data>
+  <data name="V2PlaylistSaveTitle.Text" xml:space="preserve">
+    <value>vista á spilunarlista</value>
+  </data>
+  <data name="V2PlaylistPermission.Text" xml:space="preserve">
+    <value>Breytingar á spilunarlistum YouTube krefjast þess að þú skráir þig inn aftur með skrifheimild fyrir spilunarlista.</value>
+  </data>
+  <data name="V2NewPlaylistTitle.Header" xml:space="preserve">
+    <value>Titill nýs spilunarlista</value>
+  </data>
+  <data name="V2CreatePlaylistButton.Content" xml:space="preserve">
+    <value>BÚA TIL EINKASPILUNARLISTA OG VISTA</value>
+  </data>
+  <data name="V2ChannelAbout.Header" xml:space="preserve">
+    <value>um</value>
+  </data>
+  <data name="V2ChannelVideos.Header" xml:space="preserve">
+    <value>myndbönd</value>
+  </data>
+  <data name="V2ChannelPlaylists.Header" xml:space="preserve">
+    <value>spilunarlistar</value>
+  </data>
+  <data name="V2NextButton.Content" xml:space="preserve">
+    <value>NÆSTA</value>
+  </data>
+  <data name="V2MobileSiteButton.Content" xml:space="preserve">
+    <value>FARSÍMAVEFUR</value>
+  </data>
+  <data name="V2ScopeNote.Text" xml:space="preserve">
+    <value>UniTube 2.0 biður um aðgang að umsjón YouTube-reiknings svo það geti búið til spilunarlista og bætt myndböndum við þá, auk þess að lesa prófílinn þinn og hlaða upp. Ef þú skráðir þig inn með eldri útgáfu skaltu skrá þig út og inn aftur áður en þú vistar á spilunarlista.</value>
+  </data>
 </root>
