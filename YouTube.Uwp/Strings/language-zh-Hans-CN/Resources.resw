@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>自动</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>详细日志记录(用于疑难解答)</value>
+  </data>
 </root>

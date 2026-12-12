@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.0.10.0 - Diagnostics switch
+
+- Diagnostics are quieter: errors are always logged, while routine player and app events are logged only when the new **Detailed logging** switch on the Diagnostics page is on (off by default).
+- Removed the temporary player corner probe.
+
 ## v2.0.9.0 - Player corner cleanup
 
 - Captions on/off through the app's CC button is confirmed working.

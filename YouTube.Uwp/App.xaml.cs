@@ -23,7 +23,7 @@ namespace YouTube.Uwp
 
         protected override void OnLaunched(LaunchActivatedEventArgs e)
         {
-            DiagnosticLog.Write("App.Launch", "Application launched.");
+            DiagnosticLog.WriteDetail("App.Launch", "Application launched.");
             EnsureMainPage();
             Window.Current.Activate();
         }
@@ -45,7 +45,7 @@ namespace YouTube.Uwp
 
         private void OnSuspending(object sender, SuspendingEventArgs e)
         {
-            DiagnosticLog.Write("App.Suspend", "Application suspending.");
+            DiagnosticLog.WriteDetail("App.Suspend", "Application suspending.");
             SuspendingDeferral deferral = e.SuspendingOperation.GetDeferral();
             deferral.Complete();
         }

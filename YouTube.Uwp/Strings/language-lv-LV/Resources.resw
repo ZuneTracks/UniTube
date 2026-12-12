@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Automātiski</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Detalizēta reģistrēšana (problēmu novēršanai)</value>
+  </data>
 </root>

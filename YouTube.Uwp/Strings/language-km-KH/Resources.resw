@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>ស្វ័យប្រវត្តិ</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>កំណត់ហេតុលម្អិត (សម្រាប់ដោះស្រាយបញ្ហា)</value>
+  </data>
 </root>

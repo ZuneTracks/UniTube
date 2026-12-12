@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>ස්වයංක්‍රීය</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>විස්තරාත්මක ලොග් කිරීම (දෝෂ නිරාකරණය සඳහා)</value>
+  </data>
 </root>

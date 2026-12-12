@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Otomatiki</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Kumbukumbu za kina (kwa utatuzi)</value>
+  </data>
 </root>

@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Automat</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Jurnalizare detaliată (pentru depanare)</value>
+  </data>
 </root>

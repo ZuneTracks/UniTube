@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Автонастройка</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Подробный журнал (для устранения неполадок)</value>
+  </data>
 </root>

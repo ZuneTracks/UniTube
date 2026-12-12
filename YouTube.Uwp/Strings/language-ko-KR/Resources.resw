@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>자동</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>자세한 로깅(문제 해결용)</value>
+  </data>
 </root>

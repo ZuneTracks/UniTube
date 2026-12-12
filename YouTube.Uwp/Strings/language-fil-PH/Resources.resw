@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Awtomatiko</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Detalyadong pag-log (para sa pag-troubleshoot)</value>
+  </data>
 </root>

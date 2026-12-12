@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Automatisk</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Detaljerad loggning (för felsökning)</value>
+  </data>
 </root>

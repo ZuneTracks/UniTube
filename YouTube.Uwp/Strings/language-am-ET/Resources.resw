@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>ራስ-ሰር</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>ዝርዝር ምዝግብ ማስታወሻ (ለችግር መፍቻ)</value>
+  </data>
 </root>

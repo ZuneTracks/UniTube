@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Outomaties</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Gedetailleerde logboek (vir probleemoplossing)</value>
+  </data>
 </root>

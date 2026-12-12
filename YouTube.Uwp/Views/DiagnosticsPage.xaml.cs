@@ -12,7 +12,13 @@ namespace YouTube.Uwp.Views
         public DiagnosticsPage()
         {
             InitializeComponent();
+            DetailedLogToggle.IsOn = DiagnosticLog.IsDetailedEnabled;
             RefreshLog();
+        }
+
+        private void DetailedLogToggle_Toggled(object sender, RoutedEventArgs e)
+        {
+            DiagnosticLog.IsDetailedEnabled = DetailedLogToggle.IsOn;
         }
 
         private void BackButton_Click(object sender, RoutedEventArgs e)

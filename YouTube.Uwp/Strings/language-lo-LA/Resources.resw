@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>ອັດຕະໂນມັດ</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>ບັນທຶກລະອຽດ (ສຳລັບແກ້ໄຂບັນຫາ)</value>
+  </data>
 </root>

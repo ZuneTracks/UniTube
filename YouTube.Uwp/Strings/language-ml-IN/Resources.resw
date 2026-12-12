@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>സ്വയമേവ</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>വിശദമായ ലോഗിംഗ് (ട്രബിൾഷൂട്ടിംഗിനായി)</value>
+  </data>
 </root>

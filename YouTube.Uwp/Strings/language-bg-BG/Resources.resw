@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Автоматично</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Подробен дневник (за отстраняване на проблеми)</value>
+  </data>
 </root>

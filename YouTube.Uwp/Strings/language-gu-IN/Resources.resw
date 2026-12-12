@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>ઑટો</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>વિગતવાર લૉગિંગ (સમસ્યા નિવારણ માટે)</value>
+  </data>
 </root>

@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Samodejno</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Podrobno beleženje (za odpravljanje težav)</value>
+  </data>
 </root>

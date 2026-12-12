@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>تلقائي</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>تسجيل تفصيلي (لاستكشاف الأخطاء وإصلاحها)</value>
+  </data>
 </root>

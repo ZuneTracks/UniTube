@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Αυτόματα</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Λεπτομερής καταγραφή (για αντιμετώπιση προβλημάτων)</value>
+  </data>
 </root>

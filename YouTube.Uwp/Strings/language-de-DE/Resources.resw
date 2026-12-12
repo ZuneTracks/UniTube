@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Automatisch</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Ausführliche Protokollierung (zur Fehlerbehebung)</value>
+  </data>
 </root>

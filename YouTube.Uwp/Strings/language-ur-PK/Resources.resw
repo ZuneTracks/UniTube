@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>خودکار</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>تفصیلی لاگنگ (مسائل کے حل کے لیے)</value>
+  </data>
 </root>

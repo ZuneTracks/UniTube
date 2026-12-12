@@ -7,7 +7,27 @@ namespace YouTube.Uwp.Services
     internal static class DiagnosticLog
     {
         private const string LogKey = "DiagnosticLog";
+        private const string DetailedKey = "DiagnosticLog.Detailed";
         private const int MaximumCharacters = 6000;
+
+        // Errors are always recorded; routine events only when the user turns on detailed diagnostics.
+        public static bool IsDetailedEnabled
+        {
+            get
+            {
+                try { return ApplicationData.Current.LocalSettings.Values[DetailedKey] as bool? == true; }
+                catch (Exception) { return false; }
+            }
+            set { ApplicationData.Current.LocalSettings.Values[DetailedKey] = value; }
+        }
+
+        public static void WriteDetail(string source, string message)
+        {
+            if (IsDetailedEnabled)
+            {
+                Write(source, message);
+            }
+        }
 
         public static void Write(string source, string message)
         {

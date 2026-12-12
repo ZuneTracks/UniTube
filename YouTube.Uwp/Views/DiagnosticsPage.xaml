@@ -23,6 +23,7 @@
             <StackPanel Margin="16,18,16,28">
                 <TextBlock x:Uid="DiagnosticsTitle" Text="diagnostics" Style="{StaticResource PhonePageTitleStyle}" />
                 <TextBlock x:Uid="DiagnosticsDescription" Text="This log records app errors and OAuth milestones. Credentials, authorization codes, and tokens are excluded." Style="{StaticResource PhoneMetadataStyle}" Margin="0,2,0,12" TextWrapping="Wrap" />
+                <ToggleSwitch x:Uid="DetailedLogToggle" x:Name="DetailedLogToggle" Header="Detailed logging (for troubleshooting)" Toggled="DetailedLogToggle_Toggled" Margin="0,0,0,8" />
                 <StackPanel Orientation="Horizontal">
                     <Button x:Uid="RefreshButton" Content="REFRESH" Style="{StaticResource PhoneActionButtonStyle}" Click="RefreshButton_Click" />
                     <Button x:Uid="SaveLogButton" Content="SAVE LOG" Style="{StaticResource PhoneOutlineButtonStyle}" Click="SaveButton_Click" />

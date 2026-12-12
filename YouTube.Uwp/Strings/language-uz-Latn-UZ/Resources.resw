@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Avtomatik</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Batafsil jurnal (muammolarni hal qilish uchun)</value>
+  </data>
 </root>

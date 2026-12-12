@@ -1043,4 +1043,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>ସ୍ୱଚାଳିତ</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>ବିସ୍ତୃତ ଲଗିଂ (ସମସ୍ୟା ସମାଧାନ ପାଇଁ)</value>
+  </data>
 </root>

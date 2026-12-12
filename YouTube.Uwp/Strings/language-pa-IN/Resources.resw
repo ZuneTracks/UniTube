@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>ਸਵੈਚਲਿਤ</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>ਵਿਸਤ੍ਰਿਤ ਲੌਗਿੰਗ (ਸਮੱਸਿਆ ਨਿਵਾਰਨ ਲਈ)</value>
+  </data>
 </root>

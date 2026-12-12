@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Ավտոմատ</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Մանրամասն գրանցում (խնդիրների լուծման համար)</value>
+  </data>
 </root>

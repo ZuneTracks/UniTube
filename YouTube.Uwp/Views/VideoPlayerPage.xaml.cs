@@ -151,12 +151,6 @@ namespace YouTube.Uwp.Views
             "o.windows=document.querySelectorAll('.caption-window').length;o.segments=document.querySelectorAll('.ytp-caption-segment').length;" +
             "return JSON.stringify(o);})()";
 
-        // Names the elements in the top-left corner of the player, which YouTube draws even with controls=0.
-        private const string CornerProbeScript =
-            "(function(){var d=document;var at=function(x,y){var e=d.elementFromPoint(x,y);var a=[];" +
-            "while(e&&a.length<4){a.push(e.tagName.toLowerCase()+(e.className&&e.className.baseVal===undefined?'.'+String(e.className).split(' ').join('.'):''));e=e.parentElement;}" +
-            "return a.join(' < ');};return '(3,3) '+at(3,3)+' | (40,40) '+at(40,40);})()";
-
         // JSON describing the current and available playback speeds and qualities.
         private const string PlayerSettingsInfoScript =
             "(function(){var p=document.getElementById('movie_player');var o={};if(!p){return '{}';}" +
@@ -217,9 +211,9 @@ namespace YouTube.Uwp.Views
             {
                 // The user may leave full screen with the system controls (e.g. Shift+Win+Enter).
                 if (fullScreen && systemFullScreen && !ApplicationView.GetForCurrentView().IsFullScreenMode) { SetFullScreen(false); }
-                if (videoShown && !usingFallback) { await ApplyEmbedLayoutAsync(false); }
+                if (videoShown && !usingFallback) { await ApplyEmbedLayoutAsync(); }
             };
-            PlayerWebView.NavigationStarting += (s, a) => Log("Navigating " + Describe(a.Uri));
+            PlayerWebView.NavigationStarting += (s, a) => Detail("Navigating " + Describe(a.Uri));
             PlayerWebView.DOMContentLoaded += PlayerWebView_DOMContentLoaded;
             PlayerWebView.UnviewableContentIdentified += (s, a) => Log("Unviewable content " + a.MediaType + " " + Describe(a.Uri));
             PlayerWebView.UnsupportedUriSchemeIdentified += (s, a) => Log("Unsupported URI " + Describe(a.Uri));
@@ -228,6 +222,12 @@ namespace YouTube.Uwp.Views
         private static void Log(string message)
         {
             DiagnosticLog.Write("V2.Player", message);
+        }
+
+        // Routine player events, recorded only when detailed diagnostics are turned on.
+        private static void Detail(string message)
+        {
+            DiagnosticLog.WriteDetail("V2.Player", message);
         }
 
         private static string Describe(Uri uri)
@@ -244,7 +244,8 @@ namespace YouTube.Uwp.Views
 
             if (args.Uri != null && args.Uri.Host == "www.youtube.com" && args.Uri.AbsolutePath.StartsWith("/embed/", StringComparison.Ordinal))
             {
-                try { Log("Embed boot: " + await sender.InvokeScriptAsync("eval", new[] { EmbedBootScript })); }
+                // Boot failures are reported by the snapshot logged if the embed stalls.
+                try { await sender.InvokeScriptAsync("eval", new[] { EmbedBootScript }); }
                 catch (Exception exception) { Log("Embed boot failed: " + exception.Message); }
             }
         }
@@ -400,7 +401,8 @@ namespace YouTube.Uwp.Views
             if (kind != lastPollKind)
             {
                 lastPollKind = kind;
-                await LogSnapshotAsync("State " + kind + ":");
+                if (kind == "error") { await LogSnapshotAsync("State error:"); }
+                else if (DiagnosticLog.IsDetailedEnabled) { await LogSnapshotAsync("State " + kind + ":"); }
                 if (kind == "video" && !usingFallback) { StatusText.Text = string.Empty; }
             }
 
@@ -437,20 +439,10 @@ namespace YouTube.Uwp.Views
             if (allowActions && parts[2] == "1" && queueMode) { await AdvanceQueueAsync(); }
         }
 
-        private async Task ApplyEmbedLayoutAsync(bool log)
+        private async Task ApplyEmbedLayoutAsync()
         {
-            string before;
-            try { before = await PlayerWebView.InvokeScriptAsync("eval", new[] { LayoutScript }); }
-            catch (Exception exception) { before = "failed: " + exception.Message; }
-            if (!log) { return; }
-            Log("Layout fix applied; sizes before: " + before);
-            await Task.Delay(TimeSpan.FromSeconds(2));
-            if (pageActive && !usingFallback)
-            {
-                await LogSnapshotAsync("After layout:");
-                try { Log("Corner: " + await PlayerWebView.InvokeScriptAsync("eval", new[] { CornerProbeScript })); }
-                catch (Exception exception) { Log("Corner probe failed: " + exception.Message); }
-            }
+            try { await PlayerWebView.InvokeScriptAsync("eval", new[] { LayoutScript }); }
+            catch (Exception exception) { Log("Layout fix failed: " + exception.Message); }
         }
 
         private async void ControlsTimer_Tick(object sender, object e)
@@ -486,7 +478,8 @@ namespace YouTube.Uwp.Views
                     videoShown = true;
                     StatusText.Text = string.Empty;
                     TransportBar.Visibility = Visibility.Visible;
-                    Task layout = ApplyEmbedLayoutAsync(true);
+                        await ApplyEmbedLayoutAsync();
+                        if (DiagnosticLog.IsDetailedEnabled) { await LogSnapshotAsync("Video shown:"); }
                 }
                 ticksSinceShown++;
 
@@ -540,7 +533,7 @@ namespace YouTube.Uwp.Views
             {
                 string json = await PlayerWebView.InvokeScriptAsync("eval", new[] { PlayerSettingsInfoScript });
                 if (!JsonObject.TryParse(json ?? string.Empty, out info)) { info = new JsonObject(); }
-                Log("Settings: " + json);
+                Detail("Settings: " + json);
             }
             catch (Exception exception)
             {
@@ -689,10 +682,13 @@ namespace YouTube.Uwp.Views
                 captionsTouched = true;
                 UpdateCaptionsButton(state);
                 if (state == "1" || state == "0") { CaptionsOffPreferred = state == "0"; }
-                await Task.Delay(TimeSpan.FromSeconds(2));
-                if (pageActive && !usingFallback)
+                if (DiagnosticLog.IsDetailedEnabled)
                 {
-                    Log("Captions after toggle: " + await PlayerWebView.InvokeScriptAsync("eval", new[] { CaptionsProbeScript }));
+                    await Task.Delay(TimeSpan.FromSeconds(2));
+                    if (pageActive && !usingFallback)
+                    {
+                        Detail("Captions after toggle: " + await PlayerWebView.InvokeScriptAsync("eval", new[] { CaptionsProbeScript }));
+                    }
                 }
             }
             catch (Exception exception)
@@ -705,7 +701,7 @@ namespace YouTube.Uwp.Views
         {
             string result = await PlayerWebView.InvokeScriptAsync("eval", new[] { ToggleCaptionsScript }) ?? string.Empty;
             int bar = result.IndexOf('|');
-            Log("Captions toggle: " + result);
+            Detail("Captions toggle: " + result);
             return bar < 0 ? result : result.Substring(0, bar);
         }
 
@@ -782,7 +778,8 @@ namespace YouTube.Uwp.Views
 
         private void PlayerWebView_NavigationCompleted(WebView sender, WebViewNavigationCompletedEventArgs args)
         {
-            Log("Navigation " + (args.IsSuccess ? "completed " : "failed status=" + args.WebErrorStatus + " ") + Describe(args.Uri));
+            if (args.IsSuccess) { Detail("Navigation completed " + Describe(args.Uri)); }
+            else { Log("Navigation failed status=" + args.WebErrorStatus + " " + Describe(args.Uri)); }
             if (!pageActive) { return; }
             if (!args.IsSuccess)
             {

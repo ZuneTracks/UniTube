@@ -8,7 +8,7 @@ handling, or binary libraries are reused.
 
 [Terms of Service](docs/terms-of-service.md) | [Privacy Policy](docs/privacy-policy.md)
 
-## In development: v2.0.9.0
+## In development: v2.0.10.0
 
 v2.0.0.0 adds:
 

@@ -1038,4 +1038,7 @@
   <data name="V2.PlayerQualityAuto" xml:space="preserve">
     <value>Otomatik</value>
   </data>
+  <data name="DetailedLogToggle.Header" xml:space="preserve">
+    <value>Ayrıntılı günlük kaydı (sorun giderme için)</value>
+  </data>
 </root>
